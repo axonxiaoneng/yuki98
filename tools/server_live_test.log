@@ -1,0 +1,9 @@
+23:34:27 "GET /live/video/movies/movie_jiafangyifang_1997_hd.mpg HTTP/1.1" 200 -
+23:34:29 "GET /site/ab/6_live.html HTTP/1.1" 200 -
+23:34:41 "GET /site/ab/6_live.html HTTP/1.1" 200 -
+23:34:42 "GET /live/video/movies/movie_jiafangyifang_1997_hd.mpg HTTP/1.1" 200 -
+23:40:27 code 404, message File not found
+23:40:27 "HEAD /m/01.mp3 HTTP/1.1" 404 -
+23:40:34 "GET /site/ab/11_route.html HTTP/1.1" 200 -
+23:40:36 "GET /m/01.mp3 HTTP/1.1" 200 -
+23:40:36 "GET /m/01.mp3 HTTP/1.1" 200 -

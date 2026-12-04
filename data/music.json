@@ -1,0 +1,722 @@
+[
+ {
+  "title": "大中国",
+  "artist": "高枫",
+  "year": 1995,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第3届十大金曲｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "执着",
+  "artist": "田震",
+  "year": 1995,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第3届十大金曲｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "红旗飘飘",
+  "artist": "孙楠",
+  "year": 1996,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第4届十大金曲｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "快乐老家",
+  "artist": "陈明",
+  "year": 1997,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第5届十大金曲｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "好汉歌",
+  "artist": "刘欢",
+  "year": 1997,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第5届 风云大奖｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "相约一九九八",
+  "artist": "那英/王菲",
+  "year": 1998,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第6届十大金曲｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "懂你",
+  "artist": "满文军",
+  "year": 1998,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第6届十大金曲｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "最美",
+  "artist": "羽泉",
+  "year": 1999,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第7届十大金曲｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "你快回来",
+  "artist": "孙楠",
+  "year": 1999,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第7届十大金曲｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "天亮了",
+  "artist": "韩红",
+  "year": 2000,
+  "region": "华语",
+  "kind": "流行",
+  "note": "东方风云榜 第8届十大金曲｜内地",
+  "source": "官方"
+ },
+ {
+  "title": "心太软",
+  "artist": "任贤齐",
+  "year": 1996,
+  "region": "华语",
+  "kind": "流行",
+  "note": "十大中文金曲 第20届 优秀国语歌曲奖·铜奖｜港台",
+  "source": "官方"
+ },
+ {
+  "title": "中国人",
+  "artist": "刘德华",
+  "year": 1997,
+  "region": "华语",
+  "kind": "流行",
+  "note": "十大中文金曲 第20届十大金曲 + 优秀国语歌曲奖·金奖｜港台",
+  "source": "官方"
+ },
+ {
+  "title": "牵手",
+  "artist": "张惠妹",
+  "year": 1998,
+  "region": "华语",
+  "kind": "流行",
+  "note": "十大中文金曲 第21届 优秀国语歌曲奖·银奖｜港台",
+  "source": "官方"
+ },
+ {
+  "title": "情深说话未曾讲",
+  "artist": "黎明",
+  "year": 1996,
+  "region": "华语",
+  "kind": "流行",
+  "note": "十大中文金曲 第19届十大金曲 + 全球华人至尊金曲｜港台",
+  "source": "官方"
+ },
+ {
+  "title": "K歌之王",
+  "artist": "陈奕迅",
+  "year": 2000,
+  "region": "华语",
+  "kind": "流行",
+  "note": "十大中文金曲 第23届十大金曲｜港台",
+  "source": "官方"
+ },
+ {
+  "title": "Gangsta's Paradise",
+  "artist": "Coolio ft. L.V.",
+  "year": 1995,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 1995 年终榜第1",
+  "source": "官方"
+ },
+ {
+  "title": "Waterfalls",
+  "artist": "TLC",
+  "year": 1995,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 1995 年终榜第2",
+  "source": "官方"
+ },
+ {
+  "title": "Macarena (Bayside Boys Mix)",
+  "artist": "Los del Río",
+  "year": 1996,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 1996 年终榜第1",
+  "source": "官方"
+ },
+ {
+  "title": "One Sweet Day",
+  "artist": "Mariah Carey & Boyz II Men",
+  "year": 1996,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 1996 年终榜第2",
+  "source": "官方"
+ },
+ {
+  "title": "Candle in the Wind 1997",
+  "artist": "Elton John",
+  "year": 1997,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 1997 年终榜第1",
+  "source": "官方"
+ },
+ {
+  "title": "You Were Meant for Me / Foolish Games",
+  "artist": "Jewel",
+  "year": 1997,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 1997 年终榜第2",
+  "source": "官方"
+ },
+ {
+  "title": "Too Close",
+  "artist": "Next",
+  "year": 1998,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 1998 年终榜第1",
+  "source": "官方"
+ },
+ {
+  "title": "The Boy Is Mine",
+  "artist": "Brandy & Monica",
+  "year": 1998,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 1998 年终榜第2",
+  "source": "官方"
+ },
+ {
+  "title": "Believe",
+  "artist": "Cher",
+  "year": 1999,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 1999 年终榜第1",
+  "source": "官方"
+ },
+ {
+  "title": "Breathe",
+  "artist": "Faith Hill",
+  "year": 2000,
+  "region": "国外",
+  "kind": "流行",
+  "note": "Billboard 2000 年终榜第1",
+  "source": "官方"
+ },
+ {
+  "title": "潇洒走一回",
+  "artist": "叶蒨文",
+  "year": 1991,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台",
+  "source": "民间"
+ },
+ {
+  "title": "水手",
+  "artist": "郑智化",
+  "year": 1992,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台",
+  "source": "民间"
+ },
+ {
+  "title": "吻别",
+  "artist": "张学友",
+  "year": 1993,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台",
+  "source": "民间"
+ },
+ {
+  "title": "海阔天空",
+  "artist": "Beyond",
+  "year": 1993,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台",
+  "source": "民间"
+ },
+ {
+  "title": "爱如潮水",
+  "artist": "张信哲",
+  "year": 1993,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台",
+  "source": "民间"
+ },
+ {
+  "title": "朋友",
+  "artist": "周华健",
+  "year": 1997,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台",
+  "source": "民间"
+ },
+ {
+  "title": "听海",
+  "artist": "张惠妹",
+  "year": 1997,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台",
+  "source": "民间"
+ },
+ {
+  "title": "伤心太平洋",
+  "artist": "任贤齐",
+  "year": 1998,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台",
+  "source": "民间"
+ },
+ {
+  "title": "后来",
+  "artist": "刘若英",
+  "year": 1999,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台",
+  "source": "民间"
+ },
+ {
+  "title": "涛声依旧",
+  "artist": "毛宁",
+  "year": 1993,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地",
+  "source": "民间"
+ },
+ {
+  "title": "同桌的你",
+  "artist": "老狼",
+  "year": 1994,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地",
+  "source": "民间"
+ },
+ {
+  "title": "雾里看花",
+  "artist": "那英",
+  "year": 1995,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地",
+  "source": "民间"
+ },
+ {
+  "title": "常回家看看",
+  "artist": "陈红",
+  "year": 1999,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地",
+  "source": "民间"
+ },
+ {
+  "title": "沧海一声笑",
+  "artist": "许冠杰",
+  "year": 1990,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《笑傲江湖》",
+  "source": "民间"
+ },
+ {
+  "title": "男儿当自强",
+  "artist": "林子祥",
+  "year": 1991,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《黄飞鸿》",
+  "source": "民间"
+ },
+ {
+  "title": "千年等一回",
+  "artist": "高胜美",
+  "year": 1992,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《新白娘子传奇》",
+  "source": "民间"
+ },
+ {
+  "title": "新鸳鸯蝴蝶梦",
+  "artist": "黄安",
+  "year": 1993,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《包青天》",
+  "source": "民间"
+ },
+ {
+  "title": "爱江山更爱美人",
+  "artist": "李丽芬",
+  "year": 1994,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《倚天屠龙记》",
+  "source": "民间"
+ },
+ {
+  "title": "一生所爱",
+  "artist": "卢冠廷",
+  "year": 1995,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《大话西游》",
+  "source": "民间"
+ },
+ {
+  "title": "当",
+  "artist": "动力火车",
+  "year": 1998,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《还珠格格》",
+  "source": "民间"
+ },
+ {
+  "title": "Smells Like Teen Spirit",
+  "artist": "Nirvana",
+  "year": 1991,
+  "region": "国外",
+  "kind": "流行",
+  "note": "",
+  "source": "民间"
+ },
+ {
+  "title": "I Will Always Love You",
+  "artist": "Whitney Houston",
+  "year": 1992,
+  "region": "国外",
+  "kind": "流行",
+  "note": "",
+  "source": "民间"
+ },
+ {
+  "title": "Zombie",
+  "artist": "The Cranberries",
+  "year": 1994,
+  "region": "国外",
+  "kind": "流行",
+  "note": "",
+  "source": "民间"
+ },
+ {
+  "title": "Lemon Tree",
+  "artist": "Fool's Garden",
+  "year": 1995,
+  "region": "国外",
+  "kind": "流行",
+  "note": "",
+  "source": "民间"
+ },
+ {
+  "title": "My Heart Will Go On",
+  "artist": "Céline Dion",
+  "year": 1998,
+  "region": "国外",
+  "kind": "流行",
+  "note": "",
+  "source": "民间"
+ },
+ {
+  "title": "Big Big World",
+  "artist": "Emilia",
+  "year": 1998,
+  "region": "国外",
+  "kind": "流行",
+  "note": "",
+  "source": "民间"
+ },
+ {
+  "title": "I Want It That Way",
+  "artist": "Backstreet Boys",
+  "year": 1999,
+  "region": "国外",
+  "kind": "流行",
+  "note": "",
+  "source": "民间"
+ },
+ {
+  "title": "忘情水",
+  "artist": "刘德华",
+  "year": 1994,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "光辉岁月",
+  "artist": "Beyond",
+  "year": 1990,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "红日",
+  "artist": "李克勤",
+  "year": 1992,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "大海",
+  "artist": "张雨生",
+  "year": 1992,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "花心",
+  "artist": "周华健",
+  "year": 1993,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "容易受伤的女人",
+  "artist": "王菲",
+  "year": 1992,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "味道",
+  "artist": "辛晓琪",
+  "year": 1994,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "用心良苦",
+  "artist": "张宇",
+  "year": 1993,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "过火",
+  "artist": "张信哲",
+  "year": 1995,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "单身情歌",
+  "artist": "林志炫",
+  "year": 1999,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "月亮惹的祸",
+  "artist": "张宇",
+  "year": 1998,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "挪威的森林",
+  "artist": "伍佰",
+  "year": 1996,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "独角戏",
+  "artist": "许茹芸",
+  "year": 1996,
+  "region": "华语",
+  "kind": "流行",
+  "note": "港台（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "小芳",
+  "artist": "李春波",
+  "year": 1993,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "一封家书",
+  "artist": "李春波",
+  "year": 1994,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "祝你平安",
+  "artist": "孙悦",
+  "year": 1994,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "轻轻地告诉你",
+  "artist": "杨钰莹",
+  "year": 1993,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "大花轿",
+  "artist": "火风",
+  "year": 1996,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "九妹",
+  "artist": "黄鹤翔",
+  "year": 1996,
+  "region": "华语",
+  "kind": "流行",
+  "note": "内地（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "滚滚长江东逝水",
+  "artist": "杨洪基",
+  "year": 1994,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《三国演义》（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "千万次的问",
+  "artist": "刘欢",
+  "year": 1993,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《北京人在纽约》（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "渴望",
+  "artist": "毛阿敏",
+  "year": 1990,
+  "region": "华语",
+  "kind": "影视",
+  "note": "《渴望》（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "Barbie Girl",
+  "artist": "Aqua",
+  "year": 1997,
+  "region": "国外",
+  "kind": "流行",
+  "note": "（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "As Long as You Love Me",
+  "artist": "Backstreet Boys",
+  "year": 1997,
+  "region": "国外",
+  "kind": "流行",
+  "note": "（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "You Are Not Alone",
+  "artist": "Michael Jackson",
+  "year": 1995,
+  "region": "国外",
+  "kind": "流行",
+  "note": "（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "Torn",
+  "artist": "Natalie Imbruglia",
+  "year": 1997,
+  "region": "国外",
+  "kind": "流行",
+  "note": "（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "Smooth",
+  "artist": "Santana ft. Rob Thomas",
+  "year": 1999,
+  "region": "国外",
+  "kind": "流行",
+  "note": "（新增候选）",
+  "source": "民间"
+ },
+ {
+  "title": "Truly Madly Deeply",
+  "artist": "Savage Garden",
+  "year": 1997,
+  "region": "国外",
+  "kind": "流行",
+  "note": "（新增候选）",
+  "source": "民间"
+ }
+]

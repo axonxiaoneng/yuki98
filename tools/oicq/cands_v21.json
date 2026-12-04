@@ -1,0 +1,32 @@
+{
+  "_repeat_default": 2,
+
+  "0x13": [ {"name": "0x13-登录OK(已验证)", "parts": ["{HDR}", "t:1", "h:1f", "t:0", "h:03"]} ],
+  "0x06": [
+    {"name": "g1", "parts": ["{HDR}", "t:0", "h:1f", "t:10001", "h:1f", "t:Yuki", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:yuki@oicq.com", "h:1f", "t:-", "h:1f", "h:1d", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:0", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:45", "h:1f", "t:0402389714", "h:1f", "t:0", "h:1f", "t:-", "h:03"]}
+  ],
+  "0x09": [ {"name": "09-A", "parts": ["{HDR}", "t:10001", "h:1f", "t:1", "h:03"]} ],
+
+  "_note_0x08": "第八轮：改走 cmd 0x79 回执支（XSUB 跳表里 0x78/0x79 是专属分支，不是默认比对链）。正文里同时备 seq/收件人两种值。",
+  "0x08": [
+    {"name": "j1-cmd79-每格seq", "parts": ["{HDR*4=79}",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:03"]},
+
+    {"name": "j2-cmd79-收件人+seq", "parts": ["{HDR*4=79}",
+      "t:10001", "h:1f", "{SEQDEC}", "h:1f", "t:10001", "h:1f", "{SEQDEC}", "h:1f",
+      "t:10001", "h:1f", "{SEQDEC}", "h:1f", "t:10001", "h:1f", "{SEQDEC}", "h:1f",
+      "t:10001", "h:1f", "{SEQDEC}", "h:1f", "t:10001", "h:1f", "{SEQDEC}", "h:03"]},
+
+    {"name": "j3-cmd79-原始seq2B+每格seq", "parts": ["{HDR*4=79}", "{REQ:5:7}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:03"]},
+
+    {"name": "j4-cmd78-每格seq(P2P支)", "parts": ["{HDR*4=78}",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:03"]}
+  ]
+}

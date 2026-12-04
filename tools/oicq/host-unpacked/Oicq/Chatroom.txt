@@ -1,0 +1,29 @@
+OICQ 聊天室基本命令使用指南
+
+1. 发秘密消息 /m username message 
+   例如: /m nightcat 你好
+
+2. 加入别人的聊天室或者开新的房间 /j roomname
+   例如: /j nightcat
+
+3. 查看聊天室/w 和 /l 
+   /w 查本聊天室有哪些人
+   /l 查所有聊天室有哪些人
+
+4. 聊天室OP命令 /f l /f s和 /f -l /f -s
+   上锁/解锁聊天室
+   注:只有聊天室OP才可以
+   例如: 锁房间 /f l 隐藏 /f s 或者 /f ls 
+         解开 /f -l /f -s 或者是 /f -ls
+    
+5. 更换聊天室标题 /t roomtitle
+   例如  /t 欢迎来到www.oicq.com
+
+6. 使用表情 /1 /2 /3 这里可以列出聊天室里面的表情列表。 
+   使用方法 //表情 + username 或者 //表情
+   例如: //hello nightcat  或者 //hello 等
+
+详细表情动作请去查看网页
+http://www.oicq.com/download/emote.txt
+
+

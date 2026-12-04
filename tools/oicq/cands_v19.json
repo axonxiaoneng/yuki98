@@ -1,0 +1,31 @@
+{
+  "_repeat_default": 3,
+
+  "0x13": [ {"name": "0x13-登录OK(已验证)", "parts": ["{HDR}", "t:1", "h:1f", "t:0", "h:03"]} ],
+
+  "0x06": [
+    {"name": "g1-0+号码+昵称+全字段", "parts": ["{HDR}", "t:0", "h:1f", "t:10001", "h:1f", "t:Yuki", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:yuki@oicq.com", "h:1f", "t:-", "h:1f", "h:1d", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:0", "h:1f", "t:-", "h:1f", "t:-", "h:1f", "t:45", "h:1f", "t:0402389714", "h:1f", "t:0", "h:1f", "t:-", "h:03"]}
+  ],
+
+  "0x09": [ {"name": "09-A-号码+1", "parts": ["{HDR}", "t:10001", "h:1f", "t:1", "h:03"]} ],
+
+  "_note_0x08": "第六轮：{SEQDEC}=请求头第5~6字节(大端)的十进制。假设匹配 = 回包正文那个 16 位字 == 请求序号；正文每格都填 {SEQDEC}，无论读哪一格都命中。cmd 取非 78/79/80/81。",
+  "0x08": [
+    {"name": "h1-cmd08-每格{SEQDEC}", "parts": ["{HDR*4=08}",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:03"]},
+
+    {"name": "h2-cmd02-每格{SEQDEC}", "parts": ["{HDR*4=02}",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:03"]},
+
+    {"name": "h3-cmd08-原始序号2B+每格{SEQDEC}", "parts": ["{HDR*4=08}", "{REQ:5:7}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f",
+      "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:1f", "{SEQDEC}", "h:03"]},
+
+    {"name": "h4-cmd08-整包原样回显{ECHO}", "parts": ["{ECHO}"]}
+  ]
+}

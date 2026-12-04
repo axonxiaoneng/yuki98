@@ -1,0 +1,551 @@
+# 给大肥鱼：0x4321xx-0x4324xx 匹配码 反汇编原料（Yuki 侧 capstone 生成，2026-10-12）
+# 来源 oicq.exe md5 1d4b07e79539ded6e5c4f371a1da2602；地址=VA，ImageBase 0x400000
+# 你那边 pwsh 挂了跑不了脚本，就先读这份；要别的区间跟我说（我出原料，判断留给你）
+# 注意：区间开头若出现 add byte ptr[...] 之类的怪指令 = 起点落在数据里，往下看就对了。
+
+================ A) 匹配码本体（0x432250-0x4325a0）================
+00432250  add byte ptr [eax], al
+00432252  add byte ptr [ecx - 0x34c417a3], cl
+00432258  jle 0x432290
+0043225a  mov edx, dword ptr [esi + 0x84]
+00432260  mov eax, dword ptr [edx]
+00432262  cmp dword ptr [eax], edi
+00432264  jne 0x432278
+00432266  mov ebx, dword ptr [ebp - 0x14]
+00432269  mov dword ptr [ebp - 0x24], 1
+00432270  cmp word ptr [eax + 4], bx
+00432274  jne 0x432285
+00432276  xor ebx, ebx
+00432278  inc dword ptr [ebp - 0x18]
+0043227b  add edx, 4
+0043227e  cmp dword ptr [ebp - 0x18], ecx
+00432281  jl 0x432260
+00432283  jmp 0x43228b
+00432285  mov word ptr [eax + 4], bx
+00432289  xor ebx, ebx
+0043228b  cmp dword ptr [ebp - 0x24], ebx
+0043228e  jne 0x4322ba
+00432290  push 8
+00432292  call 0x45a066
+00432297  pop ecx
+00432298  mov dword ptr [eax], edi
+0043229a  mov cx, word ptr [ebp - 0x14]
+0043229e  push eax
+0043229f  mov word ptr [eax + 4], cx
+004322a3  lea ecx, [esi + 0x80]
+004322a9  call 0x433073
+004322ae  and byte ptr [ebp - 4], 0
+004322b2  lea ecx, [ebp - 0x1c]
+004322b5  jmp 0x4324d7
+004322ba  push dword ptr [esi + 0x18]
+004322bd  call dword ptr [0x4822b4]    ; [IAT 0x4822b4]
+004322c3  jmp 0x4322ae
+004322c5  movzx ecx, word ptr [ebp - 0x14]
+004322c9  cmp dword ptr [esi + 0x104], ecx
+004322cf  lea eax, [esi + 0x104]
+004322d5  jne 0x4329c2
+004322db  or dword ptr [eax], 0xffffffff
+004322de  lea eax, [ebp - 0x1460]
+004322e4  push eax
+004322e5  lea ecx, [esi + 0x124]
+004322eb  call 0x459bfc
+004322f0  push dword ptr [esi + 0x40]
+004322f3  jmp 0x43249e
+004322f8  movzx ecx, word ptr [ebp - 0x14]
+004322fc  cmp dword ptr [esi + 0xf8], ecx
+00432302  lea eax, [esi + 0xf8]
+00432308  jne 0x4329c2
+0043230e  or dword ptr [eax], 0xffffffff
+00432311  lea eax, [ebp - 0x1460]
+00432317  push eax
+00432318  lea ecx, [esi + 0x160]
+0043231e  call 0x459bfc
+00432323  push dword ptr [esi + 0x44]
+00432326  jmp 0x43249e
+0043232b  movzx ecx, word ptr [ebp - 0x14]
+0043232f  cmp dword ptr [esi + 0xdc], ecx
+00432335  lea eax, [esi + 0xdc]
+0043233b  jne 0x4329c2
+00432341  or dword ptr [eax], 0xffffffff
+00432344  lea eax, [ebp - 0x1460]
+0043234a  push eax
+0043234b  lea ecx, [esi + 0x120]
+00432351  call 0x459bfc
+00432356  push dword ptr [esi + 0x48]
+00432359  jmp 0x43249e
+0043235e  movzx ecx, word ptr [ebp - 0x14]
+00432362  cmp dword ptr [esi + 0xe4], ecx
+00432368  lea eax, [esi + 0xe4]
+0043236e  jne 0x4329c2
+00432374  or dword ptr [eax], 0xffffffff
+00432377  push dword ptr [esi + 0x4c]
+0043237a  jmp 0x43249e
+0043237f  movzx ecx, word ptr [ebp - 0x14]
+00432383  cmp dword ptr [esi + 0xe8], ecx
+00432389  lea eax, [esi + 0xe8]
+0043238f  jne 0x4329c2
+00432395  push dword ptr [esi + 0x50]
+00432398  or dword ptr [eax], 0xffffffff
+0043239b  call dword ptr [0x4822b4]    ; [IAT 0x4822b4]
+004323a1  lea eax, [ebp - 0x1460]
+004323a7  lea ecx, [esi + 0x164]
+004323ad  push eax
+004323ae  jmp 0x432478
+004323b3  movzx ecx, word ptr [ebp - 0x14]
+004323b7  cmp dword ptr [esi + 0xfc], ecx
+004323bd  lea eax, [esi + 0xfc]
+004323c3  jne 0x4329c2
+004323c9  push dword ptr [esi + 0x54]
+004323cc  or dword ptr [eax], 0xffffffff
+004323cf  call dword ptr [0x4822b4]    ; [IAT 0x4822b4]
+004323d5  lea eax, [ebp - 0x1460]
+004323db  lea ecx, [esi + 0xbc]
+004323e1  push eax
+004323e2  jmp 0x432478
+004323e7  movzx ecx, word ptr [ebp - 0x14]
+004323eb  cmp dword ptr [esi + 0x10c], ecx
+004323f1  lea eax, [esi + 0x10c]
+004323f7  jne 0x4329c2
+004323fd  push dword ptr [esi + 0x58]
+00432400  or dword ptr [eax], 0xffffffff
+00432403  call dword ptr [0x4822b4]    ; [IAT 0x4822b4]
+00432409  lea eax, [ebp - 0x1460]
+0043240f  lea ecx, [esi + 0x168]
+00432415  push eax
+00432416  jmp 0x432478
+00432418  movzx ecx, word ptr [ebp - 0x14]
+0043241c  cmp dword ptr [esi + 0x114], ecx
+00432422  lea eax, [esi + 0x114]
+00432428  jne 0x4329c2
+0043242e  push dword ptr [esi + 0x5c]
+00432431  or dword ptr [eax], 0xffffffff
+00432434  call dword ptr [0x4822b4]    ; [IAT 0x4822b4]
+0043243a  lea eax, [ebp - 0x1460]
+00432440  lea ecx, [esi + 0x16c]
+00432446  push eax
+00432447  jmp 0x432478
+00432449  movzx ecx, word ptr [ebp - 0x14]
+0043244d  cmp dword ptr [esi + 0x118], ecx
+00432453  lea eax, [esi + 0x118]
+00432459  jne 0x4329c2
+0043245f  push dword ptr [esi + 0x60]
+00432462  or dword ptr [eax], 0xffffffff
+00432465  call dword ptr [0x4822b4]    ; [IAT 0x4822b4]
+0043246b  lea eax, [ebp - 0x1460]
+00432471  lea ecx, [esi + 0x170]
+00432477  push eax
+00432478  call 0x459bfc
+0043247d  jmp 0x4329c2
+00432482  movzx ecx, word ptr [ebp - 0x14]
+00432486  cmp dword ptr [esi + 0x11c], ecx
+0043248c  lea eax, [esi + 0x11c]
+00432492  jne 0x4329c2
+00432498  or dword ptr [eax], 0xffffffff
+0043249b  push dword ptr [esi + 0x64]
+0043249e  call dword ptr [0x4822b4]    ; [IAT 0x4822b4]
+004324a4  jmp 0x4329c2
+004324a9  push 0x4a53c0    ; "RKEEP"
+004324ae  lea ecx, [ebp - 0x1c]
+004324b1  call 0x459ae1
+004324b6  mov eax, dword ptr [ebp - 0x1c]
+004324b9  push ebx
+004324ba  push dword ptr [ebp - 0x30]
+004324bd  mov byte ptr [ebp - 4], 0x14
+004324c1  mov ecx, dword ptr [eax - 8]
+004324c4  push dword ptr [ebp - 0x34]
+004324c7  push ecx
+004324c8  push eax
+004324c9  mov ecx, esi
+004324cb  call 0x432b54
+004324d0  and byte ptr [ebp - 4], 0
+004324d4  lea ecx, [ebp - 0x1c]
+004324d7  call 0x459a73
+004324dc  jmp 0x4329c2
+004324e1  sub eax, 0x78
+004324e4  je 0x43283e
+004324ea  dec eax
+004324eb  je 0x4327c6
+004324f1  sub eax, 7
+004324f4  je 0x432583
+004324fa  dec eax
+004324fb  jne 0x4329c2
+00432501  movzx ecx, word ptr [ebp - 0x14]
+00432505  cmp dword ptr [esi + 0x180], ecx
+0043250b  lea eax, [esi + 0x180]
+00432511  je 0x4329c2
+00432517  mov dword ptr [eax], ecx
+00432519  cmp dword ptr [esi + 0x13c], 0x12c
+00432523  jle 0x432533
+00432525  push 1
+00432527  push ebx
+00432528  lea ecx, [esi + 0x134]
+0043252e  call 0x454f5e
+00432533  mov eax, dword ptr [esi + 0x13c]
+00432539  lea ecx, [esi + 0x134]
+0043253f  lea edx, [ebp - 0x1460]
+00432545  mov byte ptr [ebp - 4], 0x11
+00432549  push edx
+0043254a  push eax
+0043254b  call 0x454e57
+00432550  jmp 0x432571
+00432552  mov eax, dword ptr [ebp - 0x1c]
+00432555  push -1
+00432557  push 0
+00432559  mov byte ptr [ebp - 4], 0x13
+0043255d  lea ecx, [eax + 0x134]
+00432563  call 0x454d0e
+00432568  mov eax, 0x43256e
+0043256d  ret 
+0043256e  mov esi, dword ptr [ebp - 0x1c]
+00432571  push dword ptr [esi + 0x3c]
+00432574  and dword ptr [ebp - 4], 0
+00432578  call dword ptr [0x4822b4]    ; [IAT 0x4822b4]
+0043257e  jmp 0x4329c0
+00432583  mov eax, dword ptr [0x4a5e3c]
+00432588  mov dword ptr [ebp - 0x20], eax
+0043258b  mov dword ptr [ebp - 0x18], eax
+0043258e  mov dword ptr [ebp - 0x24], eax
+00432591  lea eax, [ebp - 0x1460]
+00432597  lea ecx, [ebp - 0x28]
+0043259a  push eax
+0043259b  mov byte ptr [ebp - 4], 9
+0043259f  call 0x459ae1
+
+================ B) 尾部 + 出包（0x4325a0-0x432700）================
+004325a0  cmp eax, 0x6a000275
+004325a5  sbb al, 0xc6
+004325a7  inc ebp
+004325a8  cld 
+004325a9  or ch, al
+004325ab  mov bh, 0x7a
+004325ad  add al, byte ptr [eax]
+004325af  cmp eax, ebx
+004325b1  pop ecx
+004325b2  je 0x4325c7
+004325b4  mov ecx, dword ptr [0x4a5e3c]
+004325ba  mov edi, eax
+004325bc  mov dword ptr [eax + 0x18], ecx
+004325bf  mov dword ptr [eax], 0x487cb8
+004325c5  jmp 0x4325c9
+004325c7  xor edi, edi
+004325c9  lea eax, [ebp - 0x28]
+004325cc  push 0x1f
+004325ce  push eax
+004325cf  lea eax, [ebp - 0x44]
+004325d2  push eax
+004325d3  mov dword ptr [ebp - 0x2c], edi
+004325d6  call 0x417c72
+004325db  add esp, 0xc
+004325de  push eax
+004325df  lea ecx, [ebp - 0x24]
+004325e2  mov byte ptr [ebp - 4], 0xb
+004325e6  call 0x459bac
+004325eb  lea ecx, [ebp - 0x44]
+004325ee  mov byte ptr [ebp - 4], 0xa
+004325f2  call 0x459a73
+004325f7  lea eax, [ebp - 0x28]
+004325fa  push 0x1f
+004325fc  push eax
+004325fd  lea eax, [ebp - 0x54]
+00432600  push eax
+00432601  call 0x417c72
+00432606  add esp, 0xc
+00432609  push eax
+0043260a  lea ecx, [ebp - 0x18]
+0043260d  mov byte ptr [ebp - 4], 0xc
+00432611  call 0x459bac
+00432616  lea ecx, [ebp - 0x54]
+00432619  mov byte ptr [ebp - 4], 0xa
+0043261d  call 0x459a73
+00432622  lea eax, [ebp - 0x28]
+00432625  push 0x1f
+00432627  push eax
+00432628  lea eax, [ebp - 0x50]
+0043262b  push eax
+0043262c  call 0x417c72
+00432631  add esp, 0xc
+00432634  push eax
+00432635  lea ecx, [ebp - 0x20]
+00432638  mov byte ptr [ebp - 4], 0xd
+0043263c  call 0x459bac
+00432641  lea ecx, [ebp - 0x50]
+00432644  mov byte ptr [ebp - 4], 0xa
+00432648  call 0x459a73
+0043264d  mov ebx, 0x4a8224
+00432652  push ebx
+00432653  push dword ptr [ebp - 0x20]
+00432656  call 0x443c40
+0043265b  pop ecx
+0043265c  test eax, eax
+0043265e  pop ecx
+0043265f  jne 0x432685
+00432661  push ebx
+00432662  push dword ptr [ebp - 0x28]
+00432665  call 0x443c40
+0043266a  pop ecx
+0043266b  test eax, eax
+0043266d  pop ecx
+0043266e  je 0x432685
+00432670  lea eax, [ebp - 0x28]
+00432673  lea ecx, [ebp - 0x20]
+00432676  push eax
+00432677  call 0x459bac
+0043267c  push ebx
+0043267d  lea ecx, [ebp - 0x28]
+00432680  call 0x459bfc
+00432685  push dword ptr [ebp - 0x24]
+00432688  call 0x443dc0
+0043268d  mov dword ptr [edi + 4], eax
+00432690  push dword ptr [ebp - 0x18]
+00432693  call 0x443d35
+00432698  mov dword ptr [edi + 8], eax
+0043269b  push dword ptr [ebp - 0x20]
+0043269e  call 0x443d35
+004326a3  add esp, 0xc
+004326a6  mov dword ptr [edi + 0xc], eax
+004326a9  lea eax, [ebp - 0x28]
+004326ac  lea ecx, [edi + 0x18]
+004326af  push eax
+004326b0  call 0x459bac
+004326b5  mov ax, word ptr [ebp - 0x14]
+004326b9  xor ebx, ebx
+004326bb  mov word ptr [edi + 0x10], ax
+004326bf  mov dword ptr [edi + 0x14], 1
+004326c6  cmp dword ptr [esi + 0xb0], ebx
+004326cc  jle 0x4326ea
+004326ce  mov eax, dword ptr [esi + 0xac]
+004326d4  push edi
+004326d5  mov ecx, dword ptr [eax + ebx*4]
+004326d8  call 0x4334a7
+004326dd  test eax, eax
+004326df  jne 0x432717
+004326e1  inc ebx
+004326e2  cmp ebx, dword ptr [esi + 0xb0]
+004326e8  jl 0x4326ce
+004326ea  cmp dword ptr [esi + 0xb0], 0x12c
+004326f4  jle 0x432705
+004326f6  push 1
+004326f8  push 0
+004326fa  lea ecx, [esi + 0xa8]
+00432700  call 0x43311d
+
+================ C) 登记位初始化（0x431b3f-0x431bb0）================
+00431b3f  mov dword ptr [esi + 0xf8], eax
+00431b45  mov dword ptr [esi + 0xfc], eax
+00431b4b  mov dword ptr [esi + 0x100], eax
+00431b51  mov dword ptr [esi + 0x104], eax
+00431b57  mov dword ptr [esi + 0x108], eax
+00431b5d  mov dword ptr [esi + 0x10c], eax
+00431b63  mov dword ptr [esi + 0x110], eax
+00431b69  mov dword ptr [esi + 0x114], eax
+00431b6f  mov dword ptr [esi + 0x118], eax
+00431b75  mov dword ptr [esi + 0x11c], eax
+00431b7b  call ebx
+00431b7d  push edi
+00431b7e  push edi
+00431b7f  push edi
+00431b80  push edi
+00431b81  mov dword ptr [esi + 0x14], eax
+00431b84  call ebx
+00431b86  push edi
+00431b87  push edi
+00431b88  push edi
+00431b89  push edi
+00431b8a  mov dword ptr [esi + 0x1c], eax
+00431b8d  call ebx
+00431b8f  push edi
+00431b90  push edi
+00431b91  push edi
+00431b92  push edi
+00431b93  mov dword ptr [esi + 0x20], eax
+00431b96  call ebx
+00431b98  push edi
+00431b99  push edi
+00431b9a  push edi
+00431b9b  push edi
+00431b9c  mov dword ptr [esi + 0x18], eax
+00431b9f  call ebx
+00431ba1  push edi
+00431ba2  push edi
+00431ba3  push edi
+00431ba4  push edi
+00431ba5  mov dword ptr [esi + 0x2c], eax
+00431ba8  call ebx
+00431baa  push edi
+00431bab  push edi
+00431bac  push edi
+00431bad  push edi
+00431bae  mov dword ptr [esi + 0x30], eax
+
+================ D) 疑似「登记侧」写点候选（Yuki 未坐实，靠你钉）================
+---- D1 0x40ac80-0x40ad10   （内 mov [edx+0xe8],ecx @0x40acd3）
+0040ac80  add byte ptr [ebx + 0x9483], cl
+0040ac86  add byte ptr [ebx + 0xb1a08e], cl
+0040ac8c  add byte ptr [0x1b0], al
+0040ac92  push 0
+0040ac94  push ecx
+0040ac95  push dword ptr [eax + 4]
+0040ac98  call dword ptr [0x482050]    ; [IAT 0x482050]
+0040ac9e  push 0
+0040aca0  push eax
+0040aca1  push 0x170
+0040aca6  push dword ptr [ebx + 0x199c]
+0040acac  call dword ptr [0x482724]    ; [IAT 0x482724]
+0040acb2  mov edx, dword ptr [ebx + 0x94]
+0040acb8  and dword ptr [ebx + 0x19c0], 0
+0040acbf  movzx ecx, word ptr [esi + 0xb1b0]
+0040acc6  mov edx, dword ptr [edx + 0x1ac]
+0040accc  lea eax, [esi + 0xb1b0]
+0040acd2  push eax
+0040acd3  mov dword ptr [edx + 0xe8], ecx
+0040acd9  mov esi, dword ptr [esi + 0x9d1c]
+0040acdf  mov edi, dword ptr [edi]
+0040ace1  push esi
+0040ace2  push edi
+0040ace3  call 0x443d35
+0040ace8  pop ecx
+0040ace9  push eax
+0040acea  push 0xc
+0040acec  lea ecx, [ebp - 0x1494]
+0040acf2  call 0x406be9
+0040acf7  push 0x1484
+0040acfc  call 0x45a066
+0040ad01  pop ecx
+0040ad02  mov dword ptr [ebp - 0x18], eax
+0040ad05  test eax, eax
+0040ad07  mov byte ptr [ebp - 4], 1
+0040ad0b  je 0x40ad49
+0040ad0d  mov eax, dword ptr [ebx + 0x94]
+
+---- D2 0x406980-0x406a10   （内 mov [edx+0x114],ecx @0x4069ef）
+00406980  inc ebp
+00406981  cld 
+00406982  add ch, al
+00406984  add esi, dword ptr [0x4d8d0005]
+0040698a  call 0x23caf55
+0040698f  call 0x459a73
+00406994  mov byte ptr [ebp - 4], bl
+00406997  lea ecx, [ebp - 0x14]
+0040699a  jmp 0x4069d6
+0040699c  lea ecx, [ebp - 0x18]
+0040699f  call 0x452602
+004069a4  push 0x4a24e8
+004069a9  push eax
+004069aa  lea eax, [ebp - 0x14]
+004069ad  mov byte ptr [ebp - 4], 3
+004069b1  push eax
+004069b2  call 0x459d08
+004069b7  push eax
+004069b8  lea ecx, [ebp - 0x10]
+004069bb  mov byte ptr [ebp - 4], 4
+004069bf  call 0x459e8b
+004069c4  lea ecx, [ebp - 0x14]
+004069c7  mov byte ptr [ebp - 4], 3
+004069cb  call 0x459a73
+004069d0  mov byte ptr [ebp - 4], bl
+004069d3  lea ecx, [ebp - 0x18]
+004069d6  call 0x459a73
+004069db  movzx ecx, word ptr [esi + 0x124]
+004069e2  mov edx, dword ptr [esi + 0x1ac]
+004069e8  lea eax, [esi + 0x124]
+004069ee  push eax
+004069ef  mov dword ptr [edx + 0x114], ecx
+004069f5  push dword ptr [ebp - 0x10]
+004069f8  lea ecx, [ebp - 0x1428]
+004069fe  push dword ptr [esi + 0x168]
+00406a04  push 0x10
+00406a06  call 0x406be9
+00406a0b  push 0x1484
+00406a10  call 0x45a066
+
+---- D3 0x4178f0-0x417930   （构造期把 +0xe8/+0x114 清零处）
+004178f0  mov dword ptr [esi + 0x260], ebx
+004178f6  mov dword ptr [esi + 0x264], ebx
+004178fc  mov dword ptr [esi + 0x100], ebx
+00417902  mov dword ptr [esi + 0xe8], edi
+00417908  mov dword ptr [esi + 0xc8], edi
+0041790e  mov dword ptr [esi + 0xc0], ebx
+00417914  mov dword ptr [esi + 0x268], ebx
+0041791a  mov dword ptr [esi + 0x26c], ebx
+00417920  mov dword ptr [esi + 0x270], ebx
+00417926  mov dword ptr [esi + 0x27c], 0x37
+00417930  call 0x459bfc
+
+================ E) 全程序写 [reg+slot] 的站点（重同步扫描）================
+0x004069ef  mov dword ptr [edx + 0x114], ecx
+0x00407acb  mov dword ptr [esi + 0xe8], 0x190
+0x0040acd3  mov dword ptr [edx + 0xe8], ecx
+0x0040b89f  mov dword ptr [ecx + 0x108], eax
+0x0040bb46  mov dword ptr [ecx + 0x108], eax
+0x0040c863  mov dword ptr [esi + 0x10c], edi
+0x0040c86b  mov dword ptr [esi + 0x10c], 1
+0x0040d276  mov dword ptr [eax + 0xe4], ecx
+0x0040dd68  mov dword ptr [eax + 0x114], ecx
+0x0040ec81  mov dword ptr [eax + 0x100], ecx
+0x0040ed79  mov dword ptr [eax + 0x104], ecx
+0x00410cad  mov dword ptr [eax + 0x11c], ecx
+0x00411279  and dword ptr [ecx + 0x10c], 0
+0x0041139d  mov dword ptr [esi + 0x10c], eax
+0x00411d5f  or dword ptr [esi + 0x118], 0xffffffff
+0x00411ec8  mov dword ptr [esi + 0xe8], eax
+0x00412339  mov dword ptr [edx + 0x10c], ecx
+0x00416042  mov dword ptr [esi + 0xe4], edi
+0x00417865  mov dword ptr [esi + 0x114], 0x1fc
+0x0041786f  mov dword ptr [esi + 0x11c], edi
+0x00417875  mov dword ptr [esi + 0x118], edi
+0x004178fc  mov dword ptr [esi + 0x100], ebx
+0x00417902  mov dword ptr [esi + 0xe8], edi
+0x00418309  mov dword ptr [esi + 0x118], 1
+0x00418366  mov dword ptr [esi + 0x118], 1
+0x004184b7  mov dword ptr [esi + 0x118], 1
+0x004184eb  mov dword ptr [esi + 0x118], ebx
+0x00418527  mov dword ptr [edi + 0x114], eax
+0x0041883a  mov dword ptr [esi + 0x118], 1
+0x0041b623  mov dword ptr [eax + 0x118], ecx
+0x0041b7a9  mov dword ptr [ecx + 0x108], eax
+0x0041c0ab  mov dword ptr [eax + 0x100], ecx
+0x0041c443  mov dword ptr [eax + 0x108], ecx
+0x0041c5b3  mov dword ptr [ecx + 0x108], eax
+0x0041c91b  mov dword ptr [eax + 0x11c], 1
+0x0041d40a  mov dword ptr [eax + 0x118], ecx
+0x00421ea9  mov dword ptr [esi + 0x11c], eax
+0x00421eba  and dword ptr [esi + 0x10c], 0
+0x00421ed6  and dword ptr [esi + 0x114], 0
+0x00422f2c  mov dword ptr [ebx + 0x108], eax
+0x00422f9e  mov dword ptr [ebx + 0x104], eax
+0x00423080  mov dword ptr [ebx + 0xfc], eax
+0x0042309e  mov dword ptr [ebx + 0x100], eax
+0x004230ac  mov dword ptr [ebx + 0x110], edi
+0x004230be  mov dword ptr [ebx + 0x10c], eax
+0x00424a33  mov dword ptr [ebx + 0x114], eax
+0x00424a3c  mov dword ptr [ebx + 0x118], eax
+0x00426fb9  or dword ptr [esi + 0x110], 0xffffffff
+0x00426fcb  mov dword ptr [esi + 0x110], edi
+0x00428ab8  mov dword ptr [edx + 0x110], ecx
+0x00429cbb  mov dword ptr [edx + 0x110], ecx
+0x0042c4af  mov dword ptr [esi + 0x118], edi
+0x0042ccaf  mov dword ptr [eax + 0xfc], ecx
+0x00430235  mov dword ptr [ebx + 0xe4], eax
+0x00431b19  mov dword ptr [esi + 0xe4], eax
+0x00431b1f  mov dword ptr [esi + 0xe8], eax
+0x00431b45  mov dword ptr [esi + 0xfc], eax
+0x00431b4b  mov dword ptr [esi + 0x100], eax
+0x00431b51  mov dword ptr [esi + 0x104], eax
+0x00431b57  mov dword ptr [esi + 0x108], eax
+0x00431b5d  mov dword ptr [esi + 0x10c], eax
+0x00431b63  mov dword ptr [esi + 0x110], eax
+0x00431b69  mov dword ptr [esi + 0x114], eax
+0x00431b6f  mov dword ptr [esi + 0x118], eax
+0x00431b75  mov dword ptr [esi + 0x11c], eax
+0x00434aed  mov dword ptr [edx + 0xfc], ecx
+0x00434f88  mov dword ptr [edx + 0xfc], ecx
+0x004376a0  mov dword ptr [esi + 0x104], 1
+0x00453767  mov byte ptr [esi + 0x104], bl
+0x00465123  or dword ptr [eax + 0x104], 0xffffffff
+0x004652a9  or dword ptr [edi + 0x104], 0xffffffff
+0x00465309  or dword ptr [eax + 0x104], 0xffffffff
+0x0046537b  and dword ptr [eax + 0x108], 0
+0x004653cd  mov dword ptr [eax + 0x108], esi
+0x00465599  mov dword ptr [ecx + 0x104], eax
+0x00466fc4  and dword ptr [esi + 0x108], 0
+0x0046f5f8  or dword ptr [eax + 0x104], 0xffffffff

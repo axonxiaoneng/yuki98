@@ -1,0 +1,14 @@
+open 10.0.2.2 2121
+user yuki yuki98
+passive
+binary
+prompt off
+lcd c:\agent
+mget agent.bat
+mget get.ftp
+mget put.ftp
+mget hide.vbs
+mget go.bat
+mget install.bat
+mget auto.reg
+quit

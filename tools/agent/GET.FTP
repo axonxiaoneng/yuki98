@@ -1,0 +1,8 @@
+open 10.0.2.2 2121
+user yuki yuki98
+passive
+binary
+prompt off
+lcd c:\agent
+get next.txt
+quit

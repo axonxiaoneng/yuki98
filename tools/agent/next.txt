@@ -1,0 +1,4 @@
+ver
+echo YUKI-ONLINE
+echo dir-check:
+dir c:\agent

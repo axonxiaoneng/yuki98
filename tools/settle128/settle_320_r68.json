@@ -1,0 +1,65 @@
+[
+ {
+  "no": 68,
+  "title": "祝你平安",
+  "artist": "孙悦",
+  "want_year": 1994,
+  "kuwo_top": [
+   {
+    "id": 239212662,
+    "album": "百年经典",
+    "dur": 250
+   },
+   {
+    "id": 311897,
+    "album": "一人一首成名曲6",
+    "dur": 249
+   },
+   {
+    "id": 491619366,
+    "album": "祝你平安（全新版）",
+    "dur": 248
+   }
+  ],
+  "netease": {
+   "album": "巨星从这里升起（一）",
+   "dur": 269
+  },
+  "score": 7,
+  "album_year": 1995,
+  "why": [
+   "发行年1995±1",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 51574337,
+   "mid": "51574337",
+   "title": "祝你平安-《都市平安夜》电视剧主题曲",
+   "artist": "孙悦",
+   "album": "心情不错",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s15/77/4022171859.jpg",
+   "mediaMid": "51574337",
+   "qualities": [
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4078960
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1530920
+    }
+   ],
+   "duration": 254
+  },
+  "flags": [
+   "发行年1995≠1994",
+   "与网易云时长不同(269s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ }
+]

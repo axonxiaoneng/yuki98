@@ -1,0 +1,7816 @@
+[
+ {
+  "no": 1,
+  "title": "大中国",
+  "artist": "高枫",
+  "want_year": 1995,
+  "kuwo_top": [
+   {
+    "id": 77584,
+    "album": "美丽新世界 新歌+精选",
+    "dur": 255
+   },
+   {
+    "id": 23232751,
+    "album": "一人一首成名曲（4）",
+    "dur": 256
+   },
+   {
+    "id": 72920100,
+    "album": "",
+    "dur": 192
+   }
+  ],
+  "netease": {
+   "album": "美丽新世界",
+   "dur": 255
+  },
+  "score": 12,
+  "album_year": 1995,
+  "why": [
+   "发行年1995吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 452880423,
+   "mid": "452880423",
+   "title": "大中国",
+   "artist": "高枫",
+   "album": "天那边的爱",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s67/88/2569366279.jpg",
+   "mediaMid": "452880423",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 172962611
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 26130513
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5725224
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 9877585
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2925527
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10317987
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4131389
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1562378
+    }
+   ],
+   "duration": 257
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 2,
+  "title": "执着",
+  "artist": "田震",
+  "want_year": 1995,
+  "kuwo_top": [
+   {
+    "id": 59324632,
+    "album": "干杯，田震 (1995-2001 作品全集)",
+    "dur": 285
+   },
+   {
+    "id": 57484,
+    "album": "红星一号",
+    "dur": 289
+   },
+   {
+    "id": 254478569,
+    "album": "时光音乐会第二季 第1期",
+    "dur": 272
+   }
+  ],
+  "netease": {
+   "album": "田震",
+   "dur": 228
+  },
+  "score": 10,
+  "album_year": 1995,
+  "why": [
+   "发行年1995吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 57484,
+   "mid": "57484",
+   "title": "执着-《燃情四季》电视剧主题曲",
+   "artist": "田震",
+   "album": "红星一号",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s3s97/30/1059529722.jpg",
+   "mediaMid": "57484",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 178771722
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 72257372
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 28856811
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 42163240
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 29947330
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 7444889
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3544186
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11565793
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4624220
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1751121
+    }
+   ],
+   "duration": 289
+  },
+  "flags": [
+   "与网易云时长不同(228s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 3,
+  "title": "红旗飘飘",
+  "artist": "孙楠",
+  "want_year": 1996,
+  "kuwo_top": [
+   {
+    "id": 51463948,
+    "album": "生生世世",
+    "dur": 255
+   },
+   {
+    "id": 449199428,
+    "album": "",
+    "dur": 201
+   },
+   {
+    "id": 106656,
+    "album": "楠得音乐盛典",
+    "dur": 252
+   }
+  ],
+  "netease": {
+   "album": "红旗飘飘",
+   "dur": 251
+  },
+  "score": 9,
+  "album_year": 1995,
+  "why": [
+   "发行年1995±1",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 51463948,
+   "mid": "51463948",
+   "title": "红旗飘飘",
+   "artist": "孙楠",
+   "album": "生生世世",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s17/25/421744949.jpg",
+   "mediaMid": "51463948",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 163798056
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 61865984
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 23938990
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 34414264
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 24536678
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5505024
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2757754
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10234101
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4089446
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1551892
+    }
+   ],
+   "duration": 255
+  },
+  "flags": [
+   "发行年1995≠1996"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 4,
+  "title": "快乐老家",
+  "artist": "陈明",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 334412393,
+    "album": "陈明 金曲",
+    "dur": 298
+   },
+   {
+    "id": 574666370,
+    "album": "电音新时代-Ultra Mix 19",
+    "dur": 405
+   },
+   {
+    "id": 501096887,
+    "album": "",
+    "dur": 208
+   }
+  ],
+  "netease": {
+   "album": "2015一声所爱·大地飞歌 第3期",
+   "dur": 254
+  },
+  "score": 3,
+  "album_year": 1998,
+  "why": [
+   "发行年1998±1",
+   "专辑像合辑",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 334412393,
+   "mid": "334412393",
+   "title": "快乐老家",
+   "artist": "陈明",
+   "album": "陈明 金曲",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s3s89/41/2865924794.jpg",
+   "mediaMid": "334412393",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 211938181
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 88688558
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 34833694
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 41439723
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 36626759
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 7759462
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 13180600
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3596615
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11932794
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4771020
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1814036
+    }
+   ],
+   "duration": 298
+  },
+  "flags": [
+   "专辑像合辑",
+   "发行年1998≠1997",
+   "与网易云时长不同(254s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 5,
+  "title": "好汉歌",
+  "artist": "刘欢",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 98012560,
+    "album": "歌声流淌四十年",
+    "dur": 190
+   },
+   {
+    "id": 251091964,
+    "album": "中国民歌荟萃NO.1",
+    "dur": 183
+   },
+   {
+    "id": 448022864,
+    "album": "欢歌2006-刘欢上海个人演唱会 (Live)",
+    "dur": 189
+   }
+  ],
+  "netease": {
+   "album": "歌声飘扬60年——向新中国成立六十周年献礼（第十七集）",
+   "dur": 192
+  },
+  "score": 4,
+  "album_year": 2019,
+  "why": [
+   "发行年2019≠1997",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 98012560,
+   "mid": "98012560",
+   "title": "好汉歌",
+   "artist": "刘欢",
+   "album": "歌声流淌四十年",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/34/3/3764949365.jpg",
+   "mediaMid": "98012560",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 126626037
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 47102033
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 18213765
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 23530045
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 6920601
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2118123
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 7633633
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3051356
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1153433
+    }
+   ],
+   "duration": 190
+  },
+  "flags": [
+   "发行年2019≠1997"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 6,
+  "title": "相约一九九八",
+  "artist": "那英/王菲",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 3938138,
+    "album": "征服",
+    "dur": 309
+   },
+   {
+    "id": 402309416,
+    "album": "精彩音乐汇",
+    "dur": 242
+   },
+   {
+    "id": 484443958,
+    "album": "世纪歌典 1978-2000(6)",
+    "dur": 310
+   }
+  ],
+  "netease": {
+   "album": "雕刻时光(中国歌曲排行榜)",
+   "dur": 308
+  },
+  "score": 12,
+  "album_year": 1998,
+  "why": [
+   "发行年1998吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 3938138,
+   "mid": "3938138",
+   "title": "相约一九九八",
+   "artist": "那英、王菲",
+   "album": "征服",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s32/83/2442541574.jpg",
+   "mediaMid": "3938138",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 204094832
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 76839649
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 29506928
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 38545653
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 29108469
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6280970
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3313500
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12383682
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4949278
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1876951
+    }
+   ],
+   "duration": 309
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 7,
+  "title": "懂你",
+  "artist": "满文军",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 5431687,
+    "album": "心满意足 (新歌",
+    "dur": 321
+   },
+   {
+    "id": 380413842,
+    "album": "",
+    "dur": 314
+   },
+   {
+    "id": 61266524,
+    "album": "",
+    "dur": 324
+   }
+  ],
+  "netease": {
+   "album": "让你的天空最美",
+   "dur": 323
+  },
+  "score": 12,
+  "album_year": 1998,
+  "why": [
+   "发行年1998吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 62851,
+   "mid": "62851",
+   "title": "懂你-《九香》电影主题曲",
+   "artist": "满文军",
+   "album": "让你的天空最美",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s0/69/2393255414.jpg",
+   "mediaMid": "62851",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 211361464
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 87451238
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 34571550
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 43295703
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 36479959
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 13610516
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3785359
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12918456
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 5169479
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1971322
+    }
+   ],
+   "duration": 323
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 8,
+  "title": "最美",
+  "artist": "羽泉",
+  "want_year": 1999,
+  "kuwo_top": [
+   {
+    "id": 296080,
+    "album": "最美",
+    "dur": 300
+   },
+   {
+    "id": 34218355,
+    "album": "感觉不到你",
+    "dur": 299
+   },
+   {
+    "id": 34192143,
+    "album": "黄金十年 Demo辑",
+    "dur": 284
+   }
+  ],
+  "netease": {
+   "album": "最美",
+   "dur": 300
+  },
+  "score": 12,
+  "album_year": 1999,
+  "why": [
+   "发行年1999吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 296080,
+   "mid": "296080",
+   "title": "最美",
+   "artist": "羽泉",
+   "album": "最美",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s82/20/486116247.jpg",
+   "mediaMid": "296080",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 200445788
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 85563801
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 33848033
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 41597009
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 34707865
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12006195
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4802478
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1824522
+    }
+   ],
+   "duration": 300
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 9,
+  "title": "你快回来",
+  "artist": "孙楠",
+  "want_year": 1999,
+  "kuwo_top": [
+   {
+    "id": 51383535,
+    "album": "南极光",
+    "dur": 267
+   },
+   {
+    "id": 92744,
+    "album": "楠得精选",
+    "dur": 266
+   },
+   {
+    "id": 636694367,
+    "album": "披荆斩棘2026 初舞台",
+    "dur": 153
+   }
+  ],
+  "netease": {
+   "album": "蓝色理想 (校园民歌)",
+   "dur": 268
+  },
+  "score": 12,
+  "album_year": 1999,
+  "why": [
+   "发行年1999吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 51383535,
+   "mid": "51383535",
+   "title": "你快回来-《永不瞑目》电视剧片尾曲",
+   "artist": "孙楠",
+   "album": "南极光",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s38/16/2151442902.jpg",
+   "mediaMid": "51383535",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 174671790
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 71376568
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 27598520
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 34466693
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 28888268
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6228541
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10485760
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3072327
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10716446
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4288675
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1614807
+    }
+   ],
+   "duration": 267
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 10,
+  "title": "天亮了",
+  "artist": "韩红",
+  "want_year": 2000,
+  "kuwo_top": [
+   {
+    "id": 237858,
+    "album": "醒了",
+    "dur": 222
+   },
+   {
+    "id": 351524506,
+    "album": "",
+    "dur": 261
+   },
+   {
+    "id": 6202529,
+    "album": "我是歌手第三季 第1期",
+    "dur": 289
+   }
+  ],
+  "netease": {
+   "album": "醒了",
+   "dur": 222
+  },
+  "score": 9,
+  "album_year": 2001,
+  "why": [
+   "发行年2001±1",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 237858,
+   "mid": "237858",
+   "title": "天亮了",
+   "artist": "韩红",
+   "album": "醒了",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s70/40/2975853745.jpg",
+   "mediaMid": "237858",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 137122283
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 53330575
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 20468203
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 27629977
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 20761804
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 4666163
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 7885291
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2390753
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8891924
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3554672
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1342177
+    }
+   ],
+   "duration": 222
+  },
+  "flags": [
+   "发行年2001≠2000"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 11,
+  "title": "心太软",
+  "artist": "任贤齐",
+  "want_year": 1996,
+  "kuwo_top": [
+   {
+    "id": 324884,
+    "album": "心太软",
+    "dur": 350
+   },
+   {
+    "id": 29291223,
+    "album": "每年流行一首",
+    "dur": 160
+   },
+   {
+    "id": 151087,
+    "album": "情义 新歌+精选 光耀全纪录",
+    "dur": 349
+   }
+  ],
+  "netease": {
+   "album": "心太软",
+   "dur": 350
+  },
+  "score": 12,
+  "album_year": 1996,
+  "why": [
+   "发行年1996吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 324884,
+   "mid": "324884",
+   "title": "心太软-《夏洛特烦恼》电影插曲",
+   "artist": "任贤齐",
+   "album": "心太软",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s77/64/3245340775.jpg",
+   "mediaMid": "324884",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 240469934
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 42383441
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 15476981
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 4215275
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 14019461
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 5609881
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 2128609
+    }
+   ],
+   "duration": 350
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 12,
+  "title": "中国人",
+  "artist": "刘德华",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 67965243,
+    "album": "中国人",
+    "dur": 232
+   },
+   {
+    "id": 148755,
+    "album": "我们的刘德华（国语版）",
+    "dur": 232
+   },
+   {
+    "id": 628053,
+    "album": "爱如此神奇",
+    "dur": 232
+   }
+  ],
+  "netease": {
+   "album": "刘德华 ’99演唱会",
+   "dur": 246
+  },
+  "score": 10,
+  "album_year": 1997,
+  "why": [
+   "发行年1997吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 628053,
+   "mid": "628053",
+   "title": "中国人",
+   "artist": "刘德华",
+   "album": "爱如此神奇",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s77/38/1824943755.jpg",
+   "mediaMid": "628053",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 163231825
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 64277708
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 24819793
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 30953963
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 25679626
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5274337
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 9227468
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2778726
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9311354
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3722444
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1405091
+    }
+   ],
+   "duration": 232
+  },
+  "flags": [
+   "与网易云时长不同(246s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 13,
+  "title": "牵手",
+  "artist": "张惠妹",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 172937,
+    "album": "牵手",
+    "dur": 284
+   },
+   {
+    "id": 172903,
+    "album": "妹力新世纪",
+    "dur": 265
+   },
+   {
+    "id": 172948,
+    "album": "爱的力量 10年情歌最精选",
+    "dur": 284
+   }
+  ],
+  "netease": {
+   "album": "牵手",
+   "dur": 284
+  },
+  "score": 12,
+  "album_year": 1998,
+  "why": [
+   "发行年1998吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 172937,
+   "mid": "172937",
+   "title": "牵手",
+   "artist": "张惠妹",
+   "album": "牵手",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s2/71/200425548.jpg",
+   "mediaMid": "172937",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 195580395
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 83225477
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 32862371
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 40412119
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 33627832
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6889144
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 12457082
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3334471
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11398021
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4561305
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1730150
+    }
+   ],
+   "duration": 284
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 14,
+  "title": "情深说话未曾讲",
+  "artist": "黎明",
+  "want_year": 1996,
+  "kuwo_top": [
+   {
+    "id": 149659,
+    "album": "你爱不爱精选",
+    "dur": 218
+   },
+   {
+    "id": 613855970,
+    "album": "MULTIVERSE OF POLYGRAM 55TH ANNIVERSARY - 黎明 II",
+    "dur": 220
+   },
+   {
+    "id": 225192,
+    "album": "环球词选-潘源良",
+    "dur": 220
+   }
+  ],
+  "netease": {
+   "album": "宝丽金传",
+   "dur": 220
+  },
+  "score": 8,
+  "album_year": 1996,
+  "why": [
+   "发行年1996吻合",
+   "专辑像合辑",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 1184269,
+   "mid": "1184269",
+   "title": "情深说话未曾讲",
+   "artist": "黎明",
+   "album": "情深精选",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s23/61/1976686645.jpg",
+   "mediaMid": "1184269",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 146265866
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 61488496
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 23970447
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 28814868
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 24935137
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5232394
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2600468
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8818524
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3523215
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1331691
+    }
+   ],
+   "duration": 220
+  },
+  "flags": [
+   "专辑像合辑"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 15,
+  "title": "K歌之王",
+  "artist": "陈奕迅",
+  "want_year": 2000,
+  "kuwo_top": [
+   {
+    "id": 125120,
+    "album": "打得火热",
+    "dur": 222
+   },
+   {
+    "id": 400494282,
+    "album": "",
+    "dur": 123
+   },
+   {
+    "id": 353244,
+    "album": "反正是我",
+    "dur": 218
+   }
+  ],
+  "netease": {
+   "album": "打得火热",
+   "dur": 222
+  },
+  "score": 12,
+  "album_year": 2000,
+  "why": [
+   "发行年2000吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 125120,
+   "mid": "125120",
+   "title": "K歌之王",
+   "artist": "陈奕迅",
+   "album": "打得火热",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/26/45/131586003.jpg",
+   "mediaMid": "125120",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 154612531
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 58216939
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 22397583
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 28605153
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 22837985
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2474639
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8891924
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3554672
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1352663
+    }
+   ],
+   "duration": 222
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 16,
+  "title": "Gangsta's Paradise",
+  "artist": "Coolio ft. L.V.",
+  "want_year": 1995,
+  "kuwo_top": [
+   {
+    "id": 300295798,
+    "album": "Hip Hop & Rap Hits 3 - Party Tyme (Backing Versions)",
+    "dur": 238
+   },
+   {
+    "id": 363652549,
+    "album": "Beats With Harnidh Apple",
+    "dur": 117
+   },
+   {
+    "id": 374652944,
+    "album": "Beats With Harnidh Apple",
+    "dur": 231
+   }
+  ],
+  "netease": {
+   "album": "Gangsta's Paradise",
+   "dur": 241
+  },
+  "score": 2,
+  "album_year": 2005,
+  "why": [
+   "发行年2005≠1995",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 287088858,
+   "mid": "287088858",
+   "title": "Gangsta",
+   "artist": "Coolio",
+   "album": "嘻哈鲜果汁",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s67/2/4200032326.jpg",
+   "mediaMid": "287088858",
+   "qualities": [
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3649044
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1384120
+    }
+   ],
+   "duration": 228
+  },
+  "flags": [
+   "发行年2005≠1995",
+   "与网易云时长不同(241s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 17,
+  "title": "Waterfalls",
+  "artist": "TLC",
+  "want_year": 1995,
+  "kuwo_top": [
+   {
+    "id": 2367767,
+    "album": "Crazysexycool",
+    "dur": 281
+   },
+   {
+    "id": 334706,
+    "album": "Billboard Top 100 Hits 1995",
+    "dur": 254
+   },
+   {
+    "id": 3327222,
+    "album": "1996 Grammy Nominees",
+    "dur": 281
+   }
+  ],
+  "netease": {
+   "album": "Crazysexycool",
+   "dur": 280
+  },
+  "score": 9,
+  "album_year": 1994,
+  "why": [
+   "发行年1994±1",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 2367767,
+   "mid": "2367767",
+   "title": "Waterfalls",
+   "artist": "TLC",
+   "album": "Crazysexycool",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/97/24/3692706229.jpg",
+   "mediaMid": "2367767",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 183500800
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 76556533
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 30429675
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 39730544
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 30146560
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6522142
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 11523850
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3261071
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11272192
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4508876
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1719664
+    }
+   ],
+   "duration": 281
+  },
+  "flags": [
+   "发行年1994≠1995"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 18,
+  "title": "Macarena (Bayside Boys Mix)",
+  "artist": "Los del Río",
+  "want_year": 1996,
+  "kuwo_top": [
+   {
+    "id": 301254919,
+    "album": "Macarena (Bayside Boys Mix) [Karaoke]",
+    "dur": 227
+   },
+   {
+    "id": 16252524,
+    "album": "BillBoard Top 100 Of 1997",
+    "dur": 233
+   },
+   {
+    "id": 40288679,
+    "album": "BillBoard Top 100 Of 1996",
+    "dur": 224
+   }
+  ],
+  "netease": {
+   "album": "Club Cutz",
+   "dur": 233
+  },
+  "score": 6,
+  "album_year": 1996,
+  "why": [
+   "发行年1996吻合",
+   "专辑像合辑",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 40288679,
+   "mid": "40288679",
+   "title": "Macarena (Bayside Boys Mix)",
+   "artist": "Los Del Rio",
+   "album": "BillBoard Top 100 Of 1996",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s32/39/353352499.jpg",
+   "mediaMid": "40288679",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 149002649
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 66794291
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 26235371
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 32977715
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 27021803
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5809111
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10433331
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2694840
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8996782
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3596615
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1373634
+    }
+   ],
+   "duration": 224
+  },
+  "flags": [
+   "专辑像合辑",
+   "与网易云时长不同(233s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 19,
+  "title": "One Sweet Day",
+  "artist": "Mariah Carey & Boyz II Men",
+  "want_year": 1996,
+  "kuwo_top": [
+   {
+    "id": 2831903,
+    "album": "Greatest Hits",
+    "dur": 282
+   },
+   {
+    "id": 41287818,
+    "album": "Daydream",
+    "dur": 282
+   },
+   {
+    "id": 624281863,
+    "album": "Daydream (30th Anniversary Edition)",
+    "dur": 290
+   }
+  ],
+  "netease": {
+   "album": "The Ballads",
+   "dur": 283
+  },
+  "score": 9,
+  "album_year": 1995,
+  "why": [
+   "发行年1995±1",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 41287818,
+   "mid": "41287818",
+   "title": "One Sweet Day",
+   "artist": "Mariah Carey、Boyz II Men",
+   "album": "Daydream",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s28/17/2132349130.jpg",
+   "mediaMid": "41287818",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 192350781
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 82344673
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 31866224
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 36805017
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 33082572
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3198156
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11314135
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4519362
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1719664
+    }
+   ],
+   "duration": 282
+  },
+  "flags": [
+   "发行年1995≠1996"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 20,
+  "title": "Candle in the Wind 1997",
+  "artist": "Elton John",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 16641154,
+    "album": "Candle In The Wind 1997 / Something About ...",
+    "dur": 250
+   },
+   {
+    "id": 45848870,
+    "album": "Goodbye Yellow Brick Road (Deluxe Edition)",
+    "dur": 227
+   },
+   {
+    "id": 3963792,
+    "album": "Classic Number 1's",
+    "dur": 229
+   }
+  ],
+  "netease": {
+   "album": "Something About Way You Look TonightCandle in the Wind 1997",
+   "dur": 250
+  },
+  "score": 12,
+  "album_year": 1997,
+  "why": [
+   "发行年1997吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 16641154,
+   "mid": "16641154",
+   "title": "Candle In The Wind 1997",
+   "artist": "Elton John",
+   "album": "Candle In The Wind 1997 / Something About ...",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s49/95/966168633.jpg",
+   "mediaMid": "16641154",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 170267770
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 62274928
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 23519559
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 31520194
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 24924651
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2715811
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10003415
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4005560
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1520435
+    }
+   ],
+   "duration": 250
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 21,
+  "title": "You Were Meant for Me / Foolish Games",
+  "artist": "Jewel",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 546067766,
+    "album": "You Were Meant for Me",
+    "dur": 245
+   },
+   {
+    "id": 569472824,
+    "album": "You Lift Me Up",
+    "dur": 327
+   },
+   {
+    "id": 56048997,
+    "album": "Funnygirl",
+    "dur": 374
+   }
+  ],
+  "netease": {
+   "album": "Funny Girl",
+   "dur": 374
+  },
+  "score": 2,
+  "album_year": 1995,
+  "why": [
+   "发行年1995≠1997",
+   "专辑内340s≠254s",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 45856772,
+   "mid": "45856772",
+   "title": "You Were Meant For Me",
+   "artist": "Jewel",
+   "album": "Pieces Of You",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s75/18/3088045277.jpg",
+   "mediaMid": "45856772",
+   "qualities": [
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 61299752
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 24033361
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 31362908
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 23676846
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5389680
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2726297
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10181672
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4068474
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1541406
+    }
+   ],
+   "duration": 254
+  },
+  "flags": [
+   "发行年1995≠1997",
+   "与网易云时长不同(374s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 22,
+  "title": "Too Close",
+  "artist": "Next",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 9862768,
+    "album": "Platinum & Gold Collection",
+    "dur": 258
+   },
+   {
+    "id": 45145972,
+    "album": "Rated Next (Explicit)",
+    "dur": 259
+   },
+   {
+    "id": 15669417,
+    "album": "R'n'B de luxe (Le meilleur du R'n'B de 92 à 99)",
+    "dur": 259
+   }
+  ],
+  "netease": {
+   "album": "Rated Next",
+   "dur": 260
+  },
+  "score": 9,
+  "album_year": 1997,
+  "why": [
+   "发行年1997±1",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 45145972,
+   "mid": "45145972",
+   "title": "Too Close (Explicit)",
+   "artist": "Next",
+   "album": "Rated Next (Explicit)",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/76/72/2674185937.jpg",
+   "mediaMid": "45145972",
+   "qualities": [
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5431623
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2998927
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10391388
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4152360
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1583349
+    }
+   ],
+   "duration": 259
+  },
+  "flags": [
+   "发行年1997≠1998"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 23,
+  "title": "The Boy Is Mine",
+  "artist": "Brandy & Monica",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 40302901,
+    "album": "The Roots Of Glee",
+    "dur": 229
+   },
+   {
+    "id": 43767110,
+    "album": "Karaoke - Brandy",
+    "dur": 232
+   },
+   {
+    "id": 42405024,
+    "album": "The Boy Is Mine (In the Style of Brandy & Monica) [Karaoke Version] - Single",
+    "dur": 230
+   }
+  ],
+  "netease": {
+   "album": "Never Say Never",
+   "dur": 294
+  },
+  "score": 2,
+  "album_year": 2010,
+  "why": [
+   "发行年2010≠1998",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 40302901,
+   "mid": "40302901",
+   "title": "The Boy Is Mine (Made Famous By Brandy & Monica)",
+   "artist": "The Hit Crew",
+   "album": "The Roots Of Glee",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s3s45/2/63732170.jpg",
+   "mediaMid": "40302901",
+   "qualities": [
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 28605153
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5358223
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2694840
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9164554
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3670016
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1394606
+    }
+   ],
+   "duration": 229
+  },
+  "flags": [
+   "发行年2010≠1998",
+   "与网易云时长不同(294s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 24,
+  "title": "Believe",
+  "artist": "Cher",
+  "want_year": 1999,
+  "kuwo_top": [
+   {
+    "id": 69362,
+    "album": "Believe",
+    "dur": 239
+   },
+   {
+    "id": 68387553,
+    "album": "Return of the 90s",
+    "dur": 239
+   },
+   {
+    "id": 40494466,
+    "album": "Believe (Remixes)",
+    "dur": 239
+   }
+  ],
+  "netease": {
+   "album": "Believe",
+   "dur": 239
+  },
+  "score": 9,
+  "album_year": 1998,
+  "why": [
+   "发行年1998±1",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 69362,
+   "mid": "69362",
+   "title": "Believe",
+   "artist": "Cher",
+   "album": "Believe",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s65/2/879466101.jpg",
+   "mediaMid": "69362",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 170498457
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 73977036
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 29066526
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 33051115
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 29790044
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5630853
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 9888071
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2736783
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9563013
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3827302
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1447034
+    }
+   ],
+   "duration": 239
+  },
+  "flags": [
+   "发行年1998≠1999"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 25,
+  "title": "Breathe",
+  "artist": "Faith Hill",
+  "want_year": 2000,
+  "kuwo_top": [
+   {
+    "id": 305072,
+    "album": "Breathe",
+    "dur": 250
+   },
+   {
+    "id": 346199,
+    "album": "Billboard Top 20 Hits 2000",
+    "dur": 250
+   },
+   {
+    "id": 316431,
+    "album": "The Hits",
+    "dur": 247
+   }
+  ],
+  "netease": {
+   "album": "Breathe",
+   "dur": 250
+  },
+  "score": 9,
+  "album_year": 1999,
+  "why": [
+   "发行年1999±1",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 305072,
+   "mid": "305072",
+   "title": "Breathe",
+   "artist": "Faith Hill",
+   "album": "Breathe",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s30/36/2359773627.png",
+   "mediaMid": "305072",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 178195005
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 75686215
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 29632757
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 33889976
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 30545018
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6144655
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10716446
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2925527
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10003415
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4005560
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1520435
+    }
+   ],
+   "duration": 250
+  },
+  "flags": [
+   "发行年1999≠2000"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 26,
+  "title": "潇洒走一回",
+  "artist": "叶蒨文",
+  "want_year": 1991,
+  "kuwo_top": [
+   {
+    "id": 66517137,
+    "album": "叶蒨文国语精选",
+    "dur": 250
+   },
+   {
+    "id": 1035041,
+    "album": "瀟洒走一回",
+    "dur": 250
+   },
+   {
+    "id": 14555937,
+    "album": "",
+    "dur": 249
+   }
+  ],
+  "netease": {
+   "album": "潇洒走一回",
+   "dur": 252
+  },
+  "score": 12,
+  "album_year": 1991,
+  "why": [
+   "发行年1991吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 1035041,
+   "mid": "1035041",
+   "title": "潇洒走一回-《京城四少》电视剧主题曲|《这！就是街舞》第十一期背景音乐",
+   "artist": "叶蒨文",
+   "album": "瀟洒走一回",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s94/39/2584288293.jpg",
+   "mediaMid": "1035041",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 175238021
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 74522296
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 29129441
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 33690746
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 30094131
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5861539
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10003415
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2904555
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10034872
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4016046
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1509949
+    }
+   ],
+   "duration": 250
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 27,
+  "title": "水手",
+  "artist": "郑智化",
+  "want_year": 1992,
+  "kuwo_top": [
+   {
+    "id": 55219,
+    "album": "私房歌",
+    "dur": 292
+   },
+   {
+    "id": 491898150,
+    "album": "郑式影响2005北京演唱会",
+    "dur": 251
+   },
+   {
+    "id": 370597757,
+    "album": "",
+    "dur": 113
+   }
+  ],
+  "netease": {
+   "album": "私房歌",
+   "dur": 297
+  },
+  "score": 10,
+  "album_year": 1992,
+  "why": [
+   "发行年1992吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 55219,
+   "mid": "55219",
+   "title": "水手",
+   "artist": "郑智化",
+   "album": "私房歌",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/71/11/915681638.jpg",
+   "mediaMid": "55219",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 199617413
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 84997570
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 32862371
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 42813358
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 33879490
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 7098859
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 12352225
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3491758
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11712593
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4687134
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1782579
+    }
+   ],
+   "duration": 292
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 28,
+  "title": "吻别",
+  "artist": "张学友",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 157908,
+    "album": "吻别",
+    "dur": 302
+   },
+   {
+    "id": 511332,
+    "album": "国语经典101",
+    "dur": 304
+   },
+   {
+    "id": 323313747,
+    "album": "",
+    "dur": 288
+   }
+  ],
+  "netease": {
+   "album": "吻别",
+   "dur": 302
+  },
+  "score": 12,
+  "album_year": 1993,
+  "why": [
+   "发行年1993吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 157908,
+   "mid": "157908",
+   "title": "吻别",
+   "artist": "张学友",
+   "album": "吻别",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s28/49/1873834570.jpg",
+   "mediaMid": "157908",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 191711150
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 72613888
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 27965521
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 39279656
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 28804382
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12090081
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4833935
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1845493
+    }
+   ],
+   "duration": 302
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 29,
+  "title": "海阔天空",
+  "artist": "Beyond",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 5886682,
+    "album": "乐与怒",
+    "dur": 324
+   },
+   {
+    "id": 155169760,
+    "album": "",
+    "dur": 193
+   },
+   {
+    "id": 174250,
+    "album": "华纳至尊金曲",
+    "dur": 322
+   }
+  ],
+  "netease": {
+   "album": "华纳超极品音色系列",
+   "dur": 239
+  },
+  "score": 10,
+  "album_year": 1993,
+  "why": [
+   "发行年1993吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 5886682,
+   "mid": "5886682",
+   "title": "海阔天空-《九五2班》网络电影插曲",
+   "artist": "BEYOND",
+   "album": "乐与怒",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/28/42/1776247091.jpg",
+   "mediaMid": "5886682",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 198505922
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 82407587
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 31992053
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 41397780
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 32883343
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 7287603
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3690987
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12991856
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 5200936
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1981808
+    }
+   ],
+   "duration": 324
+  },
+  "flags": [
+   "与网易云时长不同(239s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 30,
+  "title": "爱如潮水",
+  "artist": "张信哲",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 51386354,
+    "album": "心事",
+    "dur": 274
+   },
+   {
+    "id": 4826617,
+    "album": "永恒金曲 影音典藏精选",
+    "dur": 270
+   },
+   {
+    "id": 51414565,
+    "album": "拥有",
+    "dur": 275
+   }
+  ],
+  "netease": {
+   "album": "心事",
+   "dur": 274
+  },
+  "score": 12,
+  "album_year": 1993,
+  "why": [
+   "发行年1993吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 51386354,
+   "mid": "51386354",
+   "title": "爱如潮水",
+   "artist": "张信哲",
+   "album": "心事",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s23/56/333280591.jpg",
+   "mediaMid": "51386354",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 180921303
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 66112716
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 25679626
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 34990981
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 26151485
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5997854
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 9930014
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3030384
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10999562
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4404019
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1656750
+    }
+   ],
+   "duration": 274
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 31,
+  "title": "朋友",
+  "artist": "周华健",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 321345,
+    "album": "朋友",
+    "dur": 312
+   },
+   {
+    "id": 206402218,
+    "album": "",
+    "dur": 305
+   },
+   {
+    "id": 300028606,
+    "album": "",
+    "dur": 304
+   }
+  ],
+  "netease": {
+   "album": "朋友",
+   "dur": 312
+  },
+  "score": 12,
+  "album_year": 1997,
+  "why": [
+   "发行年1997吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 321345,
+   "mid": "321345",
+   "title": "朋友",
+   "artist": "周华健",
+   "album": "朋友",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s94/46/2318644580.jpg",
+   "mediaMid": "321345",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 205132922
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 79628861
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 31897681
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 32191283
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12499025
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 5001707
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1887436
+    }
+   ],
+   "duration": 312
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 32,
+  "title": "听海",
+  "artist": "张惠妹",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 64462,
+    "album": "Bad Boy",
+    "dur": 318
+   },
+   {
+    "id": 492445371,
+    "album": "Bad Boy（黑胶版）",
+    "dur": 316
+   },
+   {
+    "id": 3612250,
+    "album": "AMeiZING Live 世界巡回演唱会",
+    "dur": 193
+   }
+  ],
+  "netease": {
+   "album": "A-mei Acoustic BEST(2019)",
+   "dur": 319
+  },
+  "score": 12,
+  "album_year": 1997,
+  "why": [
+   "发行年1997吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 64462,
+   "mid": "64462",
+   "title": "听海",
+   "artist": "张惠妹",
+   "album": "Bad Boy",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/49/35/2557813476.jpg",
+   "mediaMid": "64462",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 201588736
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 84043366
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 32747028
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 41775267
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 33774632
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 12121538
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3596615
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12740198
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 5096079
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1939865
+    }
+   ],
+   "duration": 318
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 33,
+  "title": "伤心太平洋",
+  "artist": "任贤齐",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 61997,
+    "album": "爱像太平洋",
+    "dur": 266
+   },
+   {
+    "id": 401023,
+    "album": "任贤齐 Love & Beloved 2008 演唱会",
+    "dur": 260
+   },
+   {
+    "id": 265600789,
+    "album": "",
+    "dur": 281
+   }
+  ],
+  "netease": {
+   "album": "爱像太平洋",
+   "dur": 266
+  },
+  "score": 12,
+  "album_year": 1998,
+  "why": [
+   "发行年1998吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 61997,
+   "mid": "61997",
+   "title": "伤心太平洋-《神雕侠侣》电视剧片尾曲|《路边野餐》电影插曲",
+   "artist": "任贤齐",
+   "album": "爱像太平洋",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s89/2/3988103284.jpg",
+   "mediaMid": "61997",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 188628336
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 82439045
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 33365688
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 33606860
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 11219763
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10653532
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4257218
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1614807
+    }
+   ],
+   "duration": 266
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 34,
+  "title": "后来",
+  "artist": "刘若英",
+  "want_year": 1999,
+  "kuwo_top": [
+   {
+    "id": 96765035,
+    "album": "2020 刘若英陪你 献上录音专辑",
+    "dur": 309
+   },
+   {
+    "id": 58550,
+    "album": "我等你",
+    "dur": 341
+   },
+   {
+    "id": 433231772,
+    "album": "",
+    "dur": 336
+   }
+  ],
+  "netease": {
+   "album": "我等你",
+   "dur": 341
+  },
+  "score": 9,
+  "album_year": 2000,
+  "why": [
+   "发行年2000±1",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 58550,
+   "mid": "58550",
+   "title": "后来-《后来的我们》电影彩蛋歌曲",
+   "artist": "刘若英",
+   "album": "我等你",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s23/54/495894052.jpg",
+   "mediaMid": "58550",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 229900288
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 96993280
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 38325452
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 39048970
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 13809745
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 13662945
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 5463080
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 2055208
+    }
+   ],
+   "duration": 341
+  },
+  "flags": [
+   "发行年2000≠1999"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 35,
+  "title": "涛声依旧",
+  "artist": "毛宁",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 177644705,
+    "album": "百年经典",
+    "dur": 275
+   },
+   {
+    "id": 647171,
+    "album": "请让我的情感留在你身边",
+    "dur": 276
+   },
+   {
+    "id": 271085074,
+    "album": "名歌绝唱 (五)",
+    "dur": 385
+   }
+  ],
+  "netease": {
+   "album": "请让我的情感留在你身边",
+   "dur": 275
+  },
+  "score": 12,
+  "album_year": 1993,
+  "why": [
+   "发行年1993吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 647171,
+   "mid": "647171",
+   "title": "涛声依旧",
+   "artist": "毛宁",
+   "album": "请让我的情感留在你身边",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s55/74/985403005.jpg",
+   "mediaMid": "647171",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 181508505
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 70254592
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 27273461
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 35955671
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 28007464
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6018826
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10391388
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3030384
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11020533
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4404019
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1646264
+    }
+   ],
+   "duration": 276
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 36,
+  "title": "同桌的你",
+  "artist": "老狼",
+  "want_year": 1994,
+  "kuwo_top": [
+   {
+    "id": 1032826,
+    "album": "校园民谣 1",
+    "dur": 224
+   },
+   {
+    "id": 5073127,
+    "album": "校园名曲精选",
+    "dur": 232
+   },
+   {
+    "id": 62559,
+    "album": "恋恋风尘",
+    "dur": 232
+   }
+  ],
+  "netease": {
+   "album": "龙凤金歌榜",
+   "dur": 230
+  },
+  "score": 10,
+  "album_year": 1994,
+  "why": [
+   "发行年1994吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 1032826,
+   "mid": "1032826",
+   "title": "同桌的你",
+   "artist": "老狼",
+   "album": "校园民谣 1",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/56/61/4290901166.jpg",
+   "mediaMid": "1032826",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 142711193
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 59454259
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 22670213
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 30901534
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 23288872
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 8493465
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2485125
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8975810
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3586129
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1363148
+    }
+   ],
+   "duration": 224
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 37,
+  "title": "雾里看花",
+  "artist": "那英",
+  "want_year": 1995,
+  "kuwo_top": [
+   {
+    "id": 23245326,
+    "album": "一人一首成名曲6",
+    "dur": 242
+   },
+   {
+    "id": 56062403,
+    "album": "那英 全经典演唱会",
+    "dur": 138
+   },
+   {
+    "id": 278674448,
+    "album": "龙凤金歌榜",
+    "dur": 245
+   }
+  ],
+  "netease": {
+   "album": "龙凤金歌榜",
+   "dur": 242
+  },
+  "score": 12,
+  "album_year": 1995,
+  "why": [
+   "发行年1995吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 278674448,
+   "mid": "278674448",
+   "title": "雾里看花",
+   "artist": "那英",
+   "album": "龙凤金歌榜",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s82/23/34109569.jpg",
+   "mediaMid": "278674448",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 154140672
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 63826821
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 24956108
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 33470545
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5714739
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 9479127
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2778726
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9804185
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3921674
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1488977
+    }
+   ],
+   "duration": 245
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 38,
+  "title": "常回家看看",
+  "artist": "陈红",
+  "want_year": 1999,
+  "kuwo_top": [
+   {
+    "id": 146691888,
+    "album": "常回家看看",
+    "dur": 292
+   },
+   {
+    "id": 20097234,
+    "album": "",
+    "dur": 258
+   },
+   {
+    "id": 166302128,
+    "album": "“在这儿过年”广东卫视金牛贺岁特别节目",
+    "dur": 290
+   }
+  ],
+  "netease": {
+   "album": "歌声飘扬60年——向新中国成立六十周年献礼（第二十五集）",
+   "dur": 292
+  },
+  "score": 4,
+  "album_year": 2021,
+  "why": [
+   "发行年2021≠1999",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 146691888,
+   "mid": "146691888",
+   "title": "常回家看看",
+   "artist": "陈红",
+   "album": "常回家看看",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s58/43/2016050599.jpg",
+   "mediaMid": "146691888",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 192696811
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 80572579
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 31195136
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 38335938
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 61719183
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6301941
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 11093934
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3229614
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11712593
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4687134
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1772093
+    }
+   ],
+   "duration": 292
+  },
+  "flags": [
+   "发行年2021≠1999"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 39,
+  "title": "沧海一声笑",
+  "artist": "许冠杰",
+  "want_year": 1990,
+  "kuwo_top": [
+   {
+    "id": 45858559,
+    "album": "20周年-许冠杰 90'电影金曲精选",
+    "dur": 178
+   },
+   {
+    "id": 2707137,
+    "album": "沧海一声笑",
+    "dur": 175
+   },
+   {
+    "id": 81538,
+    "album": "纪念金唱片",
+    "dur": 178
+   }
+  ],
+  "netease": {
+   "album": "沧海一声笑",
+   "dur": 175
+  },
+  "score": 5,
+  "album_year": 1991,
+  "why": [
+   "发行年1991±1",
+   "专辑像合辑",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 460799039,
+   "mid": "460799039",
+   "title": "沧海一声笑 (黑胶版)",
+   "artist": "许冠杰",
+   "album": "宝丽金超白金精选特辑II（黑胶版）",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s3s3/27/1025289520.jpg",
+   "mediaMid": "460799039",
+   "qualities": [
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 17427333
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 7119831
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 2852126
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1069547
+    }
+   ],
+   "duration": 177
+  },
+  "flags": [
+   "专辑像合辑",
+   "发行年1991≠1990"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 40,
+  "title": "男儿当自强",
+  "artist": "林子祥",
+  "want_year": 1991,
+  "kuwo_top": [
+   {
+    "id": 51573018,
+    "album": "影视金曲16首",
+    "dur": 256
+   },
+   {
+    "id": 149312,
+    "album": "祥情廿载",
+    "dur": 256
+   },
+   {
+    "id": 51570640,
+    "album": "这次你是真的伤了我的心",
+    "dur": 171
+   }
+  ],
+  "netease": {
+   "album": "港乐。林子祥2002",
+   "dur": 352
+  },
+  "score": 10,
+  "album_year": 1991,
+  "why": [
+   "发行年1991吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 51570640,
+   "mid": "51570640",
+   "title": "男儿当自强",
+   "artist": "林子祥",
+   "album": "这次你是真的伤了我的心",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s90/74/1960952681.jpg",
+   "mediaMid": "51570640",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 117964800
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 44952453
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 17479761
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 23519559
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 33187430
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 7077888
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2118123
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 6878658
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 2747269
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1048576
+    }
+   ],
+   "duration": 171
+  },
+  "flags": [
+   "与网易云时长不同(352s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 41,
+  "title": "千年等一回",
+  "artist": "高胜美",
+  "want_year": 1992,
+  "kuwo_top": [
+   {
+    "id": 59573,
+    "album": "新白娘子传奇 电视剧原声带",
+    "dur": 218
+   },
+   {
+    "id": 329461,
+    "album": "美丽的回忆",
+    "dur": 214
+   },
+   {
+    "id": 19283654,
+    "album": "经典金曲 (3) 如果你是我的传说",
+    "dur": 218
+   }
+  ],
+  "netease": {
+   "album": "经典金选3 如果你是我的传说",
+   "dur": 213
+  },
+  "score": 6,
+  "album_year": 1992,
+  "why": [
+   "发行年1992吻合",
+   "专辑像合辑",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 19283654,
+   "mid": "19283654",
+   "title": "千年等一回-《新白娘子传奇》片头曲|《又见白娘子》电视剧主题曲",
+   "artist": "高胜美",
+   "album": "经典金曲 (3) 如果你是我的传说",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s61/51/3542300943.jpg",
+   "mediaMid": "19283654",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 143162081
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 59569602
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 23477616
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 29108469
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 24484249
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8734638
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3491758
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1300234
+    }
+   ],
+   "duration": 218
+  },
+  "flags": [
+   "专辑像合辑"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 42,
+  "title": "新鸳鸯蝴蝶梦",
+  "artist": "黄安",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 58124,
+    "album": "新鸳鸯蝴蝶梦",
+    "dur": 261
+   },
+   {
+    "id": 51498880,
+    "album": "国语经典老歌·世纪男人",
+    "dur": 259
+   },
+   {
+    "id": 144031770,
+    "album": "",
+    "dur": 354
+   }
+  ],
+  "netease": {
+   "album": "新鸳鸯蝴蝶梦",
+   "dur": 261
+  },
+  "score": 12,
+  "album_year": 1993,
+  "why": [
+   "发行年1993吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 58124,
+   "mid": "58124",
+   "title": "新鸳鸯蝴蝶梦-《包青天》电视剧主题曲|《路边野餐》电影插曲",
+   "artist": "黄安",
+   "album": "新鸳鸯蝴蝶梦",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s72/52/2744899824.jpg",
+   "mediaMid": "58124",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 176695541
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 65168998
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 25281167
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 32904314
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 25553797
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5735710
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2936012
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10464788
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4183818
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1583349
+    }
+   ],
+   "duration": 261
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 43,
+  "title": "爱江山更爱美人",
+  "artist": "李丽芬",
+  "want_year": 1994,
+  "kuwo_top": [
+   {
+    "id": 662376,
+    "album": "就这样约定",
+    "dur": 319
+   },
+   {
+    "id": 63813462,
+    "album": "流淌的歌声 第7期",
+    "dur": 279
+   },
+   {
+    "id": 162185289,
+    "album": "",
+    "dur": 330
+   }
+  ],
+  "netease": {
+   "album": "李丽芬的东西(爱不释手)",
+   "dur": 320
+  },
+  "score": 12,
+  "album_year": 1994,
+  "why": [
+   "发行年1994吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 662376,
+   "mid": "662376",
+   "title": "爱江山更爱美人-《倚天屠龙记》电视剧片尾曲",
+   "artist": "李丽芬",
+   "album": "就这样约定",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s43/21/73540565.jpg",
+   "mediaMid": "662376",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 211120291
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 87765811
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 35253125
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 35840327
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12792627
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 5117050
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1929379
+    }
+   ],
+   "duration": 319
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 44,
+  "title": "一生所爱",
+  "artist": "卢冠廷",
+  "want_year": 1995,
+  "kuwo_top": [
+   {
+    "id": 21762578,
+    "album": "齐天周大圣之西游双记 电影歌乐游唱版",
+    "dur": 273
+   },
+   {
+    "id": 40989786,
+    "album": "Movie to Music",
+    "dur": 319
+   },
+   {
+    "id": 38000118,
+    "album": "齐天周大圣之西游双记",
+    "dur": 273
+   }
+  ],
+  "netease": {
+   "album": "齐天周大圣之西游双记 电影歌乐游唱版",
+   "dur": 248
+  },
+  "score": 10,
+  "album_year": 1995,
+  "why": [
+   "发行年1995吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 21762578,
+   "mid": "21762578",
+   "title": "一生所爱-《大话西游》电影插曲|《港囧》电影插曲|《热血街舞团》第九期背景音乐",
+   "artist": "卢冠廷、莫文蔚",
+   "album": "齐天周大圣之西游双记 电影歌乐游唱版",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s6/60/2253976401.jpg",
+   "mediaMid": "21762578",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 158492262
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 62033756
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 24914165
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 36196843
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 25501368
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10947133
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4383047
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1656750
+    }
+   ],
+   "duration": 273
+  },
+  "flags": [
+   "与网易云时长不同(248s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 45,
+  "title": "当",
+  "artist": "动力火车",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 1076345,
+    "album": "就是红 光辉全记录",
+    "dur": 293
+   },
+   {
+    "id": 14656359,
+    "album": "我是歌手第二季 第9期",
+    "dur": 309
+   },
+   {
+    "id": 4728147,
+    "album": "",
+    "dur": 313
+   }
+  ],
+  "netease": {
+   "album": "我是歌手第二季 第9期",
+   "dur": 293
+  },
+  "score": 12,
+  "album_year": 1998,
+  "why": [
+   "发行年1998吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 151082727,
+   "mid": "151082727",
+   "title": "当 (Karaoke)",
+   "artist": "动力火车",
+   "album": "还珠格格・苍天有泪 琼瑶大卖连续剧全纪录",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s50/71/1374976360.jpg",
+   "mediaMid": "151082727",
+   "qualities": [
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4718592
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1772093
+    }
+   ],
+   "duration": 294
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 46,
+  "title": "Smells Like Teen Spirit",
+  "artist": "Nirvana",
+  "want_year": 1991,
+  "kuwo_top": [
+   {
+    "id": 57134116,
+    "album": "Nevermind (Deluxe Edition) [Explicit]",
+    "dur": 301
+   },
+   {
+    "id": 28645530,
+    "album": "Smells Like Teen Spirit",
+    "dur": 275
+   },
+   {
+    "id": 57132612,
+    "album": "Nevermind (Remastered) [Explicit]",
+    "dur": 301
+   }
+  ],
+  "netease": {
+   "album": "Nevermind (Super Deluxe Edition)",
+   "dur": 285
+  },
+  "score": 10,
+  "album_year": 1991,
+  "why": [
+   "发行年1991吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 57134116,
+   "mid": "57134116",
+   "title": "Smells Like Teen Spirit",
+   "artist": "Nirvana",
+   "album": "Nevermind (Deluxe Edition) [Explicit]",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s76/77/1382861299.jpg",
+   "mediaMid": "57134116",
+   "qualities": [
+    {
+     "filename": "4000.flac",
+     "quality": "hires",
+     "size": 119359406
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 69803704
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 7046430
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 12132024
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3565158
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12048138
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4823449
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1835008
+    }
+   ],
+   "duration": 301
+  },
+  "flags": [
+   "与网易云时长不同(285s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 47,
+  "title": "I Will Always Love You",
+  "artist": "Whitney Houston",
+  "want_year": 1992,
+  "kuwo_top": [
+   {
+    "id": 654535874,
+    "album": "Whitney Houston - i grandi successi",
+    "dur": 271
+   },
+   {
+    "id": 33074582,
+    "album": "I Wish You Love: More From The Bodyguard",
+    "dur": 274
+   },
+   {
+    "id": 220521,
+    "album": "2006 KTV 点唱精选西洋总排行",
+    "dur": 267
+   }
+  ],
+  "netease": {
+   "album": "I Will Always Love You",
+   "dur": 252
+  },
+  "score": 10,
+  "album_year": 1992,
+  "why": [
+   "发行年1992吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 69002923,
+   "mid": "69002923",
+   "title": "I Will Always Love You",
+   "artist": "Whitney Houston",
+   "album": "The Bodyguard - Original Soundtrack Album",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/27/53/777091957.jpg",
+   "mediaMid": "69002923",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 166283182
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 62673387
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 24400363
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 34089205
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2956984
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10842275
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4341104
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1646264
+    }
+   ],
+   "duration": 271
+  },
+  "flags": [
+   "与网易云时长不同(252s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 48,
+  "title": "Zombie",
+  "artist": "The Cranberries",
+  "want_year": 1994,
+  "kuwo_top": [
+   {
+    "id": 644441104,
+    "album": "Pop Punk Internacional: Hits para Viver a Energia do Festival",
+    "dur": 474
+   },
+   {
+    "id": 26060841,
+    "album": "Stars: The Best Of The Cranberries 1992-2002",
+    "dur": 306
+   },
+   {
+    "id": 632666799,
+    "album": "Rock para Recordar",
+    "dur": 305
+   }
+  ],
+  "netease": {
+   "album": "Something Else",
+   "dur": 241
+  },
+  "score": 10,
+  "album_year": 1994,
+  "why": [
+   "发行年1994吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 303775,
+   "mid": "303775",
+   "title": "Zombie",
+   "artist": "The Cranberries",
+   "album": "No Need To Argue",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s23/75/2892567893.jpg",
+   "mediaMid": "303775",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 216426086
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 91383398
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 36238786
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 41125150
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 37308334
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 7266631
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3596615
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12257853
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4907335
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1866465
+    }
+   ],
+   "duration": 306
+  },
+  "flags": [
+   "与网易云时长不同(241s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 49,
+  "title": "Lemon Tree",
+  "artist": "Fool's Garden",
+  "want_year": 1995,
+  "kuwo_top": [
+   {
+    "id": 16091854,
+    "album": "Dish of the Day",
+    "dur": 191
+   },
+   {
+    "id": 7852148,
+    "album": "Dish of the Day",
+    "dur": 190
+   },
+   {
+    "id": 47561845,
+    "album": "Lemon Tree",
+    "dur": 191
+   }
+  ],
+  "netease": {
+   "album": "High Time",
+   "dur": 178
+  },
+  "score": 10,
+  "album_year": 1995,
+  "why": [
+   "发行年1995吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 7852148,
+   "mid": "7852148",
+   "title": "Lemon Tree",
+   "artist": "Fool's Garden",
+   "album": "Dish of the Day",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/9/70/2642543714.jpg",
+   "mediaMid": "7852148",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 125661347
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 53372518
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 20919091
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 25406996
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 21705523
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 4487905
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 7906263
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2212495
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 7623147
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3051356
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1163919
+    }
+   ],
+   "duration": 190
+  },
+  "flags": [
+   "与网易云时长不同(178s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 50,
+  "title": "My Heart Will Go On",
+  "artist": "Céline Dion",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 4165584,
+    "album": "Titanic (Original Motion Picture Soundtrack)",
+    "dur": 310
+   },
+   {
+    "id": 40938961,
+    "album": "泰坦尼克电影音乐",
+    "dur": 310
+   },
+   {
+    "id": 13106589,
+    "album": "Titanic: Original Motion Picture Soundtrack - Anniversary Edition",
+    "dur": 310
+   }
+  ],
+  "netease": {
+   "album": "A New Day...Live in Las Vegas",
+   "dur": 403
+  },
+  "score": 4,
+  "album_year": null,
+  "why": [
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 40938961,
+   "mid": "40938961",
+   "title": "My Heart Will Go On-《泰坦尼克号》电影主题曲",
+   "artist": "Céline Dion",
+   "album": "泰坦尼克电影音乐",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s78/67/991520246.jpg",
+   "mediaMid": "40938961",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 191396577
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 64487424
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 25469911
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 39562772
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 25910312
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 11104419
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3355443
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12425625
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4970250
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1887436
+    }
+   ],
+   "duration": 310
+  },
+  "flags": [
+   "与网易云时长不同(403s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 51,
+  "title": "Big Big World",
+  "artist": "Emilia",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 7251317,
+    "album": "Big Big World",
+    "dur": 205
+   },
+   {
+    "id": 89490904,
+    "album": "Big Big World",
+    "dur": 205
+   },
+   {
+    "id": 79484059,
+    "album": "Mucho Dance",
+    "dur": 210
+   }
+  ],
+  "netease": {
+   "album": "Big Big World",
+   "dur": 185
+  },
+  "score": 10,
+  "album_year": 1998,
+  "why": [
+   "发行年1998吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 7251317,
+   "mid": "7251317",
+   "title": "Big Big World",
+   "artist": "Emilia",
+   "album": "Big Big World",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s60/34/1179990369.jpg",
+   "mediaMid": "7251317",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 134930759
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 57524879
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 21957181
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 27619491
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 21789409
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 4320133
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 7507804
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2191523
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8220835
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3292528
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1237319
+    }
+   ],
+   "duration": 205
+  },
+  "flags": [
+   "与网易云时长不同(185s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 52,
+  "title": "I Want It That Way",
+  "artist": "Backstreet Boys",
+  "want_year": 1999,
+  "kuwo_top": [
+   {
+    "id": 2196915,
+    "album": "The Very Best of Backstreet Boys",
+    "dur": 213
+   },
+   {
+    "id": 195563,
+    "album": "I Want It That Way",
+    "dur": 215
+   },
+   {
+    "id": 289556312,
+    "album": "",
+    "dur": 206
+   }
+  ],
+  "netease": {
+   "album": "Millennium",
+   "dur": 202
+  },
+  "score": 10,
+  "album_year": 1999,
+  "why": [
+   "发行年1999吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 195563,
+   "mid": "195563",
+   "title": "I Want It That Way",
+   "artist": "Backstreet Boys",
+   "album": "I Want It That Way",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/76/0/436378650.jpg",
+   "mediaMid": "195563",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 154360872
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 66637004
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 25732055
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 28772925
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 26518487
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 8545894
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2495610
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8608808
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3439329
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1300234
+    }
+   ],
+   "duration": 215
+  },
+  "flags": [
+   "与网易云时长不同(202s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 53,
+  "title": "忘情水",
+  "artist": "刘德华",
+  "want_year": 1994,
+  "kuwo_top": [
+   {
+    "id": 325771,
+    "album": "忘情水",
+    "dur": 266
+   },
+   {
+    "id": 22857473,
+    "album": "笨小孩 国语精选[1993-1998]",
+    "dur": 275
+   },
+   {
+    "id": 21764252,
+    "album": "反转红馆倒转地球96香港演唱会",
+    "dur": 265
+   }
+  ],
+  "netease": {
+   "album": "刘德华 ’99演唱会",
+   "dur": 229
+  },
+  "score": 10,
+  "album_year": 1994,
+  "why": [
+   "发行年1994吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 325771,
+   "mid": "325771",
+   "title": "忘情水-《我的少女时代》电影插曲",
+   "artist": "刘德华",
+   "album": "忘情水",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s21/30/3195131112.jpg",
+   "mediaMid": "325771",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 179746897
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 67559751
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 26078085
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 34393292
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 27137146
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2925527
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10643046
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4257218
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1625292
+    }
+   ],
+   "duration": 266
+  },
+  "flags": [
+   "与网易云时长不同(229s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 54,
+  "title": "光辉岁月",
+  "artist": "Beyond",
+  "want_year": 1990,
+  "kuwo_top": [
+   {
+    "id": 654919578,
+    "album": "华语情歌岁月",
+    "dur": 302
+   },
+   {
+    "id": 19534406,
+    "album": "命运派对",
+    "dur": 302
+   },
+   {
+    "id": 1106172,
+    "album": "黄家驹原作精选集",
+    "dur": 297
+   }
+  ],
+  "netease": {
+   "album": "光辉岁月十五年",
+   "dur": 294
+  },
+  "score": 10,
+  "album_year": 1990,
+  "why": [
+   "发行年1990吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 19534406,
+   "mid": "19534406",
+   "title": "光辉岁月",
+   "artist": "BEYOND",
+   "album": "命运派对",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s34/98/932410455.jpg",
+   "mediaMid": "19534406",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 198684180
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 76934021
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 30020730
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 39992688
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 30974935
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6910115
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 11901337
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3397386
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12111052
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4844421
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1835008
+    }
+   ],
+   "duration": 302
+  },
+  "flags": [
+   "与网易云时长不同(294s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 55,
+  "title": "红日",
+  "artist": "李克勤",
+  "want_year": 1992,
+  "kuwo_top": [
+   {
+    "id": 25252076,
+    "album": "红日",
+    "dur": 287
+   },
+   {
+    "id": 1133143,
+    "album": "李克勤极品之选",
+    "dur": 287
+   },
+   {
+    "id": 224561124,
+    "album": "声生不息 第9期",
+    "dur": 172
+   }
+  ],
+  "netease": {
+   "album": "红日",
+   "dur": 283
+  },
+  "score": 12,
+  "album_year": 1992,
+  "why": [
+   "发行年1992吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 25252076,
+   "mid": "25252076",
+   "title": "红日-《他来自天堂》电视剧主题曲",
+   "artist": "李克勤",
+   "album": "红日",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s44/47/249658968.jpg",
+   "mediaMid": "25252076",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 202417111
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 86046146
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 33816576
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 39174799
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 35221667
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3355443
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11492392
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4592762
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1740636
+    }
+   ],
+   "duration": 287
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 56,
+  "title": "大海",
+  "artist": "张雨生",
+  "want_year": 1992,
+  "kuwo_top": [
+   {
+    "id": 322610,
+    "album": "大海",
+    "dur": 280
+   },
+   {
+    "id": 370597757,
+    "album": "",
+    "dur": 113
+   },
+   {
+    "id": 300295346,
+    "album": "",
+    "dur": 285
+   }
+  ],
+  "netease": {
+   "album": "大海",
+   "dur": 259
+  },
+  "score": 10,
+  "album_year": 1992,
+  "why": [
+   "发行年1992吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 322610,
+   "mid": "322610",
+   "title": "大海",
+   "artist": "张雨生",
+   "album": "大海",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/76/93/3983209456.jpg",
+   "mediaMid": "322610",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 191333662
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 71156367
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 28772925
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 27955036
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3019898
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11198791
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4477419
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1688207
+    }
+   ],
+   "duration": 280
+  },
+  "flags": [
+   "与网易云时长不同(259s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 57,
+  "title": "花心",
+  "artist": "周华健",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 74462,
+    "album": "花心",
+    "dur": 230
+   },
+   {
+    "id": 226933196,
+    "album": "畅销金曲②",
+    "dur": 229
+   },
+   {
+    "id": 370597757,
+    "album": "",
+    "dur": 113
+   }
+  ],
+  "netease": {
+   "album": "花心",
+   "dur": 229
+  },
+  "score": 12,
+  "album_year": 1993,
+  "why": [
+   "发行年1993吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 74462,
+   "mid": "74462",
+   "title": "花心-《幸运就是遇到你》国语版",
+   "artist": "周华健",
+   "album": "花心",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s24/2/657873422.jpg",
+   "mediaMid": "74462",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 155724021
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 27021803
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5662310
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10024386
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2736783
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9206497
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3680501
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1405091
+    }
+   ],
+   "duration": 230
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 58,
+  "title": "容易受伤的女人",
+  "artist": "王菲",
+  "want_year": 1992,
+  "kuwo_top": [
+   {
+    "id": 20275901,
+    "album": "Coming Home",
+    "dur": 260
+   },
+   {
+    "id": 318126,
+    "album": "最菲",
+    "dur": 257
+   },
+   {
+    "id": 6482567,
+    "album": "爱程集",
+    "dur": 262
+   }
+  ],
+  "netease": {
+   "album": "阿菲正传",
+   "dur": 254
+  },
+  "score": 10,
+  "album_year": 1992,
+  "why": [
+   "发行年1992吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 20275901,
+   "mid": "20275901",
+   "title": "容易受伤的女人-原曲：ルージュ|《大时代》电视剧插曲",
+   "artist": "王菲",
+   "album": "Coming Home",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s85/10/2751049020.jpg",
+   "mediaMid": "20275901",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 164647403
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 69698846
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 27283947
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 35525754
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 28636610
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3082813
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10433331
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4173332
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1583349
+    }
+   ],
+   "duration": 260
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 59,
+  "title": "味道",
+  "artist": "辛晓琪",
+  "want_year": 1994,
+  "kuwo_top": [
+   {
+    "id": 321652,
+    "album": "味道",
+    "dur": 237
+   },
+   {
+    "id": 29338288,
+    "album": "琪缘 (香港版)",
+    "dur": 237
+   },
+   {
+    "id": 28868889,
+    "album": "午夜电台",
+    "dur": 236
+   }
+  ],
+  "netease": {
+   "album": "味道",
+   "dur": 216
+  },
+  "score": 10,
+  "album_year": 1994,
+  "why": [
+   "发行年1994吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 321652,
+   "mid": "321652",
+   "title": "味道",
+   "artist": "辛晓琪",
+   "album": "味道",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s15/34/3056489147.jpg",
+   "mediaMid": "321652",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 153710755
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 21296578
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2621440
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9500098
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3795845
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1436549
+    }
+   ],
+   "duration": 237
+  },
+  "flags": [
+   "与网易云时长不同(216s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 60,
+  "title": "用心良苦",
+  "artist": "张宇",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 158378,
+    "album": "用心良苦",
+    "dur": 275
+   },
+   {
+    "id": 185263967,
+    "album": "",
+    "dur": 278
+   },
+   {
+    "id": 40139957,
+    "album": "一人一首成名曲第三辑（港台版）",
+    "dur": 273
+   }
+  ],
+  "netease": {
+   "album": "白羽毛之恋",
+   "dur": 254
+  },
+  "score": 10,
+  "album_year": 1993,
+  "why": [
+   "发行年1993吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 158378,
+   "mid": "158378",
+   "title": "用心良苦",
+   "artist": "张宇",
+   "album": "用心良苦",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s57/39/3553756443.jpg",
+   "mediaMid": "158378",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 176160768
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 73641492
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 28594667
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 36983275
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 29454499
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6249512
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10884218
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3187671
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11010048
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4404019
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1646264
+    }
+   ],
+   "duration": 275
+  },
+  "flags": [
+   "与网易云时长不同(254s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 61,
+  "title": "过火",
+  "artist": "张信哲",
+  "want_year": 1995,
+  "kuwo_top": [
+   {
+    "id": 40831785,
+    "album": "宽容",
+    "dur": 302
+   },
+   {
+    "id": 489377645,
+    "album": "2016湖南卫视全球华侨华人联欢晚会",
+    "dur": 153
+   },
+   {
+    "id": 110915,
+    "album": "情歌精选",
+    "dur": 301
+   }
+  ],
+  "netease": {
+   "album": "爱程集",
+   "dur": 270
+  },
+  "score": 10,
+  "album_year": 1995,
+  "why": [
+   "发行年1995吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 40831785,
+   "mid": "40831785",
+   "title": "过火",
+   "artist": "张信哲",
+   "album": "宽容",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s29/27/2452306754.jpg",
+   "mediaMid": "40831785",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 194405990
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 80079749
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 32201768
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 32296140
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6773800
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 11356078
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3407872
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 12100567
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4833935
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1835008
+    }
+   ],
+   "duration": 302
+  },
+  "flags": [
+   "与网易云时长不同(270s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 62,
+  "title": "单身情歌",
+  "artist": "林志炫",
+  "want_year": 1999,
+  "kuwo_top": [
+   {
+    "id": 23655613,
+    "album": "单身情歌．超炫精选",
+    "dur": 275
+   },
+   {
+    "id": 1105362,
+    "album": "每年流行一首",
+    "dur": 274
+   },
+   {
+    "id": 2779032,
+    "album": "优客年代",
+    "dur": 275
+   }
+  ],
+  "netease": {
+   "album": "绝对收藏林志炫",
+   "dur": 259
+  },
+  "score": 2,
+  "album_year": 2002,
+  "why": [
+   "发行年2002≠1999",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 1105362,
+   "mid": "1105362",
+   "title": "单身情歌",
+   "artist": "林志炫",
+   "album": "每年流行一首",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/73/63/3555002345.jpg",
+   "mediaMid": "1105362",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 188492021
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 81946214
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 31803310
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 37696307
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 32296140
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 11314135
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3093299
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10978590
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4393533
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1667235
+    }
+   ],
+   "duration": 274
+  },
+  "flags": [
+   "发行年2002≠1999",
+   "与网易云时长不同(259s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 63,
+  "title": "月亮惹的祸",
+  "artist": "张宇",
+  "want_year": 1998,
+  "kuwo_top": [
+   {
+    "id": 158361,
+    "album": "月亮 太阳",
+    "dur": 262
+   },
+   {
+    "id": 3991256,
+    "album": "我是歌手第二季 第1期",
+    "dur": 275
+   },
+   {
+    "id": 329415127,
+    "album": "",
+    "dur": 252
+   }
+  ],
+  "netease": {
+   "album": "月亮 太阳",
+   "dur": 262
+  },
+  "score": 12,
+  "album_year": 1998,
+  "why": [
+   "发行年1998吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 158361,
+   "mid": "158361",
+   "title": "月亮惹的祸-《都是你的错》国语版",
+   "artist": "张宇",
+   "album": "月亮 太阳",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s16/76/1918953682.jpg",
+   "mediaMid": "158361",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 180208271
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 77688995
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 30324817
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 35022438
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 31205621
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6008340
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10747904
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3030384
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10496245
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4204789
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1593835
+    }
+   ],
+   "duration": 262
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 64,
+  "title": "挪威的森林",
+  "artist": "伍佰",
+  "want_year": 1996,
+  "kuwo_top": [
+   {
+    "id": 888898,
+    "album": "爱情的尽头",
+    "dur": 391
+   },
+   {
+    "id": 39343712,
+    "album": "滚石香港黄金十年 伍佰精选",
+    "dur": 392
+   },
+   {
+    "id": 328606686,
+    "album": "在线热搜DJ系列14",
+    "dur": 299
+   }
+  ],
+  "netease": {
+   "album": "我们的主打歌",
+   "dur": 387
+  },
+  "score": 12,
+  "album_year": 1996,
+  "why": [
+   "发行年1996吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 888898,
+   "mid": "888898",
+   "title": "挪威的森林",
+   "artist": "伍佰、China Blue",
+   "album": "爱情的尽头",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s38/55/2369278192.jpg",
+   "mediaMid": "888898",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 263727349
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 110089994
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 44386222
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 45067796
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 8996782
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 15560867
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 4393533
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 15644753
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 6259998
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 2380267
+    }
+   ],
+   "duration": 391
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 65,
+  "title": "独角戏",
+  "artist": "许茹芸",
+  "want_year": 1996,
+  "kuwo_top": [
+   {
+    "id": 320442,
+    "album": "如果云知道",
+    "dur": 277
+   },
+   {
+    "id": 6682537,
+    "album": "重拾女人心",
+    "dur": 277
+   },
+   {
+    "id": 654919524,
+    "album": "华语情歌岁月",
+    "dur": 274
+   }
+  ],
+  "netease": {
+   "album": "如果云知道",
+   "dur": 239
+  },
+  "score": 10,
+  "album_year": 1996,
+  "why": [
+   "发行年1996吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 320442,
+   "mid": "320442",
+   "title": "独角戏",
+   "artist": "许茹芸",
+   "album": "如果云知道",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/66/4/1215818170.jpg",
+   "mediaMid": "320442",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 172354437
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 35798384
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 28468838
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6469713
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10842275
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3219128
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11093934
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4435476
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1677721
+    }
+   ],
+   "duration": 277
+  },
+  "flags": [
+   "与网易云时长不同(239s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 66,
+  "title": "小芳",
+  "artist": "李春波",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 64840,
+    "album": "小芳",
+    "dur": 274
+   },
+   {
+    "id": 153186899,
+    "album": "",
+    "dur": 180
+   },
+   {
+    "id": 288154214,
+    "album": "",
+    "dur": 178
+   }
+  ],
+  "netease": {
+   "album": "小芳",
+   "dur": 271
+  },
+  "score": 12,
+  "album_year": 1993,
+  "why": [
+   "发行年1993吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 64840,
+   "mid": "64840",
+   "title": "小芳",
+   "artist": "李春波",
+   "album": "小芳",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/92/92/1351954897.jpg",
+   "mediaMid": "64840",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 175122677
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 64518881
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 24882708
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 25773998
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10244587
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3019898
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 10989076
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4393533
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1656750
+    }
+   ],
+   "duration": 274
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 67,
+  "title": "一封家书",
+  "artist": "李春波",
+  "want_year": 1994,
+  "kuwo_top": [
+   {
+    "id": 1663781,
+    "album": "一封家书",
+    "dur": 214
+   },
+   {
+    "id": 151379967,
+    "album": "广东卫视2012春晚",
+    "dur": 224
+   },
+   {
+    "id": 487341,
+    "album": "好歌30年Ⅱ",
+    "dur": 211
+   }
+  ],
+  "netease": {
+   "album": "一封家书",
+   "dur": 197
+  },
+  "score": 10,
+  "album_year": 1994,
+  "why": [
+   "发行年1994吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 1663781,
+   "mid": "1663781",
+   "title": "一封家书",
+   "artist": "李春波",
+   "album": "一封家书",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s17/2/936332936.jpg",
+   "mediaMid": "1663781",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 129121648
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 51831111
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 21002977
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 20405288
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 8021606
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2380267
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8566865
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3428843
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1279262
+    }
+   ],
+   "duration": 214
+  },
+  "flags": [
+   "与网易云时长不同(197s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 68,
+  "title": "祝你平安",
+  "artist": "孙悦",
+  "want_year": 1994,
+  "kuwo_top": [
+   {
+    "id": 239212662,
+    "album": "百年经典",
+    "dur": 250
+   },
+   {
+    "id": 311897,
+    "album": "一人一首成名曲6",
+    "dur": 249
+   },
+   {
+    "id": 491619366,
+    "album": "祝你平安（全新版）",
+    "dur": 248
+   }
+  ],
+  "netease": {
+   "album": "巨星从这里升起（一）",
+   "dur": 269
+  },
+  "score": 7,
+  "album_year": 1995,
+  "why": [
+   "发行年1995±1",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 51574337,
+   "mid": "51574337",
+   "title": "祝你平安-《都市平安夜》电视剧主题曲",
+   "artist": "孙悦",
+   "album": "心情不错",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s15/77/4022171859.jpg",
+   "mediaMid": "51574337",
+   "qualities": [
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4078960
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1530920
+    }
+   ],
+   "duration": 254
+  },
+  "flags": [
+   "发行年1995≠1994",
+   "与网易云时长不同(269s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 69,
+  "title": "轻轻地告诉你",
+  "artist": "杨钰莹",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 3780510,
+    "album": "好歌30年 (上)",
+    "dur": 280
+   },
+   {
+    "id": 401166630,
+    "album": "金童玉女",
+    "dur": 278
+   },
+   {
+    "id": 532650495,
+    "album": "月亮船（清唱版）",
+    "dur": 216
+   }
+  ],
+  "netease": {
+   "album": "龙凤金歌榜",
+   "dur": 258
+  },
+  "score": 2,
+  "album_year": 2007,
+  "why": [
+   "发行年2007≠1993",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 3780510,
+   "mid": "3780510",
+   "title": "轻轻地告诉你",
+   "artist": "杨钰莹",
+   "album": "好歌30年 (上)",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s52/47/1538961788.jpg",
+   "mediaMid": "3780510",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 195548938
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 82564874
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 31740395
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 38524682
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 33093058
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6763315
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 11366563
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3250585
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11240734
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4498391
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1698693
+    }
+   ],
+   "duration": 280
+  },
+  "flags": [
+   "发行年2007≠1993",
+   "与网易云时长不同(258s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 70,
+  "title": "大花轿",
+  "artist": "火风",
+  "want_year": 1996,
+  "kuwo_top": [
+   {
+    "id": 22844354,
+    "album": "大花轿",
+    "dur": 246
+   },
+   {
+    "id": 531560417,
+    "album": "大花轿 (feat.火风)",
+    "dur": 191
+   },
+   {
+    "id": 327341115,
+    "album": "",
+    "dur": 227
+   }
+  ],
+  "netease": {
+   "album": "好歌30年 (上)",
+   "dur": 202
+  },
+  "score": 7,
+  "album_year": 1995,
+  "why": [
+   "发行年1995±1",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 22844354,
+   "mid": "22844354",
+   "title": "大花轿",
+   "artist": "火风",
+   "album": "大花轿",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/68/88/3590720666.jpg",
+   "mediaMid": "22844354",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 181644820
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 77940654
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 29905387
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 33072087
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 31111249
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5662310
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 9961472
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2852126
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9856614
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3942645
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1499463
+    }
+   ],
+   "duration": 246
+  },
+  "flags": [
+   "发行年1995≠1996",
+   "与网易云时长不同(202s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 71,
+  "title": "九妹",
+  "artist": "黄鹤翔",
+  "want_year": 1996,
+  "kuwo_top": [
+   {
+    "id": 23232693,
+    "album": "一人一首成名曲7",
+    "dur": 226
+   },
+   {
+    "id": 22815270,
+    "album": "九妹",
+    "dur": 423
+   },
+   {
+    "id": 568792387,
+    "album": "九妹（雷鬼版）",
+    "dur": 236
+   }
+  ],
+  "netease": {
+   "album": "原唱流行经典名曲（2）",
+   "dur": 210
+  },
+  "score": 2,
+  "album_year": 2026,
+  "why": [
+   "发行年2026≠1996",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 568792387,
+   "mid": "568792387",
+   "title": "九妹（雷鬼版）",
+   "artist": "黄鹤翔",
+   "album": "九妹（雷鬼版）",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s45/65/409401903.jpg",
+   "mediaMid": "568792387",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 173109411
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 75476500
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 29506928
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 32180797
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 29444014
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9447669
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3785359
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1415577
+    }
+   ],
+   "duration": 236
+  },
+  "flags": [
+   "发行年2026≠1996",
+   "与网易云时长不同(210s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 72,
+  "title": "滚滚长江东逝水",
+  "artist": "杨洪基",
+  "want_year": 1994,
+  "kuwo_top": [
+   {
+    "id": 9814251,
+    "album": "极品名声＆中音王",
+    "dur": 204
+   },
+   {
+    "id": 16264991,
+    "album": "震撼·滚滚长江东逝水",
+    "dur": 204
+   },
+   {
+    "id": 40581637,
+    "album": "经典咏流传 第1期",
+    "dur": 302
+   }
+  ],
+  "netease": {
+   "album": "震撼",
+   "dur": 172
+  },
+  "score": 7,
+  "album_year": 1995,
+  "why": [
+   "发行年1995±1",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 51573649,
+   "mid": "51573649",
+   "title": "滚滚长江东逝水-《三国演义》电视剧片头曲",
+   "artist": "杨洪基",
+   "album": "三国演义 电视剧原声带",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s91/60/2588573897.jpg",
+   "mediaMid": "51573649",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 110844968
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 41345351
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 15665725
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 22303211
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 16766730
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 3806330
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 6627000
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 1908408
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 7256145
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 2904555
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1101004
+    }
+   ],
+   "duration": 181
+  },
+  "flags": [
+   "发行年1995≠1994",
+   "与网易云时长不同(172s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 73,
+  "title": "千万次的问",
+  "artist": "刘欢",
+  "want_year": 1993,
+  "kuwo_top": [
+   {
+    "id": 1651671,
+    "album": "北京人在纽约电视剧原声带",
+    "dur": 167
+   },
+   {
+    "id": 529364158,
+    "album": "",
+    "dur": 238
+   },
+   {
+    "id": 6931593,
+    "album": "中国之星 格莱美之夜",
+    "dur": 162
+   }
+  ],
+  "netease": {
+   "album": "北京人在纽约电视剧原声带",
+   "dur": 142
+  },
+  "score": 10,
+  "album_year": 1993,
+  "why": [
+   "发行年1993吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 1651671,
+   "mid": "1651671",
+   "title": "千万次的问-《北京人在纽约》电视剧片头曲",
+   "artist": "刘欢",
+   "album": "北京人在纽约电视剧原声带",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s51/82/4185315311.jpg",
+   "mediaMid": "1651671",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 115752304
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 48643440
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 18874368
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 21862809
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 19430113
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 3680501
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 1876951
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 6689914
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 2673868
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1006090
+    }
+   ],
+   "duration": 167
+  },
+  "flags": [
+   "与网易云时长不同(142s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 74,
+  "title": "渴望",
+  "artist": "毛阿敏",
+  "want_year": 1990,
+  "kuwo_top": [
+   {
+    "id": 51390165,
+    "album": "渴望",
+    "dur": 247
+   },
+   {
+    "id": 367879033,
+    "album": "",
+    "dur": 201
+   },
+   {
+    "id": 3087443,
+    "album": "思念",
+    "dur": 248
+   }
+  ],
+  "netease": {
+   "album": "名人名曲-毛阿敏",
+   "dur": 224
+  },
+  "score": 2,
+  "album_year": 1995,
+  "why": [
+   "发行年1995≠1990",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 51390165,
+   "mid": "51390165",
+   "title": "渴望-《渴望》电视剧主题曲",
+   "artist": "毛阿敏",
+   "album": "渴望",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s4/19/1616861205.jpg",
+   "mediaMid": "51390165",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 161837219
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 61635297
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 23645388
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 31415336
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 24914165
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5704253
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 9542041
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2694840
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9919528
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3963617
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1509949
+    }
+   ],
+   "duration": 247
+  },
+  "flags": [
+   "发行年1995≠1990",
+   "与网易云时长不同(224s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 75,
+  "title": "Barbie Girl",
+  "artist": "Aqua",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 193304,
+    "album": "Aquarium",
+    "dur": 197
+   },
+   {
+    "id": 3501796,
+    "album": "Sleepover",
+    "dur": 193
+   },
+   {
+    "id": 24381528,
+    "album": "Barbie Girl",
+    "dur": 316
+   }
+  ],
+  "netease": {
+   "album": "Aquarium",
+   "dur": 193
+  },
+  "score": 12,
+  "album_year": 1997,
+  "why": [
+   "发行年1997吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 193304,
+   "mid": "193304",
+   "title": "Barbie Girl",
+   "artist": "Aqua",
+   "album": "Aquarium",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s20/56/932902456.jpg",
+   "mediaMid": "193304",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 146590924
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 26004684
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2348810
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 7916748
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3166699
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1195376
+    }
+   ],
+   "duration": 197
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": false,
+  "task": "created"
+ },
+ {
+  "no": 76,
+  "title": "As Long as You Love Me",
+  "artist": "Backstreet Boys",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 3638366,
+    "album": "Backstreet's Back",
+    "dur": 222
+   },
+   {
+    "id": 40324032,
+    "album": "世界上最动听的歌之男儿有情",
+    "dur": 222
+   },
+   {
+    "id": 978310,
+    "album": "As Long as You Love Me",
+    "dur": 214
+   }
+  ],
+  "netease": {
+   "album": "Backstreet's Back",
+   "dur": 215
+  },
+  "score": 12,
+  "album_year": 1997,
+  "why": [
+   "发行年1997吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 978310,
+   "mid": "978310",
+   "title": "As Long As You Love Me (Radio Version)",
+   "artist": "Backstreet Boys",
+   "album": "As Long as You Love Me",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s68/20/1326511120.jpg",
+   "mediaMid": "978310",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 154130186
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 66102231
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 25773998
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 30366760
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 26612858
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5169479
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 8829009
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2527068
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8566865
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3428843
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1300234
+    }
+   ],
+   "duration": 214
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 77,
+  "title": "You Are Not Alone",
+  "artist": "Michael Jackson",
+  "want_year": 1995,
+  "kuwo_top": [
+   {
+    "id": 1024016,
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I (Explicit)",
+    "dur": 344
+   },
+   {
+    "id": 82378,
+    "album": "Number Ones",
+    "dur": 274
+   },
+   {
+    "id": 66101,
+    "album": "1996 Grammy Nominees",
+    "dur": 344
+   }
+  ],
+  "netease": {
+   "album": "HIStory Past, Present and Future, Book I",
+   "dur": 291
+  },
+  "score": 7,
+  "album_year": 1996,
+  "why": [
+   "发行年1996±1",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 66101,
+   "mid": "66101",
+   "title": "You Are Not Alone",
+   "artist": "Michael Jackson",
+   "album": "1996 Grammy Nominees",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s61/81/2043054273.jpg",
+   "mediaMid": "66101",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 229197742
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 94434754
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 36773560
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 45508198
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 74018979
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 7728005
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 13149143
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3890216
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 13799260
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 5515509
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 2097152
+    }
+   ],
+   "duration": 344
+  },
+  "flags": [
+   "发行年1996≠1995",
+   "与网易云时长不同(291s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 78,
+  "title": "Torn",
+  "artist": "Natalie Imbruglia",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 303695,
+    "album": "Left of the Middle",
+    "dur": 246
+   },
+   {
+    "id": 15661677,
+    "album": "This Is...90s",
+    "dur": 246
+   },
+   {
+    "id": 480153903,
+    "album": "Live in Basel 2024",
+    "dur": 306
+   }
+  ],
+  "netease": {
+   "album": "Kokowääh (Original Motion Picture Score)",
+   "dur": 191
+  },
+  "score": 10,
+  "album_year": 1997,
+  "why": [
+   "发行年1997吻合",
+   "专辑收录确认"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 303695,
+   "mid": "303695",
+   "title": "Torn",
+   "artist": "Natalie Imbruglia",
+   "album": "Left of the Middle",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/71/65/349845715.jpg",
+   "mediaMid": "303695",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 184496947
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 79345745
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 30985420
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 36123443
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 31782338
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 6123683
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 11093934
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2925527
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 9856614
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3942645
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1499463
+    }
+   ],
+   "duration": 246
+  },
+  "flags": [
+   "与网易云时长不同(191s)"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 79,
+  "title": "Smooth",
+  "artist": "Santana ft. Rob Thomas",
+  "want_year": 1999,
+  "kuwo_top": [
+   {
+    "id": 199218521,
+    "album": "Party Tyme 102 (Karaoke Versions)",
+    "dur": 205
+   },
+   {
+    "id": 201145233,
+    "album": "Party Tyme 127 (Vocal Versions)",
+    "dur": 299
+   },
+   {
+    "id": 342222956,
+    "album": "Pop Party Pack 1 - Party Tyme (Vocal Versions)",
+    "dur": 207
+   }
+  ],
+  "netease": {
+   "album": "1990s Hits - Party Tyme (Vocal Versions)",
+   "dur": 207
+  },
+  "score": 4,
+  "album_year": 2021,
+  "why": [
+   "发行年2021≠1999",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 199218521,
+   "mid": "199218521",
+   "title": "Smooth (Made Popular By Santana ft. Rob Thomas) (Karaoke Version)",
+   "artist": "Party Tyme Karaoke",
+   "album": "Party Tyme 102 (Karaoke Versions)",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s55/47/1100929420.jpg",
+   "mediaMid": "199218521",
+   "qualities": [
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 25092423
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 2369781
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 8241807
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 3292528
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1247805
+    }
+   ],
+   "duration": 205
+  },
+  "flags": [
+   "发行年2021≠1999"
+  ],
+  "verdict": "待人工",
+  "qq_album_ok": true,
+  "task": "created"
+ },
+ {
+  "no": 80,
+  "title": "Truly Madly Deeply",
+  "artist": "Savage Garden",
+  "want_year": 1997,
+  "kuwo_top": [
+   {
+    "id": 57024350,
+    "album": "Savage Garden",
+    "dur": 278
+   },
+   {
+    "id": 980125,
+    "album": "Savage Garden",
+    "dur": 278
+   },
+   {
+    "id": 9845029,
+    "album": "Essential - Girls Night In (Explicit)",
+    "dur": 278
+   }
+  ],
+  "netease": {
+   "album": "Truly Madly Deeply",
+   "dur": 277
+  },
+  "score": 12,
+  "album_year": 1997,
+  "why": [
+   "发行年1997吻合",
+   "专辑收录确认",
+   "网易云时长一致"
+  ],
+  "chosen": {
+   "platform": "kuwo",
+   "id": 57024350,
+   "mid": "57024350",
+   "title": "Truly Madly Deeply",
+   "artist": "Savage Garden",
+   "album": "Savage Garden",
+   "coverUrl": "https://img4.kuwo.cn/star/albumcover/300/s4s92/36/218097690.jpg",
+   "mediaMid": "57024350",
+   "qualities": [
+    {
+     "filename": "20900.mflac",
+     "quality": "臻品母带",
+     "size": 188575907
+    },
+    {
+     "filename": "20501.mflac",
+     "quality": "臻品全景声 5.1",
+     "size": 79618375
+    },
+    {
+     "filename": "20201.mflac",
+     "quality": "臻品全景声",
+     "size": 31079792
+    },
+    {
+     "filename": "24000.mgg",
+     "quality": "臻品全景声 7.1.4",
+     "size": 36521902
+    },
+    {
+     "filename": "2000.flac",
+     "quality": "flac",
+     "size": 31729909
+    },
+    {
+     "filename": "192.ogg",
+     "quality": "192kogg",
+     "size": 5976883
+    },
+    {
+     "filename": "300.ogg",
+     "quality": "300kogg",
+     "size": 10548674
+    },
+    {
+     "filename": "100.ogg",
+     "quality": "100kogg",
+     "size": 3030384
+    },
+    {
+     "filename": "320.mp3",
+     "quality": "320kmp3",
+     "size": 11135877
+    },
+    {
+     "filename": "128.mp3",
+     "quality": "128kmp3",
+     "size": 4456448
+    },
+    {
+     "filename": "48.aac",
+     "quality": "48kaac",
+     "size": 1688207
+    }
+   ],
+   "duration": 278
+  },
+  "flags": [],
+  "verdict": "干净",
+  "qq_album_ok": true,
+  "task": "created"
+ }
+]

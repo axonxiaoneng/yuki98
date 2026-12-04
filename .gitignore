@@ -1,0 +1,11 @@
+music/
+video/
+downloads/
+*.mp3
+*.mpg
+*.mp4
+*.iso
+*.exe
+*.zip
+*.rar
+*.bin
