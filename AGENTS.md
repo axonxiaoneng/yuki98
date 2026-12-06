@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Repo-level notes for agents working in `D:\win9x\yuki98` (Yuki98 家园 · 复古门户).
+Repo-level notes for agents working in `D:\win9x\yuki98` (Yuki98 — 门户站；仓库同时归档 Yuki98 虚拟机阶段的工具与记录).
 
 Read `README.md` first for the project overview and the technical conventions any change must respect (旧式 HTML only, GBK encoding, 620 px page width). Engineering background lives in `docs/PROJECT.md`.
 
