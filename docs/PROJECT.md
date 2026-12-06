@@ -16,7 +16,7 @@
 | 项 | 值 |
 |---|---|
 | 状态 | **已完成**（2026-10-03 收口），进入"按需维护"阶段 |
-| 项目根 | `D:\win9x\yuki98`（835 个文件 / 12 GB） |
+| 项目根 | `D:\win9x\yuki98`（1663 个文件 / 约 14 GB；git 跟踪 1041 个） |
 | 模拟器 | `E:\86Box\86Box.exe`（绿色版，roms 齐全） |
 | 虚拟机 | `D:\win9x\win98\Win98SE\`（`86box.cfg` + `Win98SE.vhd` 2.14 GB + `.vhd.orig` 基线盘） |
 | 系统镜像 | `D:\ISO\Windows98SE_CHS.iso` |
@@ -138,7 +138,7 @@
 ## 五、交付物全景
 
 ```
-D:\win9x\yuki98\            835 文件 / 12 GB
+D:\win9x\yuki98\            1663 文件 / 约 14 GB（git 跟踪 1041）
 ├── site\       门户站 118 个 HTML / 314 文件 / 6.1 MB（全 GBK）★ 核心
 ├── music\      音乐库 80 首 mp3 + 80 个同名 .lrc
 ├── video\      影视库 32 个 .mpg（movies / tv / cartoon）
@@ -268,7 +268,7 @@ D:\win9x\yuki98\            835 文件 / 12 GB
 
 | 项 | 数 |
 |---|---|
-| 项目规模 | 835 文件 / 12 GB（site 6.1 MB + music 328 MB + video 4.3 GB + downloads 7.4 GB + tools 12 MB） |
+| 项目规模 | 1663 文件 / 约 14 GB（site 8 MB + music 328 MB + video 4.3 GB + downloads 7.9 GB + tools 658 MB + .git 14 MB） |
 | 页面 | 118 个 HTML（站内引用 1399 处，失效 0） |
 | 音乐 | 80 首（128k + 320k 两套）/ 歌词 80/80 带时间轴 |
 | 影视 | 32 部 MPEG-1 |
