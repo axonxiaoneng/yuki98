@@ -20,7 +20,7 @@
 | 模拟器 | `E:\86Box\86Box.exe`（绿色版，roms 齐全） |
 | 虚拟机 | `D:\win9x\win98\Win98SE\`（`86box.cfg` + `Win98SE.vhd` 2.14 GB + `.vhd.orig` 基线盘） |
 | 系统镜像 | `D:\ISO\Windows98SE_CHS.iso` |
-| 发布入口 | `tools\serve_portal.py` 常驻 `0.0.0.0:8000`（Windows 侧 `E:\python\pythonw.exe`） |
+| 发布入口 | `tools\serve_portal.py` 常驻 `127.0.0.1:8000`（Windows 侧 `E:\python\pythonw.exe`） |
 | 访客地址 | guest 内 IE5 打开 `http://10.0.2.2:8000/site/` |
 
 ![Yuki98 家园主页整页](shots/01-home-full.png)
@@ -295,7 +295,7 @@ D:\win9x\yuki98\            1663 文件 / 约 14 GB（git 跟踪 1041）
 | 看 guest 画面 | VNC：`tools/vnc/vnc_rfb.py`（5900 已转发） |
 
 **加歌**：照 `tools\settle128\README.md` 的四步走，然后重新生成 `music98.html` 与对应 `jukebox\songNN.html`（GBK 转码 + 链接体检）。
-**加片**：转成 MPEG-1 `.mpg`（`-r 25`、`-loglevel quiet`）→ 放进 `video\{movies,tv,cartoon}\` → 用生成器重出 `cinema/list.html` 与 `wmp_*.html`（改页面必须回写生成器，否则下次重出会覆盖）。
+**加片**：转成 MPEG-1 `.mpg`（`-r 25`、`-loglevel quiet`）→ 放进 `video\{movies,tv,cartoon}\` → 参考现有 GBK 页面更新 `site/cinema/list.html` 与对应的 `wmp_*.html`。
 **改页面**：守 `README.md` 第六节的红线；改完按字节改 GBK、留 `.bak`、回读所有 `href` 确认存在。
 
 **已知问题**
@@ -303,7 +303,7 @@ D:\win9x\yuki98\            1663 文件 / 约 14 GB（git 跟踪 1041）
 - 背景图是 `fixed` 单张铺满（IE5 无 `background-size`），窗口超过 1920×1440 边缘会露底色；以 640×480 / 800×600 为设计基准。
 - 内嵌播放器靠系统自带的 WMP 6.4 控件，**现代浏览器里会显示"插件不受支持"，这是预期行为**。
 - RealMedia（`.rm`）体系已整体移除，影院统一 MPG。
-- `tools\vnc\vnc_pass.txt`、`tools\settle128\hotdl_creds.txt` 保留（凭据类，勿外传）。
+- VNC 与 HotDownloader 凭据、门户访问日志和虚拟机信箱是本地运行文件，由 Git 忽略。历史快照中曾提交过凭据文件，仍在使用的旧凭据需要轮换。
 - 杀软会误删年代软件：若 `downloads\` 里文件凭空消失，按 `_inventory.tsv` 的 source + sha256 重下。
 - 音乐库可能做第二批（2000 年代那批）。
 

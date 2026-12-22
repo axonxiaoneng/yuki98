@@ -9,3 +9,15 @@ downloads/
 *.zip
 *.rar
 *.bin
+
+# Local credentials and portal runtime files
+/tools/vnc/vnc_pass.txt
+/tools/settle128/hotdl_creds.txt
+/tools/server.log
+/agent/
+/tools/agent/next.txt
+/tools/agent/next2.txt
+/tools/agent/next.bat
+/tools/agent/out.txt
+/tools/agent/ping.txt
+/tools/agent/trace.log

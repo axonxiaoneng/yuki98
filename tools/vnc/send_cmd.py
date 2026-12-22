@@ -19,8 +19,9 @@ import re
 import subprocess
 import sys
 import time
+from pathlib import Path
 
-AG = "/mnt/d/win9x/yuki98/agent"
+AG = Path(__file__).resolve().parents[2] / "agent"
 NEXT = os.path.join(AG, "next2.txt")
 TRACE = os.path.join(AG, "trace.log")
 OUT = r"c:\agent\out.txt"
@@ -59,10 +60,10 @@ def main(argv):
     else:
         lines = sys.stdin.read().splitlines()
 
+    AG.mkdir(exist_ok=True)
+    start = os.path.getsize(TRACE) if os.path.exists(TRACE) else 0
     with open(NEXT, "wb") as f:
         f.write(build(lines, token).encode("ascii", "replace"))
-
-    start = os.path.getsize(TRACE) if os.path.exists(TRACE) else 0
     deadline = time.time() + 120
     while time.time() < deadline:
         time.sleep(1.5)

@@ -1,19 +1,24 @@
 #!/usr/bin/env python3
-"""Yuki98 家园本地静态服务（给 86Box 里的 Win98/IE5 访问）
-- 文档根：D:\win9x\yuki98
-- 监听：0.0.0.0:8000（SLiRP 里用 http://10.0.2.2:8000/ 访问）
-- 支持 Range 断点续传；带访问日志 tools\server.log
-"""
-import os, datetime, time as _time, urllib.parse
+"""Serve the Yuki98 portal and local Win98 mailbox over loopback."""
+import datetime
+import os
+import re
+import threading
+import time as _time
+import urllib.parse
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from pathlib import Path
 
-ROOT = r"D:\win9x\yuki98"
-HOST, PORT = "0.0.0.0", 8000
+ROOT = Path(__file__).resolve().parents[1]
+HOST, PORT = "127.0.0.1", 8000
 LOG = os.path.join(ROOT, "tools", "server.log")
+PUBLIC_DIRS = {"site", "music", "video", "downloads"}
+COMMAND_PATHS = {"/agent/next2.txt", "/agent/next.bat"}
 
 class Handler(SimpleHTTPRequestHandler):
     server_version = "Yuki98Portal/1.0"
     protocol_version = "HTTP/1.1"
+    command_lock = threading.Lock()
 
     def __init__(self, *a, **kw):
         super().__init__(*a, directory=ROOT, **kw)
@@ -42,36 +47,66 @@ class Handler(SimpleHTTPRequestHandler):
         return super().guess_type(path)
 
     def send_head(self):
-        path = self.translate_path(self.path)
-        if os.path.isdir(path):
-            return super().send_head()
-        if not os.path.exists(path):
-            self.send_error(404, "File not found")
-            return None
+        # A handler may handle multiple requests on one connection.
+        self._range = None
+        url_path, _, query = self.path.partition("?")
+        requested = Path(self.translate_path(self.path))
         try:
-            f = open(path, "rb")
-        except OSError:
+            path = requested.resolve(strict=True)
+            relative = path.relative_to(ROOT)
+            if url_path in COMMAND_PATHS:
+                if relative.as_posix() != url_path[1:]:
+                    raise FileNotFoundError
+            else:
+                requested_parts = requested.relative_to(ROOT).parts
+                if not requested_parts or requested_parts[0].lower() not in PUBLIC_DIRS:
+                    raise FileNotFoundError
+                if not relative.parts or relative.parts[0].lower() != requested_parts[0].lower():
+                    raise FileNotFoundError
+                if path.is_dir():
+                    index = (path / "index.html").resolve(strict=True)
+                    if not index.is_file() or index.parent != path:
+                        raise FileNotFoundError
+                    if not url_path.endswith("/"):
+                        location = url_path + "/" + (("?" + query) if query else "")
+                        self.send_response(301)
+                        self.send_header("Location", location)
+                        self.send_header("Content-Length", "0")
+                        self.end_headers()
+                        return None
+                    path = index
+                elif url_path.endswith("/"):
+                    raise FileNotFoundError
+            if not path.is_file():
+                raise FileNotFoundError
+            f = path.open("rb")
+        except (OSError, ValueError, RuntimeError):
             self.send_error(404, "File not found")
             return None
         st = os.fstat(f.fileno())
         size = st.st_size
         ctype = self.guess_type(path)
-        start, end, code = 0, max(size - 1, 0), 200
-        rng = self.headers.get("Range")
-        if rng and rng.startswith("bytes="):
+        start, end, code = 0, size - 1, 200
+        rng = re.fullmatch(r"bytes=([0-9]*)-([0-9]*)", self.headers.get("Range", ""))
+        if rng and self.command == "GET" and url_path not in COMMAND_PATHS:
+            first, last = rng.groups()
             try:
-                spec = rng.split("=", 1)[1].split(",")[0].strip()
-                s, _, e = spec.partition("-")
-                if s:
-                    start = int(s); end = int(e) if e else size - 1
-                else:
-                    start = max(size - int(e), 0); end = size - 1
-                if 0 <= start <= end < size:
-                    code = 206
-                else:
-                    start, end, code = 0, size - 1, 200
-            except Exception:
-                start, end, code = 0, size - 1, 200
+                if first:
+                    left = int(first)
+                    right = int(last) if last else max(left, end)
+                    if right >= left:
+                        start, end, code = left, min(right, end), 206
+                elif last:
+                    start, code = max(size - int(last), 0), 206
+            except ValueError:
+                pass
+        if code == 206 and start > end:
+            f.close()
+            self.send_response(416)
+            self.send_header("Content-Range", "bytes */%d" % size)
+            self.send_header("Content-Length", "0")
+            self.end_headers()
+            return None
         self.send_response(code)
         self.send_header("Content-Type", ctype)
         self.send_header("Accept-Ranges", "bytes")
@@ -108,13 +143,17 @@ class Handler(SimpleHTTPRequestHandler):
         if not self._mp3_rewrite():
             return
         return super().do_HEAD()
+
     def do_POST(self):
         """Win98 的 VBS 代理通过 POST 回传命令输出。
         注意：必须把 body 读干净并关闭连接，否则 keep-alive 下未读的 body
         会污染后续请求，表现为「某一轮心跳整批丢失 + 时间线出现长空档」。
         """
+        self.close_connection = True
+        if self.path.split("?", 1)[0] != "/agent/upload":
+            self.send_error(404)
+            return
         try:
-            self.close_connection = True
             te = (self.headers.get("Transfer-Encoding") or "").lower()
             if "chunked" in te:
                 data = b""
@@ -134,24 +173,21 @@ class Handler(SimpleHTTPRequestHandler):
             else:
                 n = int(self.headers.get("Content-Length") or 0)
                 data = self.rfile.read(n) if n else b""
-            if self.path.startswith("/agent/upload"):
-                p = os.path.join(ROOT, "agent", "out.txt")
-                os.makedirs(os.path.dirname(p), exist_ok=True)
-                with open(p, "wb") as f:
-                    f.write(data)
-                # 同时追加到 trace 日志，便于看分步进度
-                try:
-                    with open(os.path.join(ROOT, "agent", "trace.log"), "ab") as tf:
-                        tf.write(b"---- " + datetime.datetime.now().strftime("%H:%M:%S").encode() + b" ----\n" + data + b"\n")
-                except Exception:
-                    pass
-                self.send_response(200)
-                self.send_header("Content-Length", "2")
-                self.end_headers()
-                self.wfile.write(b"ok")
-                print("★ 收到 Win98 回传 %d 字节" % len(data), flush=True)
-                return
-            self.send_error(404)
+            p = os.path.join(ROOT, "agent", "out.txt")
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            with open(p, "wb") as f:
+                f.write(data)
+            # 同时追加到 trace 日志，便于看分步进度
+            try:
+                with open(os.path.join(ROOT, "agent", "trace.log"), "ab") as tf:
+                    tf.write(b"---- " + datetime.datetime.now().strftime("%H:%M:%S").encode() + b" ----\n" + data + b"\n")
+            except Exception:
+                pass
+            self.send_response(200)
+            self.send_header("Content-Length", "2")
+            self.end_headers()
+            self.wfile.write(b"ok")
+            print("★ 收到 Win98 回传 %d 字节" % len(data), flush=True)
         except Exception as e:
             self.send_error(500, str(e))
 
@@ -163,24 +199,20 @@ class Handler(SimpleHTTPRequestHandler):
             return self.icy_stream()
         if path in ("/radio.pls", "/radio.m3u", "/music.m3u"):
             return self.playlist(path)
-        # ---- ???:????(music.m3u ??????????)----        # ---- music library: single-track link (this is the route music.m3u uses) ----
-        if path.startswith("/mp3/"):
-            if not self._mp3_rewrite():
+        if not self._mp3_rewrite():
+            return
+        if path not in COMMAND_PATHS:
+            return super().do_GET()
+        with self.command_lock:
+            source = self.send_head()
+            if source is None:
                 return
-            return super().do_GET()
-        cmd_file = None
-        for name in ("next2.txt", "next.bat"):
-            if path.endswith("/agent/" + name):
-                cmd_file = os.path.join(ROOT, "agent", name)
-        try:
-            return super().do_GET()
-        finally:
-            if cmd_file and os.path.exists(cmd_file):
-                try:
-                    os.remove(cmd_file)
-                    print("[取命令] 已下发并删除 %s" % os.path.basename(cmd_file), flush=True)
-                except Exception as e:
-                    print("[取命令] 删除失败(可忽略) %s" % e, flush=True)
+            with source:
+                self.copyfile(source, self.wfile)
+            try:
+                (ROOT / path[1:]).unlink(missing_ok=True)
+            except OSError as e:
+                print("[取命令] 删除失败 %s" % e, flush=True)
 
     # ---------- 音乐库：网络电台 + 播放列表 ----------
     STATION = "Yuki98 金曲电台"

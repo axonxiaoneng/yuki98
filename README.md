@@ -50,7 +50,7 @@
 D:\win9x\yuki98\tools\serve_portal.bat
 ```
 
-服务脚本为 `tools/serve_portal.py`，文档根 `D:\win9x\yuki98`，监听 `0.0.0.0:8000`，支持 Range 断点续传（大文件在线播放依赖此特性），访问日志写入 `tools\server.log`。
+服务脚本为 `tools/serve_portal.py`，监听 `127.0.0.1:8000`。静态文件从 `site/`、`music/`、`video/` 和 `downloads/` 提供，支持 Range 断点续传。访问日志写入本地 `tools\server.log`。
 
 ### 重启服务
 
@@ -65,7 +65,7 @@ D:\win9x\yuki98\tools\restart_portal.ps1
 | 86Box（SLiRP 网络） | `http://10.0.2.2:8000/site/` |
 | 宿主机浏览器（调试用） | `http://127.0.0.1:8000/site/` |
 
-> 服务直接读取磁盘，站点文件变更后**无需重启服务**，刷新页面即可生效。
+> 服务直接读取磁盘，站点文件变更后**无需重启服务**，刷新页面即可生效。更新服务脚本后需要重启。
 
 ---
 
@@ -136,6 +136,8 @@ site\
 
 所有媒体文件均可在 IE 5.0 中直接在线播放或下载，不依赖任何现代浏览器特性。
 
+Git 仓库保存页面和工具。恢复完整门户时，从个人素材备份还原 `music/`、`video/` 和 `downloads/`，并保留 `music/p/` 的数字别名与 `music/n/` 的中文别名。
+
 ---
 
 ## 六、技术约定（修改站点前必读）
@@ -187,7 +189,7 @@ site\
 | 页面内媒体路径 | 一律用 ASCII 别名 `music\p\NN.mp3`；**不要**改回中文或百分号编码 |
 | Winamp 歌单（`/music.m3u`）| 走 `music\n\` 的中文别名 + **原始 GBK URL**；解码由服务端 `/mp3/` 路由负责 |
 
-> `tools\` 下部分脚本内部仍写有旧路径常量，重跑前需先核对。
+> `tools/site/gen_music_page.py` 和 `tools/media/gen_cinema_page.py` 是旧版生成器，输出路径和格式对应早期目录。维护现有音乐厅与影院时，以 `site/` 下已经发布的 GBK 页面为准。
 > **2026-10-06：播放故障由 DeepSeek · 大肥鱼 修复**（音乐控件卡「正在打开...」＋ 影院/点唱机整页卡半截）。四个根因、改动清单与验证证据见 `docs\PROJECT.md` 第十一节。`music\p\`（页面用 ASCII 别名）与 `music\n\`（歌单用中文别名）是那次留下的两套硬链接，**勿删**。
 
 ---
