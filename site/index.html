@@ -77,7 +77,7 @@
   <tr><td colspan="3" bgcolor="#FFFFCC" height="22">
     <a name="news"></a>
     <marquee behavior="scroll" direction="left" scrollamount="4" width="100%" height="20">
-      <font face="宋体" size="3" color="#FF0000">★★★ 今日 Yuki：早安，今天也要开开心心的哦 ★★★ 新的歌单已经放上星河音乐厅啦 ★★★ 相册换上了冬天的照片 ★★★ 天气转凉，出门记得加件外套 ★★★ 留言簿全天开放，给 Yuki 写一句话吧 ★★★ 小游戏第 38 关等哥哥来挑战 ★★★</font>
+      <font face="宋体" size="3" color="#FF0000">★★★ 今日 Yuki：早安，今天也要开开心心的哦 ★★★ 新的歌单已经放上星河音乐厅啦 ★★★ 相册换上了冬天的照片 ★★★ 天气转凉，出门记得加件外套 ★★★ 欢迎翻看留言簿里的旧留言 ★★★ 小游戏第 38 关等哥哥来挑战 ★★★</font>
     </marquee>
   </td></tr>
 
@@ -92,7 +92,7 @@
     </select>
     <input type="text" size="20" value="">
     <input type="button" value="搜 索">
-    <font face="宋体" size="2" color="#808080">（站内搜索每周更新一次）</font>
+    <font face="宋体" size="2" color="#808080">（搜索仅供展示）</font>
   </td></tr>
 
   <!-- 广告横幅行（跨栏）：2 个 276x40 -->
@@ -101,11 +101,11 @@
     <img src="assets/period/ad_hosted.gif" width="276" height="40" border="0" alt="合作站点">
   </td></tr>
 
-  <!-- 进站音乐（跨栏）：IE5 认 <bgsound>，现代浏览器认 <audio>，两者并存 -->
+  <!-- 进站音乐（跨栏）：IE5 通过页首 bgsound 播放 -->
   <tr><td colspan="3" align="center" bgcolor="#FFFFCC" height="26">
     <font face="宋体" size="3" color="#000080"><b>进站音乐：</b></font>
     <font face="宋体" size="3">《妹居物语》客厅主题 BGM · 完整版 · 循环播放</font>
-    <audio src="assets/bgm_enter.wav" autoplay loop controls preload="auto"></audio>
+    <a href="assets/bgm_enter.wav">打开原曲</a>
   </td></tr>
 
   <!-- ===== 三栏并排：左 170 + 中 200 + 右 250 = 620 ===== -->
@@ -214,12 +214,13 @@
 
       <!-- 左⑥ 留言簿（左栏最后一块） -->
       <table width="100%" border="1" cellpadding="3" cellspacing="0" bordercolor="#800080">
-        <tr bgcolor="#800080"><td align="center"><a name="gb"></a><font face="宋体" size="3" color="#FFFFFF"><b>留 言 簿（全天开放）</b></font></td></tr>
+        <tr bgcolor="#800080"><td align="center"><a name="gb"></a><font face="宋体" size="3" color="#FFFFFF"><b>留 言 簿（展示）</b></font></td></tr>
         <tr><td><font face="宋体" size="2">
           哥哥的名字：<input type="text" size="12" value=""><br>
           写一句话：<br>
           <textarea rows="3" cols="14"></textarea><br>
-          <input type="button" value="留 言">　<input type="reset" value="重 写">
+          <input type="button" value="留 言">　<input type="reset" value="重 写"><br>
+          此处仅供展示，留言不会提交。
         </font></td></tr>
         <tr><td align="center">
           <img src="assets/period/mail_3.gif" width="96" height="64" border="0" alt="写信给 Yuki"><br>
@@ -462,7 +463,7 @@
   <!-- 页脚（跨栏） -->
   <tr><td colspan="3" align="center" bgcolor="#FFFFCC">
     <marquee behavior="scroll" direction="left" scrollamount="4" width="100%" height="20">
-      <font face="宋体" size="2" color="#000080"><b>欢迎光临 Yuki98 家园 ｜ 本站建于 1998 年，用 Notepad 手写 ｜ 最佳浏览：640×480，IE 5.0 或 Netscape 4.0 ｜ 留言簿全天开放 ｜ 谢谢每一位来过的人</b></font>
+      <font face="宋体" size="2" color="#000080"><b>欢迎光临 Yuki98 家园 ｜ 本站建于 1998 年，用 Notepad 手写 ｜ 最佳浏览：640×480，IE 5.0 或 Netscape 4.0 ｜ 留言簿展示 ｜ 谢谢每一位来过的人</b></font>
     </marquee>
   </td></tr>
   <tr><td colspan="3" align="center" bgcolor="#EEEECC">

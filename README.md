@@ -50,22 +50,39 @@
 D:\win9x\yuki98\tools\serve_portal.bat
 ```
 
-服务脚本为 `tools/serve_portal.py`，监听 `127.0.0.1:8000`。静态文件从 `site/`、`music/`、`video/` 和 `downloads/` 提供，支持 Range 断点续传。访问日志写入本地 `tools\server.log`。
-
-### 重启服务
-
-```powershell
-D:\win9x\yuki98\tools\restart_portal.ps1
-```
-
-### 在 Windows 98 虚拟机里访问
+服务监听宿主机回环地址 `127.0.0.1:8000`。只发布 `site/`、`music/`、`video/`、`downloads/` 及电台和歌单路由。保留媒体 Range 续传和 Winamp 的 GBK 歌单。
 
 | 场景 | 地址 |
 |---|---|
-| 86Box（SLiRP 网络） | `http://10.0.2.2:8000/site/` |
-| 宿主机浏览器（调试用） | `http://127.0.0.1:8000/site/` |
+| 86Box 第一块 SLiRP 网卡中的 IE5 | `http://10.0.2.2:8000/site/` |
+| Windows 宿主机 | `http://127.0.0.1:8000/site/` |
 
-> 服务直接读取磁盘，站点文件变更后**无需重启服务**，刷新页面即可生效。更新服务脚本后需要重启。
+第一块 SLiRP 网卡通过 `10.0.2.2` 访问宿主机回环服务。该路径是客机主动连接宿主机，不需要配置宿主机到客机的端口转发。门户不会绑定 Windows 的局域网网卡。修改站点文件后刷新即可，修改 Python 服务后需重启。[86Box 网络文档](https://86box.readthedocs.io/en/stable/hardware/network.html)
+
+在仓库根目录用 Windows PowerShell 5.1 管理服务：
+
+```powershell
+.\tools\portal_ctl.ps1 start
+.\tools\portal_ctl.ps1 status
+.\tools\portal_ctl.ps1 restart
+.\tools\portal_ctl.ps1 stop
+```
+
+双击 `tools\serve_portal.bat` 仍可启动后台服务，`tools\restart_portal.ps1` 仍可重启。控制器核对 PID、启动时间和完整服务命令行。旧版脚本或直接执行 Python 所启动的实例归原启动方式管理。若旧实例占用 8000，先从原启动窗口结束它。默认使用 `E:\python\python.exe`，也可配置 `YUKI98_PYTHON`。
+
+`tools\win\setup_autostart.ps1 -WhatIf` 可预览注册操作。正式运行脚本会注册或更新当前 Windows 用户的 `Yuki98PortalServer`，该任务在交互登录 20 秒后启动门户。注册后可用控制器立即启动服务。登录后用 `status` 和 `logs\portal.log` 核对状态。
+
+### 可选 Agent 邮箱
+
+1. 在宿主机设置 `YUKI98_AGENT_TOKEN`，或将新生成的 32–128 位 URL 安全 ASCII 随机令牌写入私有 `agent\agent_token.txt`。在 Win98 中将同一个令牌保存为 `C:\AGENT\agent_token.txt`（ANSI 文本、单行、无 BOM），并用 `tools\agent\YUKI2.VBS` 更新客机脚本。客机仍使用原有的 XMLHTTP 和 WSH。
+2. 用 `.\tools\portal_ctl.ps1 start -EnableAgent` 启动。已有后台实例时用 `restart -EnableAgent`。需要随登录启用时，注册任务时加 `-EnableAgent`，并确保任务用户能读取宿主机私有令牌文件。直接调试可用 `python tools/serve_portal.py --enable-agent`。环境开关 `YUKI98_ENABLE_AGENT=1` 对两种入口均生效。
+3. 轮询和上传都使用 `Authorization: Bearer`。邮箱依赖回环与 SLiRP 隔离，HTTP 不加密。宿主机通过 `tools/vnc/send_cmd.py` 提交命令，一次提交一条并等回执。结果留在被忽略的 `agent/out.txt`，心跳不会覆盖它。旧 `trace.log` 仅供历史排查。
+4. 服务日志位于 `logs/`。门户、Agent、VNC 和下载分别使用 `portal.log`、`agent.log`、`vnc.log`、`download.log`，每份 1 MiB、3 份轮转备份。管理入口的失败诊断写入 `portal-control.log`（1 MiB、1 份备份）。日志只记录状态、计数和错误类型。
+
+### VNC 和 HotDownloader
+
+- VNC 使用 `VNC_PASSWORD`（也接受原来的 `GUEST_VNC_PASS`）或私有 `tools/vnc/vnc_pass.txt`。可用 `VNC_PASS_FILE` 指向其他私有文件。默认反向监听 `127.0.0.1:5500`，等待 45 秒；可通过 `VNC_LISTEN_HOST` 指定单个地址，通过 `VNC_LISTEN_TIMEOUT` 设置秒数。客机 TightVNC 的反向连接目标仍是 `10.0.2.2:5500`，宿主机主动连接客机 VNC 时仍使用原有的 SLiRP 5900 转发。
+- HotDownloader 使用 `HOTDL_URL`、`HOTDL_USER`、`HOTDL_PASSWORD`，或按 `tools/settle128/hotdl_creds.example.txt` 的格式自建私有 `hotdl_creds.txt`。保留 `--cred` 指定其他私有文件的方式。
 
 ---
 
@@ -189,7 +206,7 @@ Git 仓库保存页面和工具。恢复完整门户时，从个人素材备份�
 | 页面内媒体路径 | 一律用 ASCII 别名 `music\p\NN.mp3`；**不要**改回中文或百分号编码 |
 | Winamp 歌单（`/music.m3u`）| 走 `music\n\` 的中文别名 + **原始 GBK URL**；解码由服务端 `/mp3/` 路由负责 |
 
-> `tools/site/gen_music_page.py` 和 `tools/media/gen_cinema_page.py` 是旧版生成器，输出路径和格式对应早期目录。维护现有音乐厅与影院时，以 `site/` 下已经发布的 GBK 页面为准。
+仅预览音乐目录时，用 `python tools/site/gen_music_page.py --output logs/music-preview.html`（先创建 `logs/`，输出须为新文件）。预览读取 `music/p/`、已发布的点唱页和 320k 专辑校正记录。预览里的绝对链接用于门户服务，正式发布页面以 `site/` 下的 GBK 文件为准。旧影院生成器 `tools/media/gen_cinema_page.py` 仍对应早期目录。
 > **2026-10-06：播放故障由 DeepSeek · 大肥鱼 修复**（音乐控件卡「正在打开...」＋ 影院/点唱机整页卡半截）。四个根因、改动清单与验证证据见 `docs\PROJECT.md` 第十一节。`music\p\`（页面用 ASCII 别名）与 `music\n\`（歌单用中文别名）是那次留下的两套硬链接，**勿删**。
 
 ---

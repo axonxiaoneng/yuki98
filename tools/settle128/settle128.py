@@ -24,11 +24,13 @@ settle128 — 多源校正 + 定档下载
   python settle128.py --list ... --download --quality 320kmp3 --dir /downloads/320k --out p320.json
 
 环境：
-  HotDownloader 地址/凭据在 --cred（默认同目录 hotdl_creds.txt，格式 user=/pass=/url=）
+  HotDownloader 凭据来自 HOTDL_URL/HOTDL_USER/HOTDL_PASSWORD 或私有配置文件
   musicdl 装在同目录 .venv-md，用那个解释器跑本脚本
 """
 import argparse, json, os, re, time
 import requests
+
+from hotdl_config import credentials, run_cli
 
 BAD_TITLE = re.compile(r'live|现场|演唱会|音乐会|encore|不插电|伴奏|卡拉ok|铃声|试听|串烧|dj版|广场舞|清唱|片段|remix|重制|纪念版|纯音乐|instrumental|acoustic|cover', re.I)
 COMP_ALBUM = re.compile(r'精选|金曲|合辑|纪念|珍藏|典藏|年度|top\s*\d+|billboard|best\s*of|greatest|collection|hits|荟萃|一人一首|特辑|黄金|至尊|怀旧|歌单|同款|新歌\+|杂锦|拾|金选', re.I)
@@ -54,7 +56,7 @@ class HotDL:
     def call(self, action, **kw):
         r = self.s.post(f'{self.b}/api/music/{action}', json=kw, timeout=45)
         if r.status_code != 200:
-            raise RuntimeError(f'{action} http={r.status_code} {r.text[:100]}')
+            raise RuntimeError(f'{action} http={r.status_code}')
         return r.json()
 
     def songs(self, platform, kw, limit=8):
@@ -204,10 +206,10 @@ def settle(hd, row, ne_cache, top=6):
                      'duration': s.get('duration')}
     return res
 
-def main():
+def main(log):
     ap = argparse.ArgumentParser()
     ap.add_argument('--list', required=True, help='music.json（title/artist/year）')
-    ap.add_argument('--cred', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hotdl_creds.txt'))
+    ap.add_argument('--cred', help='private HotDownloader config path')
     ap.add_argument('--only', default='', help='只跑这些编号（1-based，逗号分隔）')
     ap.add_argument('--download', action='store_true')
     ap.add_argument('--quality', default='128kmp3')
@@ -215,16 +217,16 @@ def main():
     ap.add_argument('--out', default='settle_out.json')
     a = ap.parse_args()
 
-    cred = dict(x.strip().split('=', 1) for x in open(a.cred) if '=' in x)
+    cred = credentials(a.cred)
     hd = HotDL(cred['url'], cred['user'], cred['pass'])
     if a.dir:
         try:
             cur = hd.s.get(f"{cred['url']}/api/settings", timeout=20).json()['settings']
-            r = hd.patch_settings({'downloadDir': a.dir, 'defaultQuality': a.quality},
+            hd.patch_settings({'downloadDir': a.dir, 'defaultQuality': a.quality},
                                   {'downloadDir': cur.get('downloadDir'), 'defaultQuality': cur.get('defaultQuality')})
-            print('settings ->', json.dumps(r, ensure_ascii=False)[:220])
+            log.info('Requested download settings update')
         except Exception as e:
-            print('settings PATCH 失败（继续）:', e)
+            log.warning('Download settings update failed (%s)', type(e).__name__)
 
     rows = json.load(open(a.list, encoding='utf-8'))
     only = {int(x) for x in a.only.split(',') if x.strip()} if a.only else None
@@ -242,14 +244,21 @@ def main():
         if a.download and ch:
             try:
                 t = hd.task(ch, a.quality)
-                r['task'] = t.get('outcome') or t
-                print(f"      ↳ {a.quality}: {json.dumps(r['task'], ensure_ascii=False)[:110]}", flush=True)
+                # Keep task outcome fields used by downstream tooling, without persisting request URLs or response bodies.
+                outcome = t.get('outcome', t)
+                if isinstance(outcome, dict):
+                    outcome = {key: outcome[key] for key in ('taskId', 'status', 'action') if key in outcome}
+                elif outcome not in ('queued', 'created', 'duplicate', 'skipped', 'error'):
+                    outcome = 'received'
+                r['task'] = outcome
+                log.info('Download queue response for row %d received', i)
             except Exception as e:
-                r['task'] = f'ERR {e}'; print('      ↳ ERR', e, flush=True)
+                r['task'] = 'ERR ' + type(e).__name__
+                log.warning('Download queue request for row %d failed (%s)', i, type(e).__name__)
         time.sleep(0.3)
     json.dump(out, open(a.out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     clean = sum(1 for r in out if r['verdict'] == '干净')
     print(f"\n{len(out)} 首：干净 {clean} / 待人工 {len(out)-clean} → {a.out}")
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit(run_cli(main))

@@ -21,3 +21,15 @@ downloads/
 /tools/agent/out.txt
 /tools/agent/ping.txt
 /tools/agent/trace.log
+
+# Host-side logs, caches, and private runtime state
+/logs/
+*.log
+__pycache__/
+*.py[cod]
+*.pkl
+*.tmp
+*.part
+*.download
+/tools/vnc_pass.txt
+/tools/agent/agent_token.txt

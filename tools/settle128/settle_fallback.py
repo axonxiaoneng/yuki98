@@ -18,6 +18,8 @@ settle_fallback — 128k 任务失败曲的回退下载
 import argparse, base64, json, os, random, re, subprocess, time
 import requests
 
+from hotdl_config import credentials, run_cli
+
 FFMPEG = os.environ.get('FFMPEG', '/home/aquarius/.hermes/tools/ffmpeg-9.0.1-linux-x64/bin/ffmpeg')
 FFPROBE = os.environ.get('FFPROBE', '/home/aquarius/.hermes/tools/ffmpeg-9.0.1-linux-x64/bin/ffprobe')
 OUT_ROOT = '/home/aquarius/.hermes/cache/scratch/hotdl/downloads'
@@ -48,14 +50,14 @@ def to128(src, dst):
                        capture_output=True, text=True).stdout.strip()
     return o
 
-def main():
+def main(log):
     ap = argparse.ArgumentParser()
     ap.add_argument('--tasks', required=True, help='settle128 生成的判定/任务表 json')
-    ap.add_argument('--cred', default=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hotdl_creds.txt'))
+    ap.add_argument('--cred', help='private HotDownloader config path')
     ap.add_argument('--dry', action='store_true')
     ap.add_argument('--outdir', default=os.path.join(OUT_ROOT, '128k'))
     a = ap.parse_args()
-    cred = dict(x.strip().split('=', 1) for x in open(a.cred) if '=' in x)
+    cred = credentials(a.cred)
     H = requests.Session(); H.auth = (cred['user'], cred['pass'])
     tasks = H.get(f"{cred['url']}/api/tasks", timeout=20).json()
     rows = json.load(open(a.tasks, encoding='utf-8'))
@@ -72,13 +74,13 @@ def main():
     os.makedirs(a.outdir, exist_ok=True)
     if a.dry:
         for t in todo:
-            print('  -', t.get('songTitle'), '|', t.get('artist'), '|', t.get('songMid'), '|', (t.get('errorMsg') or '')[:70])
+            print('  -', t.get('songTitle'), '|', t.get('artist'), '|', t.get('songMid'))
         return
     S = lx_client()
     for t in todo:
         name = clean(t.get('songTitle') or '', t.get('artist') or '')
         mid = t.get('songMid') or t.get('songId')
-        print(f"\n→ {name} (songmid={mid}) | {(t.get('errorMsg') or '')[:60]}")
+        print(f"\n→ {name} (songmid={mid})")
         for q in ('320k', 'flac'):
             try:
                 u = lx_url(S, mid, q)
@@ -93,7 +95,7 @@ def main():
                 print('   ', q, '→ 转 128k:', to128(raw, dst), '→', dst)
                 break
             except Exception as e:
-                print(f'   {q} 失败: {type(e).__name__} {e}')
+                log.warning('Fallback download attempt failed (%s)', type(e).__name__)
 
 if __name__ == '__main__':
-    main()
+    raise SystemExit(run_cli(main))

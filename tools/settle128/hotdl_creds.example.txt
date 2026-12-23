@@ -1,0 +1,3 @@
+url=https://hotdownloader.example.invalid
+user=REPLACE_ME
+pass=REPLACE_ME

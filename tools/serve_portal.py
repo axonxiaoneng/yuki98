@@ -1,19 +1,54 @@
 #!/usr/bin/env python3
 """Serve the Yuki98 portal and local Win98 mailbox over loopback."""
-import datetime
+import argparse
+import hmac
 import os
 import re
+import sys
+import tempfile
 import threading
 import time as _time
 import urllib.parse
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
 
+from runtime_log import LOG_DIR, runtime_log
+
 ROOT = Path(__file__).resolve().parents[1]
 HOST, PORT = "127.0.0.1", 8000
-LOG = os.path.join(ROOT, "tools", "server.log")
+AGENT_DIR = ROOT / "agent"
+TOKEN_FILE = AGENT_DIR / "agent_token.txt"
+MAX_UPLOAD = 1024 * 1024
 PUBLIC_DIRS = {"site", "music", "video", "downloads"}
 COMMAND_PATHS = {"/agent/next2.txt", "/agent/next.bat"}
+
+PRIVATE_NAMES = {".git", "agent", "tools", "logs", "hotdl_creds.txt", "vnc_pass.txt", "agent_token.txt"}
+
+
+def is_public(parts):
+    return (bool(parts) and parts[0].lower() in PUBLIC_DIRS
+            and all(not name.startswith(".") and name.lower() not in PRIVATE_NAMES for name in parts))
+
+
+class PortalServer(ThreadingHTTPServer):
+    def __init__(self, address, portal_log, agent_log, token=None, agent_dir=AGENT_DIR, control=None):
+        self.portal_log = portal_log
+        self.agent_log = agent_log
+        self.token = token
+        self.agent_dir = agent_dir
+        self.control = control
+        self.stop_requested = False
+        super().__init__(address, Handler)
+
+    def service_actions(self):
+        if not self.stop_requested and self.control and self.control.with_suffix(".stop").is_file():
+            self.stop_requested = True
+            # shutdown() must run outside serve_forever's thread.
+            threading.Thread(target=self.shutdown, daemon=True).start()
+
+    def handle_error(self, request, client_address):
+        self.portal_log.warning("Request failed (%s)", sys.exc_info()[0].__name__)
+
 
 class Handler(SimpleHTTPRequestHandler):
     server_version = "Yuki98Portal/1.0"
@@ -23,14 +58,22 @@ class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *a, **kw):
         super().__init__(*a, directory=ROOT, **kw)
 
+    def setup(self):
+        self.request.settimeout(20)
+        super().setup()
+
     def log_message(self, fmt, *args):
-        try:
-            os.makedirs(os.path.dirname(LOG), exist_ok=True)
-            with open(LOG, "a", encoding="utf-8") as f:
-                f.write("%s  %s  %s\n" % (datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-                                          self.client_address[0], fmt % args))
-        except Exception:
-            pass
+        # BaseHTTPRequestHandler can include raw request lines or header-derived errors.
+        pass
+
+    def log_request(self, code="-", size="-"):
+        path = getattr(self, "path", "").split("?", 1)[0]
+        if path in COMMAND_PATHS or path == "/agent/upload":
+            # Normal empty-mailbox polls and status uploads are frequent.
+            if self.server.agent_log and code not in (200, 404):
+                self.server.agent_log.warning("Mailbox request rejected (HTTP %s)", code)
+        else:
+            self.server.portal_log.info("Static or media request (HTTP %s)", code)
 
     def guess_type(self, path):
         p = str(path).lower()
@@ -54,29 +97,24 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             path = requested.resolve(strict=True)
             relative = path.relative_to(ROOT)
-            if url_path in COMMAND_PATHS:
-                if relative.as_posix() != url_path[1:]:
+            requested_parts = requested.relative_to(ROOT).parts
+            if (not is_public(requested_parts) or not is_public(relative.parts)
+                    or relative.parts[0].lower() != requested_parts[0].lower()):
+                raise FileNotFoundError
+            if path.is_dir():
+                index = (path / "index.html").resolve(strict=True)
+                if index.parent != path or index.name.lower() != "index.html":
                     raise FileNotFoundError
-            else:
-                requested_parts = requested.relative_to(ROOT).parts
-                if not requested_parts or requested_parts[0].lower() not in PUBLIC_DIRS:
-                    raise FileNotFoundError
-                if not relative.parts or relative.parts[0].lower() != requested_parts[0].lower():
-                    raise FileNotFoundError
-                if path.is_dir():
-                    index = (path / "index.html").resolve(strict=True)
-                    if not index.is_file() or index.parent != path:
-                        raise FileNotFoundError
-                    if not url_path.endswith("/"):
-                        location = url_path + "/" + (("?" + query) if query else "")
-                        self.send_response(301)
-                        self.send_header("Location", location)
-                        self.send_header("Content-Length", "0")
-                        self.end_headers()
-                        return None
-                    path = index
-                elif url_path.endswith("/"):
-                    raise FileNotFoundError
+                if not url_path.endswith("/"):
+                    location = url_path + "/" + (("?" + query) if query else "")
+                    self.send_response(301)
+                    self.send_header("Location", location)
+                    self.send_header("Content-Length", "0")
+                    self.end_headers()
+                    return None
+                path = index
+            elif url_path.endswith("/"):
+                raise FileNotFoundError
             if not path.is_file():
                 raise FileNotFoundError
             f = path.open("rb")
@@ -88,7 +126,7 @@ class Handler(SimpleHTTPRequestHandler):
         ctype = self.guess_type(path)
         start, end, code = 0, size - 1, 200
         rng = re.fullmatch(r"bytes=([0-9]*)-([0-9]*)", self.headers.get("Range", ""))
-        if rng and self.command == "GET" and url_path not in COMMAND_PATHS:
+        if rng and self.command == "GET":
             first, last = rng.groups()
             try:
                 if first:
@@ -140,79 +178,133 @@ class Handler(SimpleHTTPRequestHandler):
         return True
 
     def do_HEAD(self):
-        if not self._mp3_rewrite():
+        if self.path.split("?", 1)[0] in COMMAND_PATHS:
+            self.fetch_command(head=True)
+        elif self._mp3_rewrite():
+            super().do_HEAD()
+
+    def authorize_agent(self):
+        if not self.server.token:
+            self.send_error(404)
+            return False
+        supplied = self.headers.get("Authorization", "").encode("latin-1")
+        if not hmac.compare_digest(supplied, b"Bearer " + self.server.token):
+            self.close_connection = True
+            self.send_response(401)
+            self.send_header("WWW-Authenticate", "Bearer")
+            self.send_header("Content-Length", "0")
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            return False
+        return True
+
+    def fetch_command(self, head=False):
+        if not self.authorize_agent():
             return
-        return super().do_HEAD()
+        name = self.path.split("?", 1)[0].rsplit("/", 1)[1]
+        path = self.server.agent_dir / name
+        with self.command_lock:
+            try:
+                if path.resolve(strict=True) != path or not path.is_file():
+                    raise FileNotFoundError
+                with path.open("rb") as source:
+                    data = source.read(MAX_UPLOAD + 1)
+            except OSError:
+                self.send_error(404)
+                return
+            if len(data) > MAX_UPLOAD:
+                self.send_error(413)
+                return
+            self.send_response(200)
+            self.send_header("Content-Type", "text/plain")
+            self.send_header("Content-Length", str(len(data)))
+            self.send_header("Cache-Control", "no-store, no-cache")
+            self.send_header("Expires", "0")
+            self.end_headers()
+            if not head:
+                self.wfile.write(data)
+                try:
+                    path.unlink()
+                    self.server.agent_log.info("Command dispatched (%d bytes)", len(data))
+                except OSError as error:
+                    self.server.agent_log.error("Could not clear mailbox (%s)", type(error).__name__)
+
+    def read_upload(self):
+        transfer = self.headers.get("Transfer-Encoding", "").lower()
+        if not transfer:
+            length = int(self.headers.get("Content-Length", "0"))
+            if not 0 <= length <= MAX_UPLOAD:
+                raise OverflowError
+            data = self.rfile.read(length)
+            if len(data) != length:
+                raise ValueError
+            return data
+        if transfer != "chunked" or "Content-Length" in self.headers:
+            raise ValueError
+        data = bytearray()
+        while True:
+            line = self.rfile.readline(129)
+            if len(line) > 128 or not line.endswith(b"\r\n"):
+                raise ValueError
+            digits = line[:-2].split(b";", 1)[0]
+            if not re.fullmatch(rb"[0-9a-fA-F]+", digits):
+                raise ValueError
+            length = int(digits, 16)
+            if length == 0:
+                return data
+            if length > MAX_UPLOAD - len(data):
+                raise OverflowError
+            chunk = self.rfile.read(length)
+            if len(chunk) != length or self.rfile.read(2) != b"\r\n":
+                raise ValueError
+            data.extend(chunk)
 
     def do_POST(self):
-        """Win98 的 VBS 代理通过 POST 回传命令输出。
-        注意：必须把 body 读干净并关闭连接，否则 keep-alive 下未读的 body
-        会污染后续请求，表现为「某一轮心跳整批丢失 + 时间线出现长空档」。
-        """
         self.close_connection = True
         if self.path.split("?", 1)[0] != "/agent/upload":
             self.send_error(404)
             return
+        if not self.authorize_agent():
+            return
         try:
-            te = (self.headers.get("Transfer-Encoding") or "").lower()
-            if "chunked" in te:
-                data = b""
-                while True:
-                    line = self.rfile.readline().strip()
-                    if not line:
-                        break
-                    try:
-                        n = int(line.split(b";")[0], 16)
-                    except ValueError:
-                        break
-                    if n == 0:
-                        self.rfile.readline()
-                        break
-                    data += self.rfile.read(n)
-                    self.rfile.readline()
-            else:
-                n = int(self.headers.get("Content-Length") or 0)
-                data = self.rfile.read(n) if n else b""
-            p = os.path.join(ROOT, "agent", "out.txt")
-            os.makedirs(os.path.dirname(p), exist_ok=True)
-            with open(p, "wb") as f:
-                f.write(data)
-            # 同时追加到 trace 日志，便于看分步进度
+            data = self.read_upload()
+        except OverflowError:
+            self.send_error(413)
+            return
+        except (ValueError, TimeoutError):
+            self.send_error(400)
+            return
+        if self.headers.get("X-Yuki98-Status") != "1":
+            temp = None
             try:
-                with open(os.path.join(ROOT, "agent", "trace.log"), "ab") as tf:
-                    tf.write(b"---- " + datetime.datetime.now().strftime("%H:%M:%S").encode() + b" ----\n" + data + b"\n")
-            except Exception:
-                pass
-            self.send_response(200)
-            self.send_header("Content-Length", "2")
-            self.end_headers()
-            self.wfile.write(b"ok")
-            print("★ 收到 Win98 回传 %d 字节" % len(data), flush=True)
-        except Exception as e:
-            self.send_error(500, str(e))
+                with tempfile.NamedTemporaryFile(dir=self.server.agent_dir, suffix=".tmp", delete=False) as out:
+                    temp = Path(out.name)
+                    out.write(data)
+                temp.replace(self.server.agent_dir / "out.txt")
+            except OSError as error:
+                self.server.agent_log.error("Could not save reply (%s)", type(error).__name__)
+                self.send_error(500)
+                return
+            finally:
+                if temp is not None:
+                    temp.unlink(missing_ok=True)
+            self.server.agent_log.info("Reply received (%d bytes)", len(data))
+        self.send_response(200)
+        self.send_header("Content-Length", "2")
+        self.send_header("Connection", "close")
+        self.end_headers()
+        self.wfile.write(b"ok")
 
     def do_GET(self):
-        """命令文件：先正常下发，响应发完之后再删除（保留"只执行一次"语义）"""
-        path = self.path.split("?")[0]
-        # ---- 音乐库：网络电台 / 播放列表 ----
+        path = self.path.split("?", 1)[0]
+        if path in COMMAND_PATHS:
+            return self.fetch_command()
         if path == "/stream":
             return self.icy_stream()
         if path in ("/radio.pls", "/radio.m3u", "/music.m3u"):
             return self.playlist(path)
-        if not self._mp3_rewrite():
-            return
-        if path not in COMMAND_PATHS:
-            return super().do_GET()
-        with self.command_lock:
-            source = self.send_head()
-            if source is None:
-                return
-            with source:
-                self.copyfile(source, self.wfile)
-            try:
-                (ROOT / path[1:]).unlink(missing_ok=True)
-            except OSError as e:
-                print("[取命令] 删除失败 %s" % e, flush=True)
+        if self._mp3_rewrite():
+            super().do_GET()
 
     # ---------- 音乐库：网络电台 + 播放列表 ----------
     STATION = "Yuki98 金曲电台"
@@ -223,7 +315,10 @@ class Handler(SimpleHTTPRequestHandler):
         d = os.path.join(ROOT, "music")
         if not os.path.isdir(d):
             return []
-        return sorted(f for f in os.listdir(d) if f.lower().endswith(".mp3"))
+        return sorted(
+            p.name for p in Path(d).glob("*")
+            if p.suffix.lower() == ".mp3" and p.is_file() and p.resolve() == p
+        )
 
     def icy_stream(self):
         """SHOUTcast/Icecast 风格连续 MP3 流 —— Winamp 2.76 内置网络功能直接认。
@@ -266,7 +361,7 @@ class Handler(SimpleHTTPRequestHandler):
                                 if lag > 0:
                                     _time.sleep(min(lag, 2.0))
         except (BrokenPipeError, ConnectionResetError):
-            print("[电台] 客户端断开，已播 %d KB" % (sent // 1024), flush=True)
+            self.server.portal_log.info("Radio client disconnected (%d KiB)", sent // 1024)
 
     def alias_name(self, fn):
         """music ?????? -> music/n ???? URL ??(????????? URL ????)?"""
@@ -278,6 +373,9 @@ class Handler(SimpleHTTPRequestHandler):
 
     def playlist(self, path):
         host = self.headers.get("Host") or ("10.0.2.2:%d" % PORT)
+        if not re.fullmatch(r"(?:127\.0\.0\.1|localhost|10\.0\.2\.2)(?::[0-9]{1,5})?", host, flags=re.I):
+            self.send_error(400)
+            return
         base = "http://%s" % host
         if path.endswith(".pls"):
             body = ("[playlist]\r\nNumberOfEntries=1\r\nFile1=%s/stream\r\n"
@@ -314,7 +412,51 @@ class Handler(SimpleHTTPRequestHandler):
             dst.write(chunk)
             remaining -= len(chunk)
 
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--port", type=int, default=PORT)
+    parser.add_argument("--enable-agent", action="store_true")
+    parser.add_argument("--managed", metavar="INSTANCE_ID", help=argparse.SUPPRESS)
+    args = parser.parse_args()
+    portal_log = runtime_log("portal")
+    token = None
+    if args.managed and not re.fullmatch(r"[a-f0-9]{32}", args.managed):
+        parser.error("Invalid managed instance ID")
+    control = LOG_DIR / ("portal-%d-%s.ready" % (args.port, args.managed)) if args.managed else None
+    try:
+        if args.enable_agent or os.environ.get("YUKI98_ENABLE_AGENT") == "1":
+            configured = os.environ.get("YUKI98_AGENT_TOKEN", "")
+            if not configured:
+                configured = TOKEN_FILE.read_text(encoding="ascii").strip()
+            if configured == "REPLACE_WITH_A_NEW_RANDOM_TOKEN" or not re.fullmatch(r"[A-Za-z0-9_-]{32,128}", configured):
+                raise ValueError
+            token = configured.encode("ascii")
+            AGENT_DIR.mkdir(exist_ok=True)
+            if AGENT_DIR.resolve() != AGENT_DIR:
+                raise ValueError
+        agent_log = runtime_log("agent") if token else None
+        with PortalServer((HOST, args.port), portal_log, agent_log, token, control=control) as server:
+            port = server.server_port
+            portal_log.info("Listening on %s:%d (Agent enabled=%s)", HOST, port, bool(token))
+            if control:
+                control.touch(exist_ok=False)
+            server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    except (OSError, ValueError, OverflowError) as error:
+        portal_log.error("Startup or server failure (%s, errno=%s)", type(error).__name__, getattr(error, "errno", None))
+        if token is None and (args.enable_agent or os.environ.get("YUKI98_ENABLE_AGENT") == "1"):
+            print("Agent requires YUKI98_AGENT_TOKEN or agent/agent_token.txt (32-128 URL-safe ASCII characters).",
+                  file=sys.stderr)
+        print("Yuki98 server failed. See logs/portal.log.", file=sys.stderr)
+        return 1
+    finally:
+        if control:
+            control.unlink(missing_ok=True)
+            control.with_suffix(".stop").unlink(missing_ok=True)
+        portal_log.info("Server exited")
+    return 0
+
+
 if __name__ == "__main__":
-    httpd = ThreadingHTTPServer((HOST, PORT), Handler)
-    print("Yuki98 portal serving %s at http://%s:%d/" % (ROOT, HOST, PORT))
-    httpd.serve_forever()
+    sys.exit(main())

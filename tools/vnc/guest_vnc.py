@@ -19,16 +19,10 @@ import time
 
 sys.path.insert(0, "/home/aquarius/.hermes/hermes-agent/venv/lib/python3.11/site-packages")
 
-from vncdotool import api  # noqa: E402
+from vnc_config import password, run_cli
 
 SERVER = os.environ.get("GUEST_VNC", "127.0.0.1::5900")
-PASSWORD = os.environ.get("GUEST_VNC_PASS", "121386")
 OUTDIR = os.environ.get("GUEST_SHOT_DIR", "/home/aquarius/.hermes/cache/scratch/guest")
-
-
-def connect():
-    os.makedirs(OUTDIR, exist_ok=True)
-    return api.connect(SERVER, PASSWORD, timeout=60)
 
 
 def shot(c, name):
@@ -81,7 +75,7 @@ def run_batch(c, actions):
         if fn is None:
             print("unknown action:", name)
             continue
-        print(">>", name, args, flush=True)
+        print(">>", name, flush=True)
         fn(c, args)
 
 
@@ -90,7 +84,14 @@ def main(argv):
         print(__doc__)
         return 2
     cmd, args = argv[1], argv[2:]
-    c = connect()
+    secret = password()
+    from vncdotool import api
+    os.makedirs(OUTDIR, exist_ok=True)
+    try:
+        c = api.connect(SERVER, password=secret)
+    except Exception:
+        api.shutdown()
+        raise
     try:
         if cmd == "batch":
             run_batch(c, json.load(open(args[0])))
@@ -112,4 +113,4 @@ def main(argv):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv))
+    sys.exit(run_cli(lambda: main(sys.argv)))

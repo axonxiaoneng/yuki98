@@ -283,12 +283,12 @@ D:\win9x\yuki98\            1663 文件 / 约 14 GB（git 跟踪 1041）
 
 | 要做 | 怎么做 |
 |---|---|
-| 起门户服务 | `tools\serve_portal.bat`（或 `E:\python\pythonw.exe tools\serve_portal.py`） |
-| 重启服务 | `tools\restart_portal.ps1` |
-| 看是否在跑 | `Get-NetTCPConnection -LocalPort 8000 -State Listen`（Windows 侧） |
+| 起门户服务 | `tools\serve_portal.bat` 或 `tools\portal_ctl.ps1 start` |
+| 停止 / 重启服务 | `tools\portal_ctl.ps1 stop` / `tools\portal_ctl.ps1 restart` |
+| 看是否在跑 | `tools\portal_ctl.ps1 status`，日志 `logs\portal.log` |
 | 进站看效果 | guest 内 IE5：`http://10.0.2.2:8000/site/`；宿主机调试：`http://127.0.0.1:8000/site/` |
 | 启动虚拟机 | 管理器点「启动」，或 `86Box.exe --config D:\win9x\win98\Win98SE\86box.cfg` |
-| 给 guest 下命令 | 写 `agent/next2.txt`（客户端 `tools/vnc/send_cmd.py`），读 `agent/trace.log`。服务端**下发后立即删除**——删的路径必须与它实际提供的文件一致，否则同一条命令每 1.5 s 重放一次（2026-10-06 修，见第十一节）|
+| 给 guest 下命令 | 先按 README 启用并配置 Agent，再用 `tools/vnc/send_cmd.py` 提交单条命令并等待 `agent/out.txt` 回执。服务端成功下发后清除命令文件。 |
 | 查 / 改文件关联 | Win98 的 COMMAND.COM **没有 `assoc`/`ftype`**；用 `WScript.Shell.RegRead/RegWrite`（经命令通道跑 .vbs）。`.pls`/`.m3u` 应指向 Winamp 自己的 `Winamp.PlayList` |
 | 改页面里播放哪一首 | `<param name="FileName">` 只写 ASCII 路径（音乐 `music\p\NN.mp3`）；写中文或百分号编码会让控件卡死 |
 | 放文件 / 改注册表 | 离线挂载 `Win98SE.vhd` 读写（详见技能 reference） |

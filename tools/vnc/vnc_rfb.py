@@ -8,7 +8,8 @@
 依赖：pyDes、Pillow（`pip install pyDes pillow`）
 
 配置：环境变量 VNC_HOST（默认 127.0.0.1）、VNC_PORT（默认 5900）、
-       VNC_PASS_FILE（默认 <项目>/tools/vnc_pass.txt）
+       VNC_PASSWORD 或 VNC_PASS_FILE（默认同目录 vnc_pass.txt）
+       VNC_LISTEN_HOST（默认 127.0.0.1）、VNC_LISTEN_TIMEOUT（默认 45 秒）
 
 子命令：
   shot  <out.png>            抓一屏
@@ -32,39 +33,16 @@ script 文件每行一条指令，跳过空行与 `#`：
 """
 import os
 import pathlib
-import re
+import math
 import socket
 import struct
 import sys
 import time
 
-import pyDes
-from PIL import Image
+from vnc_config import password, run_cli
 
 HOST = os.environ.get("VNC_HOST", "127.0.0.1")
 PORT = int(os.environ.get("VNC_PORT", "5900"))
-PASS_FILE = os.environ.get("VNC_PASS_FILE", "tools/vnc_pass.txt")
-
-
-def password():
-    """密码文件可能是纯密码，也可能是「密码是123456」这类句子 —— 智能提取，绝不打印内容。"""
-    path = pathlib.Path(PASS_FILE)
-    if not path.exists():
-        raise SystemExit(f"ERR: 密码文件不存在 {PASS_FILE}")
-    raw = path.read_text(encoding="utf-8", errors="replace")
-    lines = [l.strip() for l in raw.splitlines() if l.strip()]
-    if not lines:
-        raise SystemExit("ERR: 密码文件为空")
-    for l in lines:                       # 1) 纯 ASCII 行直接当密码
-        if l.isascii() and l.isprintable():
-            print(f"  [密码] 取自纯 ASCII 行，{len(l)} 位")
-            return l[:8]
-    runs = re.findall(r"\d+", raw)        # 2) 否则取最长的数字串
-    if runs:
-        best = max(runs, key=len)
-        print(f"  [密码] 从文本中提取到 {len(best)} 位数字串（内容不打印）")
-        return best[:8]
-    raise SystemExit("ERR: 密码文件里既没有纯 ASCII 行，也没有数字串")
 
 
 def recvn(s, n, timeout=60):
@@ -86,23 +64,31 @@ def des_key(pw: str) -> bytes:
 
 class VNC:
     def __init__(self, shared=1, sock=None):
+        secret = password()
         self.s = sock if sock is not None else socket.create_connection((HOST, PORT), timeout=20)
+        try:
+            self.handshake(shared, secret)
+        except (Exception, SystemExit, KeyboardInterrupt):
+            self.s.close()
+            raise
+
+    def handshake(self, shared, secret):
+        import pyDes
         banner = recvn(self.s, 12)
         if not banner.startswith(b"RFB "):
-            raise SystemExit(f"ERR: 不是 RFB 服务端: {banner!r}")
+            raise SystemExit("ERR: 不是 RFB 服务端")
         self.banner = banner.strip().decode()
         self.s.sendall(b"RFB 003.008\n")
         ntypes = recvn(self.s, 1)[0]
         if ntypes == 0:
             # 关键区分点：安全类型数为 0 = 服务端在认证之前就拒绝了（不是密码错）
-            reason_len = struct.unpack(">I", recvn(self.s, 4))[0]
-            raise SystemExit("ERR: 服务端拒绝: " + recvn(self.s, reason_len).decode(errors="replace"))
+            raise SystemExit("ERR: 服务端拒绝连接")
         types = recvn(self.s, ntypes)
         if 2 not in types:
             raise SystemExit(f"ERR: 不支持 VNC 认证，服务端提供: {list(types)}")
         self.s.sendall(bytes([2]))
         challenge = recvn(self.s, 16)
-        d = pyDes.des(des_key(password()), pyDes.ECB, pad=None)
+        d = pyDes.des(des_key(secret), pyDes.ECB, pad=None)
         self.s.sendall(d.encrypt(challenge[:8]) + d.encrypt(challenge[8:]))
         if struct.unpack(">I", recvn(self.s, 4))[0] != 0:
             raise SystemExit("ERR: 认证失败（密码不对）")
@@ -151,6 +137,8 @@ class VNC:
                     self.press(kmap[ch])
 
     def capture(self, path):
+        from PIL import Image
+
         self.s.sendall(struct.pack(">BBHHHH", 3, 0, 0, 0, self.width, self.height))
         while True:
             mtype = recvn(self.s, 1)[0]
@@ -198,17 +186,27 @@ DEFAULT_SHOT = "/tmp/vnc_shot.png"
 
 def listen_once(port, out):
     """反向模式：guest 托盘 → Add New Client → 10.0.2.2:<port>（不入站，绕开拒绝规则）"""
-    ls = socket.socket()
-    ls.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
-    ls.bind(("0.0.0.0", port))
-    ls.listen(1)
-    ls.settimeout(600)
-    print(f"  监听 0.0.0.0:{port} 等 guest 连进来…", flush=True)
-    conn, addr = ls.accept()
-    print(f"  收到连接: {addr}", flush=True)
-    v = VNC(sock=conn)
-    print(f"  握手成功: {v.banner} | {v.width}x{v.height} | '{v.name}'")
-    print("  OK", v.capture(out))
+    password()
+    host = os.environ.get("VNC_LISTEN_HOST", "127.0.0.1")
+    timeout = float(os.environ.get("VNC_LISTEN_TIMEOUT", "45"))
+    if not host or host == "0.0.0.0" or not math.isfinite(timeout) or timeout <= 0:
+        raise SystemExit("Set a specific VNC_LISTEN_HOST and a positive VNC_LISTEN_TIMEOUT.")
+    with socket.socket() as listener:
+        address = socket.gethostbyname(host)
+        if address == "0.0.0.0":
+            raise SystemExit("Set a specific VNC_LISTEN_HOST.")
+        if os.name == "nt":
+            listener.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+        else:
+            listener.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        listener.bind((address, port))
+        listener.listen(1)
+        listener.settimeout(timeout)
+        print("Waiting for one reverse VNC connection on port %d (%.1fs)." % (port, timeout), flush=True)
+        conn, _ = listener.accept()
+    with conn:
+        v = VNC(sock=conn)
+        print("  OK", v.capture(out))
 
 
 def main():
@@ -221,65 +219,66 @@ def main():
         return
     t0 = time.time()
     v = connect_with_retry()
-    print(f"  连接成功: {v.banner} | 屏幕 {v.width}x{v.height} | 名称 '{v.name}'")
-    if cmd == "shot":
-        p, size = v.capture(sys.argv[2] if len(sys.argv) > 2 else DEFAULT_SHOT)
-        print(f"  OK {p} {size[0]}x{size[1]} ({time.time()-t0:.1f}s)")
-    elif cmd == "key":
-        v.press(int(sys.argv[2], 0))
-        print("  OK key")
-    elif cmd == "type":
-        v.type_text(sys.argv[2])
-        print("  OK type")
-    elif cmd == "move":
-        v.pointer(int(sys.argv[2]), int(sys.argv[3]))
-        print("  OK move")
-    elif cmd in ("click", "dblclick"):
-        x, y = int(sys.argv[2]), int(sys.argv[3])
-        b = int(sys.argv[4]) if len(sys.argv) > 4 else 1
-        v.click(x, y, b)
-        if cmd == "dblclick":
+    with v.s:
+        print(f"  屏幕 {v.width}x{v.height}")
+        if cmd == "shot":
+            p, size = v.capture(sys.argv[2] if len(sys.argv) > 2 else DEFAULT_SHOT)
+            print(f"  OK {p} {size[0]}x{size[1]} ({time.time()-t0:.1f}s)")
+        elif cmd == "key":
+            v.press(int(sys.argv[2], 0))
+            print("  OK key")
+        elif cmd == "type":
+            v.type_text(sys.argv[2])
+            print("  OK type")
+        elif cmd == "move":
+            v.pointer(int(sys.argv[2]), int(sys.argv[3]))
+            print("  OK move")
+        elif cmd in ("click", "dblclick"):
+            x, y = int(sys.argv[2]), int(sys.argv[3])
+            b = int(sys.argv[4]) if len(sys.argv) > 4 else 1
             v.click(x, y, b)
-        print(f"  OK {cmd}")
-    elif cmd == "script":
-        for raw in pathlib.Path(sys.argv[2]).read_text(encoding="utf-8").splitlines():
-            line = raw.strip()
-            if not line or line.startswith("#"):
-                continue
-            parts = line.split(None, 1)
-            op = parts[0].lower()
-            arg = parts[1].strip() if len(parts) > 1 else ""
-            if op == "shot":
-                p, size = v.capture(arg or DEFAULT_SHOT)
-                print(f"  shot -> {p} {size[0]}x{size[1]}", flush=True)
-            elif op == "type":
-                v.type_text(arg)
-                print(f"  type: {len(arg)} 字符", flush=True)
-            elif op == "key":
-                v.press(int(arg, 0))
-                print(f"  key {arg}", flush=True)
-            elif op in ("down", "up"):
-                v.key(int(arg, 0), op == "down")
-                print(f"  {op} {arg}", flush=True)
-            elif op == "move":
-                x, y = arg.split()[:2]
-                v.pointer(int(x), int(y))
-                print(f"  move {x},{y}", flush=True)
-            elif op in ("click", "dblclick"):
-                a = arg.split()
-                x, y = int(a[0]), int(a[1])
-                b = int(a[2]) if len(a) > 2 else 1
+            if cmd == "dblclick":
                 v.click(x, y, b)
-                if op == "dblclick":
+            print(f"  OK {cmd}")
+        elif cmd == "script":
+            for raw in pathlib.Path(sys.argv[2]).read_text(encoding="utf-8").splitlines():
+                line = raw.strip()
+                if not line or line.startswith("#"):
+                    continue
+                parts = line.split(None, 1)
+                op = parts[0].lower()
+                arg = parts[1].strip() if len(parts) > 1 else ""
+                if op == "shot":
+                    p, size = v.capture(arg or DEFAULT_SHOT)
+                    print(f"  shot -> {p} {size[0]}x{size[1]}", flush=True)
+                elif op == "type":
+                    v.type_text(arg)
+                    print(f"  type: {len(arg)} 字符", flush=True)
+                elif op == "key":
+                    v.press(int(arg, 0))
+                    print(f"  key {arg}", flush=True)
+                elif op in ("down", "up"):
+                    v.key(int(arg, 0), op == "down")
+                    print(f"  {op} {arg}", flush=True)
+                elif op == "move":
+                    x, y = arg.split()[:2]
+                    v.pointer(int(x), int(y))
+                    print(f"  move {x},{y}", flush=True)
+                elif op in ("click", "dblclick"):
+                    a = arg.split()
+                    x, y = int(a[0]), int(a[1])
+                    b = int(a[2]) if len(a) > 2 else 1
                     v.click(x, y, b)
-                print(f"  {op} {x},{y}", flush=True)
-            elif op == "sleep":
-                time.sleep(float(arg))
-            else:
-                print(f"  ? 未知指令: {line}", flush=True)
-    else:
-        raise SystemExit(f"未知命令 {cmd}")
+                    if op == "dblclick":
+                        v.click(x, y, b)
+                    print(f"  {op} {x},{y}", flush=True)
+                elif op == "sleep":
+                    time.sleep(float(arg))
+                else:
+                    print("  ? 未知指令", flush=True)
+        else:
+            raise SystemExit("未知命令")
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(run_cli(main))

@@ -3,7 +3,7 @@
 set -e
 W=/home/aquarius/win98work
 IMG=/mnt/d/win9x/win98/Win98SE/Win98SE.vhd
-SRC=/mnt/d/win9x/yuki98/agent
+SRC="$(cd -- "$(dirname -- "$0")" && pwd)"
 MNT=/mnt/win98
 
 echo "=== 0) 确认虚拟机已关闭 ==="
